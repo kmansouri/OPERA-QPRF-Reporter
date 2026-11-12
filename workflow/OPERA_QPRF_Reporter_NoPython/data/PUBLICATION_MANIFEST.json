@@ -1,12 +1,25 @@
 {
   "kind": "publication-packaging-only",
-  "functional_version": "3.6.1",
-  "original_archive": "OPERA_QPRF_Reporter_NoPython_KNIME54_v3.6.1.knwf",
-  "original_archive_sha256": "b2b961ac816706f63f9da8438d9144862d61703c3647e36b66f12dd9346a9fbc",
+  "functional_version": "4.2.1",
+  "original_archive": "OPERA_QPRF_Reporter_NoPython_KNIME54_v4.2.1.knwf",
+  "original_archive_sha256": "6c8890c51d02aa072bc2211178b2636f9b5212c06c5d5f4325babd882ccc59be",
   "removed_nonruntime_files": [
     "OPERA_QPRF_Reporter_NoPython/data/reference_documents/OPERA_regulatory_confidence_guidance.pdf"
   ],
-  "portable_metadata_edits": [],
+  "portable_metadata_edits": [
+    {
+      "field": "/source",
+      "replacement": "historical-build-artifact:OPERA_QPRF_Reporter_NoPython_KNIME54_v3.8.0.knwf"
+    },
+    {
+      "field": "/reference",
+      "replacement": "historical-build-artifact:OPERA_QPRF_Reporter_NoPython_KNIME54_v4.0.1.knwf"
+    },
+    {
+      "field": "/report_seed/component",
+      "replacement": "historical-build-artifact:Native PDF QPRF layout (#460)"
+    }
+  ],
   "all_node_settings_byte_identical": true,
   "all_runtime_model_assets_byte_identical": true,
   "KNIME_AP_reexecution_performed": false

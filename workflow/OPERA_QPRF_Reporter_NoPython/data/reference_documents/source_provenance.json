@@ -18,11 +18,13 @@
     "descriptor_field_map.csv",
     "model_descriptors.csv",
     "general_field_map.csv",
-    "chemical_context.csv"
+    "chemical_context.csv",
+    "mechanism_library.csv",
+    "mechanism_research_provenance.json"
   ],
   "runtime_scripts": false,
   "network_required_for_reports": false,
-  "optional_online_lookup": "PubChem candidates; gated by internet_mode",
+  "optional_online_lookup": "PubChem structured identity and computed-property snapshots for deduplicated query and neighbor identifiers; gated by internet_mode with failure/ambiguity fallback",
   "pdf_layout": "Native rich Text Views, nine native report Table Views with genuine full-cell wrapping and AUTO row height and two native Bar Charts, A4 Report Template Creator, Report PDF Writer",
   "native_execution_verified": false
 }

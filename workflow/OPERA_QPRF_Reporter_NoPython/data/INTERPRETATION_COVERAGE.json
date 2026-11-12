@@ -1,0 +1,696 @@
+{
+  "schema_version": 1,
+  "document_kind": "Interpretation coverage metadata inventory; not a runtime condition table",
+  "release": "4.2.1",
+  "baseline_audited": "4.2.0",
+  "models": [
+    "AOH",
+    "BCF",
+    "BioDeg",
+    "BP",
+    "HL",
+    "KM",
+    "KOA",
+    "Koc",
+    "LogP",
+    "MP",
+    "ReadyBiodeg",
+    "VP",
+    "WS",
+    "CATMoS"
+  ],
+  "covered_model_count": 14,
+  "cases": [
+    {
+      "case": "MODEL_AOH",
+      "modelscope": "AOH",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:AOH; data/assets/mechanism_library.csv:AOH; data/assets/qmrfs/AOH.pdf",
+      "expectedoutput": "Interpret Atmospheric hydroxyl radical reaction rate constant on its documented log10(cm3 molecule-1 s-1) scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_BCF",
+      "modelscope": "BCF",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:BCF; data/assets/mechanism_library.csv:BCF; data/assets/qmrfs/BCF.pdf",
+      "expectedoutput": "Interpret Fish bioconcentration factor on its documented log10 BCF; QMRF describes underlying ratio as unitless scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_BioDeg",
+      "modelscope": "BioDeg",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:BioDeg; data/assets/mechanism_library.csv:BioDeg; data/assets/qmrfs/BiodegHL.pdf",
+      "expectedoutput": "Interpret Biodegradation half-life on its documented log10(days) scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_BP",
+      "modelscope": "BP",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:BP; data/assets/mechanism_library.csv:BP; data/assets/qmrfs/BP.pdf",
+      "expectedoutput": "Interpret Normal boiling point on its documented degrees Celsius scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_HL",
+      "modelscope": "HL",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:HL; data/assets/mechanism_library.csv:HL; data/assets/qmrfs/HL.pdf",
+      "expectedoutput": "Interpret Henry law constant on its documented log10(atm m3 mol-1) scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_KM",
+      "modelscope": "KM",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:KM; data/assets/mechanism_library.csv:KM; data/assets/qmrfs/KM.pdf",
+      "expectedoutput": "Interpret Whole-body primary biotransformation rate constant on its documented raw LogKM scale; historical QMRF units conflict scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_KOA",
+      "modelscope": "KOA",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:KOA; data/assets/mechanism_library.csv:KOA; data/assets/qmrfs/KOA.pdf",
+      "expectedoutput": "Interpret Octanol-air partition coefficient on its documented log10 Koa; dimensionless concentration ratio scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_Koc",
+      "modelscope": "Koc",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:Koc; data/assets/mechanism_library.csv:Koc; data/assets/qmrfs/KOC.pdf",
+      "expectedoutput": "Interpret Organic carbon-normalized soil sorption coefficient on its documented log10(L kg-1) scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_LogP",
+      "modelscope": "LogP",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:LogP; data/assets/mechanism_library.csv:LogP; data/assets/qmrfs/LogP.pdf",
+      "expectedoutput": "Interpret Octanol-water partition coefficient on its documented log10 P; dimensionless concentration ratio scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_MP",
+      "modelscope": "MP",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:MP; data/assets/mechanism_library.csv:MP; data/assets/qmrfs/MP.pdf",
+      "expectedoutput": "Interpret Melting point on its documented degrees Celsius scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_ReadyBiodeg",
+      "modelscope": "ReadyBiodeg",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:ReadyBiodeg; data/assets/mechanism_library.csv:ReadyBiodeg; data/assets/qmrfs/RBiodeg.pdf",
+      "expectedoutput": "Interpret Ready biodegradability on its documented categorical class scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_VP",
+      "modelscope": "VP",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:VP; data/assets/mechanism_library.csv:VP; data/assets/qmrfs/VP.pdf",
+      "expectedoutput": "Interpret Vapor pressure on its documented log10(mm Hg) scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_WS",
+      "modelscope": "WS",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:WS; data/assets/mechanism_library.csv:WS; data/assets/qmrfs/WS.pdf",
+      "expectedoutput": "Interpret Water solubility on its documented log10(mol L-1) scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "MODEL_CATMoS",
+      "modelscope": "CATMoS",
+      "currenthandling": "Bundled endpoint-specific model/QMRF, descriptor definitions, mechanism profile and pathway; adapts narrative to available query evidence.",
+      "evidence": "data/assets/model_metadata.csv:CATMoS; data/assets/mechanism_library.csv:CATMoS; data/assets/qmrfs/CATMoS.pdf",
+      "expectedoutput": "Interpret CATMoS rat acute oral toxicity (LD50 and consistent categorical calls) on its documented mg/kg scale; do not transfer another endpoint's mechanism or infer unexported target descriptor values.",
+      "status": "COVERED",
+      "testingcoverage": "All14 offline/online and changed-query fixtures in the v4.2.0 regression suite; representative cases, not every chemical"
+    },
+    {
+      "case": "AD_GLOBAL_IN",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Global AD=1 is recognized independently of local support.",
+      "evidence": "Node32; nodes305/313/314",
+      "expectedoutput": "Inside exported global domain; local support and confidence still require separate review.",
+      "status": "COVERED",
+      "testingcoverage": "Rule inspected; all-model nominal fixtures"
+    },
+    {
+      "case": "AD_GLOBAL_OUT",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Global AD=0 produces extrapolation caution.",
+      "evidence": "Node32; nodes305/313/314",
+      "expectedoutput": "Outside exported global domain; no confidence value overrides this fact.",
+      "status": "COVERED",
+      "testingcoverage": "Rule inspected; targeted AD fixture requested for v4.2.1"
+    },
+    {
+      "case": "AD_GLOBAL_MISSING_INVALID",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Missing, nonnumeric or nonbinary global flags do not establish inside/outside status.",
+      "evidence": "Node32 rules0-2; node305",
+      "expectedoutput": "Global-domain flag unavailable/invalid; no affirmative domain conclusion.",
+      "status": "COVERED",
+      "testingcoverage": "All14 missing-evidence fixtures plus targeted invalid-flag probes"
+    },
+    {
+      "case": "AD_LOCAL_BANDS",
+      "modelscope": "Covered models except CATMoS",
+      "currenthandling": "Finite local AD in0..1 uses historical OPERA support bands: <0.4,0.4..0.6,>0.6.",
+      "evidence": "Node32 rules3-10; node306",
+      "expectedoutput": "Low/intermediate/high local model-space support; this is not prediction accuracy.",
+      "status": "COVERED",
+      "testingcoverage": "Boundary rules inspected; targeted0/0.4/0.6/1 fixtures requested"
+    },
+    {
+      "case": "AD_LOCAL_CATMOS",
+      "modelscope": "CATMoS",
+      "currenthandling": "Does not apply generic0.4/0.6 bands to the CATMoS local index.",
+      "evidence": "Node32 rule6; node314",
+      "expectedoutput": "Use model-specific consensus context and report the index without generic-band substitution.",
+      "status": "COVERED",
+      "testingcoverage": "CATMoS nominal and actual-neighbor fixtures"
+    },
+    {
+      "case": "AD_LOCAL_INVALID",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Nonnumeric, missing, below0 or above1 local indices are unavailable/invalid.",
+      "evidence": "Node32 rules3-5/10; node306",
+      "expectedoutput": "No favorable local-support label from invalid values.",
+      "status": "COVERED",
+      "testingcoverage": "Missing optional evidence tests; targeted negative/overflow/NaN probes requested"
+    },
+    {
+      "case": "CONFIDENCE_VALID",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Finite0..1 confidence is reported as an index.",
+      "evidence": "Node32 rules11-14; node307",
+      "expectedoutput": "Index is not a calibrated probability, target error bound, or regulatory acceptance.",
+      "status": "COVERED",
+      "testingcoverage": "All-model nominal and changed-query fixtures"
+    },
+    {
+      "case": "CONFIDENCE_INVALID",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Missing, nonnumeric, below0 or above1 confidence does not establish usable confidence.",
+      "evidence": "Node32 rules11-14; node307",
+      "expectedoutput": "Show unavailable/invalid evidence rather than zero or certainty.",
+      "status": "COVERED",
+      "testingcoverage": "Missing evidence tests; targeted negative/overflow/NaN probes requested"
+    },
+    {
+      "case": "AD_CONFIDENCE_DISAGREE",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Global AD, local AD and confidence remain separate axes with a joint narrative.",
+      "evidence": "Node314; evidence-matrix/adequacy report sections",
+      "expectedoutput": "Retain conflicting exported signals; do not combine them into an invented reliability score.",
+      "status": "COVERED",
+      "testingcoverage": "Code inspected; conflicting-axis fixtures requested"
+    },
+    {
+      "case": "TARGET_EXACT_EQUAL",
+      "modelscope": "AOH; BCF; BioDeg; BP; HL; KM; KOA; Koc; LogP; MP; VP; WS; CATMoS",
+      "currenthandling": "Exact finite point/experimental equality receives a provenance caution.",
+      "evidence": "Node314; v4.2.0 exact-agreement addition",
+      "expectedoutput": "Equality alone is not independent predictive validation or proof of hold-out provenance.",
+      "status": "COVERED",
+      "testingcoverage": "FINAL_TARGETED_CONTENT_ASSERTIONS: CATMoS/LogP/MP actual cases; additional equality cases"
+    },
+    {
+      "case": "TARGET_EXACT_DIFFERENT",
+      "modelscope": "AOH; BCF; BioDeg; BP; HL; KM; KOA; Koc; LogP; MP; VP; WS; CATMoS",
+      "currenthandling": "Retains differing point and exact target experiment.",
+      "evidence": "Node314; canonical report Expression6002",
+      "expectedoutput": "Compare on the documented endpoint scale; do not call disagreement an AD failure or infer an individual confidence interval.",
+      "status": "COVERED",
+      "testingcoverage": "Changed-query fixtures; v4.2.1 constraint cases"
+    },
+    {
+      "case": "TARGET_BOUNDS",
+      "modelscope": "AOH; BCF; BioDeg; BP; HL; KM; KOA; Koc; LogP; MP; VP; WS; CATMoS",
+      "currenthandling": "v4.2.1 handles complete leading<,<=,>,>=,\u2264,\u2265 target bounds with signed finite scalar thresholds, including scientific notation.",
+      "evidence": "Existing canonical Expression6002; target-constraint content helper",
+      "expectedoutput": "Preserve strict/inclusive operators; describe compatibility or contradiction only when the exported point/range permits it; no exact residual from a bound.",
+      "status": "FIXED_IN_4.2.1",
+      "testingcoverage": "Actual KNIME5.4 Expression-engine tests: strict/inclusive equality and every/none/part-of-band bound branches PASS; see release validation summary"
+    },
+    {
+      "case": "TARGET_INTERVALS",
+      "modelscope": "AOH; BCF; BioDeg; BP; HL; KM; KOA; Koc; LogP; MP; VP; WS; CATMoS",
+      "currenthandling": "v4.2.1 handles complete signed[a:b],a-b and a\u2013b target intervals, including scientific notation and negative log-scale endpoints, with finite/ordered checks.",
+      "evidence": "Existing canonical Expression6002; target-constraint content helper",
+      "expectedoutput": "Preserve bounds and compare conservatively; no interval midpoint as fabricated exact observation. Point and exported-band comparisons are independent.",
+      "status": "FIXED_IN_4.2.1",
+      "testingcoverage": "Actual Expression-engine tests: actual CATMoS interval, negative LogP, reversed/nonfinite intervals, disjoint/identical/containment/partial/touching relationships PASS"
+    },
+    {
+      "case": "TARGET_INTERVAL_CATMOS_POSITIVE",
+      "modelscope": "CATMoS",
+      "currenthandling": "Target scalar/bound/interval and prediction-band endpoints must respect positive LD50 response domain. Nonzero underflow to zero is also rejected for quantitative comparison.",
+      "evidence": "Existing canonical Expression6002; CATMoS target validity guards",
+      "expectedoutput": "Retain nonpositive raw entries but do not make a quantitative LD50 interpretation from them.",
+      "status": "FIXED_IN_4.2.1",
+      "testingcoverage": "Actual Expression-engine zero/negative scalar, bound, overflow and nonzero-underflow cases PASS"
+    },
+    {
+      "case": "TARGET_MISSING_NONFINITE",
+      "modelscope": "AOH; BCF; BioDeg; BP; HL; KM; KOA; Koc; LogP; MP; VP; WS; CATMoS",
+      "currenthandling": "Missing, NA, NaN, infinity and numeric overflow are not usable exact observations.",
+      "evidence": "Nodes27/4501/4502; finite guards in313/314/6002",
+      "expectedoutput": "No missing-to-zero conversion, false agreement or fabricated accuracy.",
+      "status": "COVERED",
+      "testingcoverage": "Missing-cell regression; numeric/overflow primitive checks; current targeted invalid cases"
+    },
+    {
+      "case": "TARGET_UNRECOGNIZED_SYNTAX",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Original text remains in the source audit; quantitative parsing is deliberately bounded.",
+      "evidence": "Raw source audit10017; native field dictionary",
+      "expectedoutput": "Unit-bearing text, decimal commas, unusual qualifiers or unsupported syntax require review; no forced numeric interpretation.",
+      "status": "DOCUMENTED_LIMIT",
+      "testingcoverage": "Numeric syntax guards inspected; unsupported-format examples should be kept in future input-schema tests"
+    },
+    {
+      "case": "RANGE_VALID_ORDERED",
+      "modelscope": "AOH; BCF; BioDeg; BP; HL; KM; KOA; Koc; LogP; MP; VP; WS; CATMoS",
+      "currenthandling": "Finite ordered exported ranges are presented on endpoint scale.",
+      "evidence": "Nodes308/309/314; range figures",
+      "expectedoutput": "Response band is not assumed to be a calibrated95% target prediction interval.",
+      "status": "COVERED",
+      "testingcoverage": "All-model ranges and actual-user neighbor fixtures"
+    },
+    {
+      "case": "RANGE_MISSING_NONFINITE_REVERSED",
+      "modelscope": "AOH; BCF; BioDeg; BP; HL; KM; KOA; Koc; LogP; MP; VP; WS; CATMoS",
+      "currenthandling": "Missing, malformed, nonfinite or reversed ranges are not used as ordered intervals.",
+      "evidence": "Nodes308/309/314; Expression6002",
+      "expectedoutput": "Explicit unavailable/invalid interval context; preserve raw export.",
+      "status": "COVERED",
+      "testingcoverage": "Range guard inspection; targeted reversed/NaN/overflow cases requested"
+    },
+    {
+      "case": "RANGE_POINT_OUTSIDE",
+      "modelscope": "AOH; BCF; BioDeg; BP; HL; KM; KOA; Koc; LogP; MP; VP; WS; CATMoS",
+      "currenthandling": "Point and exported band are read independently.",
+      "evidence": "Node314; Expression6002",
+      "expectedoutput": "Flag incompatible point/band correspondence for review; do not silently expand or swap the range.",
+      "status": "COVERED",
+      "testingcoverage": "CATMoS point-outside condition inspected; v4.2.1 generic constraint tests"
+    },
+    {
+      "case": "CATMOS_CATEGORY_CONSISTENCY",
+      "modelscope": "CATMoS",
+      "currenthandling": "Checks positive point against all four available categorical calls under model coding.",
+      "evidence": "Node314; node32 CATMoS code dictionary",
+      "expectedoutput": "Compatible calls summarize one reconciled result; inconsistent calls trigger review rather than correction.",
+      "status": "COVERED",
+      "testingcoverage": "CATMoS regression fixtures and threshold/equality assertions"
+    },
+    {
+      "case": "CATMOS_ALL_THRESHOLDS",
+      "modelscope": "CATMoS",
+      "currenthandling": "Range checks EPA50/500/5000; CATMoS GHS5/50/300/2000; VT50; NT2000 thresholds.",
+      "evidence": "Node314; v4.2.0 all-threshold narrative",
+      "expectedoutput": "Name crossed thresholds and keep CATMoS GHS code5 distinct from formal GHS Category5.",
+      "status": "COVERED",
+      "testingcoverage": "v4.2.0 boundary checks and actual CATMoS500-crossing assertion"
+    },
+    {
+      "case": "CATMOS_PARTIAL_INVALID_CATEGORY",
+      "modelscope": "CATMoS",
+      "currenthandling": "v4.2.1 independently validates available VT/NT0..1,EPA1..4,GHS1..5 as finite integer codes, even when the point or another call is missing.",
+      "evidence": "Existing canonical Expression6002; node314 completeness branch; node32 field dictionary",
+      "expectedoutput": "Flag an invalid available category code. Missing codes remain missing, and complete point/category compatibility is not claimed from partial evidence.",
+      "status": "FIXED_IN_4.2.1",
+      "testingcoverage": "Actual Expression-engine tests PASS for VT2,NT-1,EPA9,GHS6/GHS1.2,Infinity/text, partial missing and valid codes"
+    },
+    {
+      "case": "READYBIODEG_CLASS",
+      "modelscope": "ReadyBiodeg",
+      "currenthandling": "Local class-pair diagnostics admit only0/1; numeric classes are not continuous dose endpoints.",
+      "evidence": "Node259 class guards; node271",
+      "expectedoutput": "Report observed class agreement from eligible pairs, not a target probability or continuous RMSE interpretation.",
+      "status": "COVERED",
+      "testingcoverage": "All-model classification fixture; class0/1/invalid2 targeted cases"
+    },
+    {
+      "case": "READYBIODEG_QUERY_INVALID",
+      "modelscope": "ReadyBiodeg",
+      "currenthandling": "Query predictions0 and1 are interpreted separately; other finite values and nonfinite/missing values do not default to a valid class.",
+      "evidence": "Node313 exact raw0/1 branches; node362 finite guard and three-way class interpretation",
+      "expectedoutput": "Code2/-1 requires dictionary review with no class interpretation; NaN/missing has no usable point. Neither is called not readily biodegradable by default.",
+      "status": "COVERED",
+      "testingcoverage": "Code inspected; targeted query0/1/2/-1/NaN fixtures requested for v4.2.1"
+    },
+    {
+      "case": "BP_MP_CROSS_ENDPOINT",
+      "modelscope": "BP and MP for the same source row",
+      "currenthandling": "v4.2.1 compares finite exact raw-precision bp_pred/mp_pred values, labeled\u00b0C, from the same source row; warns only in BP/MP reports.",
+      "evidence": "Existing canonical report Expression6002; existing general-property mapping/formatter286",
+      "expectedoutput": "Flag an exported BP below MP for review with pressure, sublimation/decomposition, material-form and model-version caveats; do not repair either prediction or assume conditions match.",
+      "status": "FIXED_IN_4.2.1",
+      "testingcoverage": "Actual Expression-engine tests PASS for BP<MP warnings, raw precision, equal/ordered values, absent/nonfinite counterparts and unrelated endpoints"
+    },
+    {
+      "case": "NEIGHBOR_EXACT_PAIR",
+      "modelscope": "AOH; BCF; BioDeg; BP; HL; KM; KOA; Koc; LogP; MP; VP; WS; CATMoS",
+      "currenthandling": "Pairs observed and modeled response by source row, endpoint and rank; computes descriptive signed error, MAE, RMSE and bias.",
+      "evidence": "Nodes254-274",
+      "expectedoutput": "Use only eligible finite exact pairs on endpoint scale; not calibrated target-specific error.",
+      "status": "COVERED",
+      "testingcoverage": "Actual raw-neighbor fixtures for7 covered models plus reference regression"
+    },
+    {
+      "case": "NEIGHBOR_BOUNDS_INTERVALS",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Censored and interval observations remain visible and are excluded from exact-error statistics.",
+      "evidence": "Node255; nodes368-373; raw neighbor tables",
+      "expectedoutput": "Do not replace a bound/range with its limit or midpoint as an exact response.",
+      "status": "COVERED",
+      "testingcoverage": "Actual neighbor records containing bounds/intervals; targeted mixed cases"
+    },
+    {
+      "case": "NEIGHBOR_NONFINITE_OVERFLOW",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Nonfinite parsed values and arithmetic overflow are excluded before aggregation.",
+      "evidence": "Nodes255/259/264/272",
+      "expectedoutput": "Unavailable diagnostics rather than Infinity/NaN outputs or zero error.",
+      "status": "COVERED",
+      "testingcoverage": "Numeric primitive checks; targeted huge finite/overflow cases required"
+    },
+    {
+      "case": "NEIGHBOR_CATMOS_NONPOSITIVE",
+      "modelscope": "CATMoS",
+      "currenthandling": "v4.2.1 excludes observed or predicted LD50<=0 from exact local-error diagnostics.",
+      "evidence": "Node259 added domain guards; node314 caveat; figure counts329/335",
+      "expectedoutput": "Retain original raw rows and ranks; do not compute valid local errors from physically invalid nonpositive LD50 entries.",
+      "status": "FIXED_IN_4.2.1",
+      "testingcoverage": "Zero/-1 observed or predicted, positive control, mixed exact/censored and negative LogP control fixtures required"
+    },
+    {
+      "case": "NEIGHBOR_NEGATIVE_LOG_VALUES",
+      "modelscope": "Log-scale regression endpoints, including LogP",
+      "currenthandling": "Negative finite numbers remain valid numerical responses when the documented endpoint scale permits them.",
+      "evidence": "Node259 guards apply positivity only to CATMoS",
+      "expectedoutput": "Do not discard legitimate negative logarithmic values or confuse them with negative physical concentration/dose.",
+      "status": "COVERED",
+      "testingcoverage": "Negative LogP control required alongside CATMoS positivity tests"
+    },
+    {
+      "case": "NEIGHBOR_ZERO_ELIGIBLE",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Absent or entirely ineligible exact pairs lead to unavailable local numerical accuracy.",
+      "evidence": "Nodes267/274/310/313; missing evidence normalization4504",
+      "expectedoutput": "Explicit no eligible exact-neighbor evidence; no divide-by-zero or invented zero RMSE.",
+      "status": "COVERED",
+      "testingcoverage": "All14 missing-pairs and missing-all-optional fixtures; invalid-pair tests"
+    },
+    {
+      "case": "NEIGHBOR_PARTIAL_PAIRS",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Only ranks with both eligible observed and predicted entries contribute diagnostics.",
+      "evidence": "Node254 inner join by source_row/endpoint/neighbor_rank",
+      "expectedoutput": "Report actual eligible count. Individual observed/reference figure counts can differ from paired diagnostic count.",
+      "status": "COVERED",
+      "testingcoverage": "Actual-neighbor fixtures and targeted mixed eligibility cases"
+    },
+    {
+      "case": "NEIGHBOR_SELF_IDENTIFIER",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Same exported target CAS is flagged where the available identifier permits recognition.",
+      "evidence": "Nodes248/311/369-373",
+      "expectedoutput": "Self identifier is not independent validation; absence of a flag does not prove exclusion from training/reference data.",
+      "status": "COVERED",
+      "testingcoverage": "Actual CATMoS self-neighbor case; nominal neighbor context fixtures"
+    },
+    {
+      "case": "NEIGHBOR_DUPLICATE_IDENTITY",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Repeated displayed full InChIKeys are described as dependent structural confirmations.",
+      "evidence": "Nodes369-373 duplicate-InChIKey branches",
+      "expectedoutput": "Do not count duplicate identities as independent structural evidence; preserve each exported rank.",
+      "status": "COVERED",
+      "testingcoverage": "Condition inspected; duplicate-key probe recommended"
+    },
+    {
+      "case": "NEIGHBOR_DEPENDENCE_STATISTICS",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Diagnostics are descriptive over exported eligible rows; dependence warnings remain separate.",
+      "evidence": "Nodes267/274 plus self/duplicate caveats",
+      "expectedoutput": "Do not treat the small neighbor set, duplicated rows or source-study overlap as an independent validation study.",
+      "status": "DOCUMENTED_LIMIT",
+      "testingcoverage": "No study-level deduplication or proof of independence is possible from these export fields alone"
+    },
+    {
+      "case": "NEIGHBOR_FIRST_FIVE",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Detailed narrative/figures explicitly address the first five displayed ranks.",
+      "evidence": "Nodes324-335/369-373; neighbor field map",
+      "expectedoutput": "No claim that undisplayed reference library entries or distances/weights have been inspected.",
+      "status": "DOCUMENTED_LIMIT",
+      "testingcoverage": "Five-rank fixtures; arbitrary future OPERA neighbor schemas not claimed"
+    },
+    {
+      "case": "CATMOS_FINAL_VS_STORED",
+      "modelscope": "CATMoS",
+      "currenthandling": "Compares final positive LD50 with available positive stored modeled neighbor responses.",
+      "evidence": "Nodes320-323",
+      "expectedoutput": "Above/within/below reference span is context, not reconstruction of final consensus or independent experimental validation.",
+      "status": "COVERED",
+      "testingcoverage": "compare_above/within/below/equal/all_invalid/rank1_invalid fixtures"
+    },
+    {
+      "case": "IDENTITY_FULL_KEY_MATCH",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Online records require a consistent supported identifier and distinguish mismatched or ambiguous results.",
+      "evidence": "Atomic components7101/7102; chemical_context.csv",
+      "expectedoutput": "Use sourced identity context without claiming independent confirmation or exact executed OPERA structure provenance.",
+      "status": "COVERED",
+      "testingcoverage": "Online parser fixtures single_complete/key_mismatch/multiple_records"
+    },
+    {
+      "case": "IDENTITY_STEREO_MATERIAL_FORM",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Structure/material/stereochemistry correspondence remains qualified by available identifiers and provenance.",
+      "evidence": "chemical_context.csv identity_match; model caveats",
+      "expectedoutput": "A CAS/name or retrieved depiction cannot establish standardized stereochemistry, tautomer, salt, mixture or executed QSAR-ready form.",
+      "status": "DOCUMENTED_LIMIT",
+      "testingcoverage": "Provenance wording inspected; no universal structural-identity resolver is claimed"
+    },
+    {
+      "case": "STRUCTURE_ABSENT",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Does not infer exact functional groups solely from an unverified identifier.",
+      "evidence": "Chemical context10006 and mechanism interpretation10013",
+      "expectedoutput": "State missing structure evidence and limit query-specific mechanistic claims.",
+      "status": "COVERED",
+      "testingcoverage": "Missing-context and sparse LogP/MP user-report review"
+    },
+    {
+      "case": "DESCRIPTOR_VALUES_ABSENT",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Model descriptor definitions remain available; absent target values are stated explicitly.",
+      "evidence": "Descriptor section5; data/assets/model_descriptors.csv",
+      "expectedoutput": "Do not represent selected model descriptors as computed target features or assign causal contribution/sign.",
+      "status": "COVERED",
+      "testingcoverage": "All14 missing-descriptors fixtures and native table comparisons"
+    },
+    {
+      "case": "DESCRIPTOR_VALUES_PRESENT",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Matched exported target descriptor values are shown with source columns and model definitions.",
+      "evidence": "Node278/279; descriptor_field_map.csv",
+      "expectedoutput": "Connect descriptor families to endpoint context; do not infer unavailable coefficients or SHAP-like contributions.",
+      "status": "COVERED",
+      "testingcoverage": "All-model descriptor fixtures and changed descriptor value fixtures"
+    },
+    {
+      "case": "MECHANISM_ADAPTATION",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Stored endpoint profiles are adapted to the query prediction, evidence and available molecular properties.",
+      "evidence": "mechanism_library.csv; mechanism profiles; nodes6001/6002",
+      "expectedoutput": "Different endpoint mechanisms and query-conditioned interpretation, with explicit a-posteriori and model-version limits.",
+      "status": "COVERED",
+      "testingcoverage": "14 distinct mechanisms;14 changed-query adaptation assertions"
+    },
+    {
+      "case": "MECHANISM_CAUSAL_EXHAUSTIVENESS",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Mechanistic text is a documented synthesis rather than proof of all biological or environmental mechanisms.",
+      "evidence": "Mechanism profile interpretation-basis captions",
+      "expectedoutput": "No claim to cover every chemical, mode of action, metabolite, mixture interaction or assay condition.",
+      "status": "DOCUMENTED_LIMIT",
+      "testingcoverage": "Cannot be exhaustively established through finite software fixtures"
+    },
+    {
+      "case": "ONLINE_OFF",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Online-only components are inactive when offline mode is selected.",
+      "evidence": "IF switches43/143; atomic components7101/7102",
+      "expectedoutput": "Offline report uses bundled sources and exported evidence; no HTTP jobs in the offline logical execution trace.",
+      "status": "COVERED",
+      "testingcoverage": "v4.2.0 atomic fixture trace:0 online processing/HTTP jobs; user offline GET timers0ms"
+    },
+    {
+      "case": "ONLINE_SUCCESS",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Accepted property/identity context adds sourced chemical information to report and mechanism.",
+      "evidence": "Online components7101/7102; query/neighbor context joins",
+      "expectedoutput": "Clearly sourced enrichment; never silently replace original OPERA predictions or experimental data.",
+      "status": "COVERED",
+      "testingcoverage": "28 all-model online/offline fixtures and online reference marker assertions; synthetic HTTP data"
+    },
+    {
+      "case": "ONLINE_FAILURE",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "HTTP404/503, timeout/no-body, missing/empty property records fall back with status.",
+      "evidence": "Online status/fallback rules; PubChem JSON handling",
+      "expectedoutput": "Report remains available with explicit enrichment failure/absence; no substituted invented properties.",
+      "status": "COVERED",
+      "testingcoverage": "24 query/neighbor parser fixtures, including404/503/timeout/missing_properties"
+    },
+    {
+      "case": "ONLINE_AMBIGUOUS_MISMATCH",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Multiple records or key mismatch do not establish accepted unambiguous identity.",
+      "evidence": "Online identity guards",
+      "expectedoutput": "Flag ambiguity/mismatch and retain original query evidence.",
+      "status": "COVERED",
+      "testingcoverage": "multiple_records and key_mismatch fixtures for both query and neighbor"
+    },
+    {
+      "case": "ONLINE_OPTIONAL_PROPERTY_MISSING",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "An optional missing property does not erase all successfully sourced identity fields.",
+      "evidence": "Online optional-property expressions",
+      "expectedoutput": "Use available accepted fields; mark missing properties without invented values.",
+      "status": "COVERED",
+      "testingcoverage": "missing_optional_xlogp fixtures for query and neighbor"
+    },
+    {
+      "case": "ONLINE_LIVE_AVAILABILITY",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Service behavior, endpoint availability and network settings remain external dependencies.",
+      "evidence": "Online component settings and provenance status",
+      "expectedoutput": "Software fixtures do not establish live service reliability or every server/proxy failure mode.",
+      "status": "DOCUMENTED_LIMIT",
+      "testingcoverage": "No live HTTP execution claimed in the reference validation; user installation verifies operational behavior"
+    },
+    {
+      "case": "FIELD_UNKNOWN",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Unknown/unmapped columns are retained in the original source-row audit.",
+      "evidence": "Original source audit10017; query/neighbor mapping assets",
+      "expectedoutput": "No unsupported semantic interpretation; review original label/value.",
+      "status": "COVERED",
+      "testingcoverage": "Raw audit retention and source-column review; arbitrary future schemas not exhaustively tested"
+    },
+    {
+      "case": "MODEL_UNSUPPORTED",
+      "modelscope": "FUB; CACO2; any model without bundled QMRF/metadata",
+      "currenthandling": "No new model profile is generated; source fields remain in the audit.",
+      "evidence": "model_metadata.csv14-row registry; explicit project scope",
+      "expectedoutput": "Coverage does not extend to undocumented models. Adding them requires their model/QMRF information.",
+      "status": "DEFERRED",
+      "testingcoverage": "User explicitly deferred FUB/CACO2 and other missing-QMRF model coverage"
+    },
+    {
+      "case": "MULTIPLE_MODELS_SEPARATE",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Separate configuration emits one report per detected covered model and source row.",
+      "evidence": "Assembly10015; report loop454",
+      "expectedoutput": "Preserve model-specific units, evidence and mechanism in each report.",
+      "status": "COVERED",
+      "testingcoverage": "Actual five-model user batch; representative separate multi-chemical fixtures"
+    },
+    {
+      "case": "MULTIPLE_MODELS_COMBINED",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Combined configuration joins model sections within each source chemical report.",
+      "evidence": "Assembly10015; combined report mode",
+      "expectedoutput": "Keep source-row/model association and endpoint-specific interpretation.",
+      "status": "COVERED",
+      "testingcoverage": "combined_two_models; combined_all14_models; multi_chemical_combined fixtures"
+    },
+    {
+      "case": "MULTIPLE_CHEMICALS",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Source-row keys isolate report assembly even when multiple records are supplied.",
+      "evidence": "Keyed joins and report grouping by source_row",
+      "expectedoutput": "No evidence from another chemical may be attached to the current record.",
+      "status": "COVERED",
+      "testingcoverage": "multi_chemical_separate/combined and354 keyed-join cardinality checks"
+    },
+    {
+      "case": "DUPLICATE_QUERY_LABEL",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Source-row identity must remain separate from a repeated MoleculeID label.",
+      "evidence": "source_row join keys and row-based report filenames",
+      "expectedoutput": "Two rows with the same label remain two source records, not accidental cross-joins.",
+      "status": "COVERED",
+      "testingcoverage": "Keys inspected; repeated-label fixture recommended for v4.2.1"
+    },
+    {
+      "case": "EMPTY_OR_NO_COVERED_PREDICTION",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Finite mapped prediction/category evidence controls covered-model detection.",
+      "evidence": "Nodes27-31",
+      "expectedoutput": "No invented covered-model result from absent/NA/nonfinite prediction data; raw rows remain auditable.",
+      "status": "DOCUMENTED_LIMIT",
+      "testingcoverage": "Finite detection guards inspected; a dedicated user-facing no-covered-model manifest is not claimed"
+    },
+    {
+      "case": "ROUNDING_AND_RAW_PRECISION",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Display uses two-decimal numeric formatting with scientific notation for small/large values; raw values remain auditable.",
+      "evidence": "Formatting expressions; raw source audit10017",
+      "expectedoutput": "Rounding must not change classification/threshold logic or conceal tiny nonzero values as ordinary zero.",
+      "status": "COVERED",
+      "testingcoverage": "Targeted formatted-domain checks and native/HTML numerical table comparisons"
+    },
+    {
+      "case": "MODEL_VERSION_AND_SUBMISSION_USE",
+      "modelscope": "All 14 covered models",
+      "currenthandling": "Historical QMRF model documentation is distinguished from executed OPERA version and report review fields.",
+      "evidence": "Model caveats; report provenance/adequacy sections",
+      "expectedoutput": "Assessor, intended use, executed structure/version and adequacy review are not fabricated. A generated report requires appropriate review for its intended submission.",
+      "status": "DOCUMENTED_LIMIT",
+      "testingcoverage": "Provenance wording and blank review fields inspected; no regulatory acceptance or universal submission approval is asserted"
+    }
+  ],
+  "status_counts": {
+    "COVERED": 58,
+    "FIXED_IN_4.2.1": 6,
+    "DOCUMENTED_LIMIT": 8,
+    "DEFERRED": 1
+  },
+  "testing_scope": "data/VALIDATION_SUMMARY.json: 125 scientific fixtures, 129 payloads, archive-derived expression/table checks; not exhaustive chemistry or native AP execution",
+  "new_fix_validation_status": "The packaged VALIDATION_SUMMARY.json controls actual execution status; the inventory is not a claim that a pending probe passed.",
+  "limits": [
+    "Finite software cases do not establish coverage of every possible chemical, molecular mechanism, OPERA schema or prediction error.",
+    "COVERED means a documented handling path exists; it does not mean exhaustive experimental or runtime verification.",
+    "FIXED_IN_4.2.1 identifies specifically added guards/interpretations; use the release validation summary to determine which probes were executed.",
+    "Missing-QMRF models, including FUB and CACO2, remain explicitly deferred."
+  ]
+}

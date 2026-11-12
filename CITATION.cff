@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this workflow and the relevant OPERA/model publications when reporting scientific results. Maintainers should confirm the author list before publication."
+type: software
+title: "OPERA QPRF Reporter"
+version: "4.2.1"
+authors:
+  - family-names: "Mansouri"
+    given-names: "Kamel"
+abstract: "A KNIME Analytics Platform 5.4 workflow for generating evidence-aware QPRF scientific review drafts from OPERA prediction CSV files."
+keywords:
+  - QSAR
+  - QPRF
+  - OPERA
+  - KNIME
+  - cheminformatics
+  - predictive toxicology

@@ -1,0 +1,21 @@
+{
+  "exact_factories": [
+    "org.knime.base.node.preproc.stringmanipulation.StringManipulationNodeFactory",
+    "org.knime.base.node.preproc.stringmanipulation.variable.StringManipulationVariableNodeFactory"
+  ],
+  "nodes_examined": 211,
+  "nodes_changed": 211,
+  "empty_configs_removed": 211,
+  "nonempty_binding_configs_preserved": 0,
+  "invariants": [
+    "Only empty top-level variables/view_variables configs removed.",
+    "All model settings and expression text preserved verbatim semantically.",
+    "Nonempty variable binding configs preserved.",
+    "Flow-variable expression references preserved."
+  ],
+  "reason": "Empty binding settings trigger native preConfigure model-settings reload, which discards the legacy compiled expression cache.",
+  "proof": "Supplied KNIME5.4 bytecode control flow; model settings and embedded flow-variable references preserved.",
+  "full_native_AP_benchmark": false,
+  "actual_KNIME54_constructor_differential_probe": "PASS: absent binding key yields null; present empty binding key yields nonnull, activating model reload",
+  "dynamic_flow_variable_reads_preserved": true
+}

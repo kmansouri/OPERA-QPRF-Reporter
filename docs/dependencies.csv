@@ -1,0 +1,10 @@
+extension,bundles,feature_ids,native_nodes,purpose,required_to_import_offline
+KNIME Analytics Platform core and Base nodes,org.knime.core; org.knime.base,org.knime.features.core.feature.group; org.knime.features.base.feature.group,170,"CSV I/O, transformations, joins, loops, component I/O, formatting, timing",True
+KNIME Java Snippet / String Manipulation and Rule Engine nodes,org.knime.jsnippets,org.knime.features.javasnippet.feature.group,234,"207 data String Manipulation, 4 variable String Manipulation, 23 Rule Engine nodes; no Java Snippet script node",True
+KNIME Expressions,org.knime.base.expressions,,40,Native multi-output Expression nodes,True
+KNIME Views,org.knime.base.views,org.knime.features.base.views.feature.group,31,"20 Text Views, 9 Table Views, 2 Bar Charts",True
+KNIME Reporting,org.knime.reporting2,org.knime.features.reporting2.feature.group,3,"Report Template Creator, Report HTML Writer, Report PDF Writer",True
+KNIME JSON-Processing,org.knime.json,,4,String to JSON and JSON Path inside optional online branches,True
+KNIME REST Client Extension,org.knime.rest,,2,GET Request inside optional online components,True
+KNIME Quick Forms,org.knime.js.quickforms,org.knime.features.js.quickforms.feature.group,4,Legacy File Upload and Value Selection input nodes,True
+Vernalis KNIME Nodes (Flow Control),com.vernalis.knime.flowcontrol,com.vernalis.knime.feature.feature.group,2,Flow Variable Value IF Switch and End IF for GUI/CLI routing,True

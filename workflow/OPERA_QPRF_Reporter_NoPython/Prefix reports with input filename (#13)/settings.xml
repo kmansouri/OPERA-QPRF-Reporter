@@ -13,7 +13,6 @@
         <entry key="insert_missing_as_null" type="xboolean" value="false" />
         <entry key="return_type" type="xstring" value="java.lang.String" />
     </config>
-    <config key="variables" />
     <config key="nodeAnnotation">
         <entry key="text" type="xstring" value="Prefix reports with input filename" />
         <entry key="contentType" type="xstring" value="text/plain" />

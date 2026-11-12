@@ -1,0 +1,2 @@
+MoleculeID,LogP_pred,LogP_predRange,AD_LogP,AD_index_LogP,Conf_index_LogP,MP_pred,MP_predRange,AD_MP,AD_index_MP,Conf_index_MP
+DEMO_CHEMICAL_001,1.25,[1.00:1.50],1,0.75,0.65,80,[70:90],1,0.70,0.60

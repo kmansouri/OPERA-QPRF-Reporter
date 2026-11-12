@@ -1,0 +1,124 @@
+{
+  "result": "PASS",
+  "package_version": "4.2.1",
+  "baseline_version": "4.2.0",
+  "tested_archive": "candidate_final_guard.knwf",
+  "tested_archive_sha256": "749847c46d821628a82324f698ec80afe1042c495132eb71b2ecd64347ed84ba",
+  "main_suite_archive_sha256": "36b98844264ca7b21f10a619121e9d6ed8d0056981e605d2042832f6db994014",
+  "covered_models": 14,
+  "coverage_extended": false,
+  "regression_scenarios": 125,
+  "regression_reports": 129,
+  "regression_view_comparisons": 3999,
+  "actual_csv": {
+    "chemicals": 8,
+    "models_per_chemical": 5,
+    "separate_reports": 40,
+    "combined_reports": 8,
+    "view_comparisons": 1488,
+    "phase_warning_source_rows": [
+      "1",
+      "4",
+      "7"
+    ],
+    "phase_warning_endpoints": [
+      "BP",
+      "MP"
+    ],
+    "point269_below_experimental_280_368": true,
+    "band150_480_contains_interval": true
+  },
+  "main_scenarios_including_each_actual_csv_report": 173,
+  "main_report_payloads": 177,
+  "main_native_view_input_comparisons": 5487,
+  "extra_targeted_tests": {
+    "content_native_expression_and_java_cases": 90,
+    "upstream_eligibility_cases": 21,
+    "mixed_neighbor_case": {
+      "eligible_pairs": 1,
+      "metrics": {
+        "mae": 25.0,
+        "rmse": 25.0,
+        "bias": 25.0
+      },
+      "observed_figure_count": 1,
+      "stored_reference_figure_count": 4
+    },
+    "domain_classification_rounding_cases": 12,
+    "duplicate_identity_grouping_cases": 2,
+    "boundary_report_payloads": 16,
+    "boundary_view_inputs": 496,
+    "late_guard_expression_comparisons": 38
+  },
+  "late_guard_binding": {
+    "only_node": "314",
+    "only_expression_changed": true,
+    "other_files_byte_identical": 561
+  },
+  "actual_supplied_knime_loaders": {
+    "headers": {
+      "count": 490,
+      "failures": 0,
+      "errors": []
+    },
+    "xml": {
+      "count": 516,
+      "failures": 0,
+      "errors": []
+    }
+  },
+  "structure": {
+    "logical_nodes": 346,
+    "logical_edges": 378,
+    "graph_preserved": true,
+    "original_online_processing_settings_equivalent": 142,
+    "GUI_preserved": true,
+    "legacy_string_nodes": 211,
+    "empty_binding_configs": 0,
+    "offline_online_child_jobs": 0,
+    "offline_HTTP_jobs": 0,
+    "chart_axes": [
+      {
+        "view": "79",
+        "method": "MANUAL",
+        "min": 0,
+        "max": 1.0
+      },
+      {
+        "view": "146",
+        "method": "MANUAL",
+        "min": 0,
+        "max": 5.0
+      }
+    ]
+  },
+  "scientific_assets": {
+    "original_QMRF_PDFs_unchanged": 14,
+    "validation_body_cells_identical": true,
+    "nonvalidation_model_metadata_identical": true,
+    "approved_asset_changes": [
+      "model_metadata.validation_html header/caption text",
+      "general_field_map.csv two BP/MP context rows",
+      "asset_manifest digest refresh"
+    ]
+  },
+  "coverage_inventory": {
+    "rows": 73,
+    "status_counts": {
+      "COVERED": 58,
+      "FIXED_IN_4.2.1": 6,
+      "DOCUMENTED_LIMIT": 8,
+      "DEFERRED": 1
+    },
+    "scope": "Interpretation coverage metadata inventory; not a runtime condition table"
+  },
+  "native_AP_execution": false,
+  "native_PDF_rendering": false,
+  "wall_clock_benchmark_performed": false,
+  "limitations": [
+    "Tests evaluate archived Java/native Expression logic and modeled table operations; they do not replace KNIME GUI/batch execution.",
+    "Rule Engine predicates were checked by an explicit reference model of their serialized rules, not native Rule Engine execution.",
+    "Native PDF pagination, CEF rendering and performance need user validation on KNIME5.4.",
+    "Online comparison fixtures are synthetic enrichment records, not live HTTP verification."
+  ]
+}

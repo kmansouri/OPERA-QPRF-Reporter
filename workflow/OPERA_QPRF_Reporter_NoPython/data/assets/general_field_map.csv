@@ -17,3 +17,5 @@ nblipinskifailures,nbLipinskiFailures
 topopolsurfair,TopoPolSurfAir
 molarrefract,MolarRefract
 combdipolpolariz,CombDipolPolariz
+bp_pred,Exported BP prediction (°C)
+mp_pred,Exported MP prediction (°C)
