@@ -1,0 +1,13 @@
+{
+  "kind": "publication-packaging-only",
+  "functional_version": "3.6.1",
+  "original_archive": "OPERA_QPRF_Reporter_NoPython_KNIME54_v3.6.1.knwf",
+  "original_archive_sha256": "b2b961ac816706f63f9da8438d9144862d61703c3647e36b66f12dd9346a9fbc",
+  "removed_nonruntime_files": [
+    "OPERA_QPRF_Reporter_NoPython/data/reference_documents/OPERA_regulatory_confidence_guidance.pdf"
+  ],
+  "portable_metadata_edits": [],
+  "all_node_settings_byte_identical": true,
+  "all_runtime_model_assets_byte_identical": true,
+  "KNIME_AP_reexecution_performed": false
+}

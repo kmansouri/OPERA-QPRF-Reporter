@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ns0:workflow-metadata xmlns:ns0="http://www.knime.org/core/node/workflow/metadata/v1.0" content-type="text/plain">
+    <ns0:last-modified>2026-11-04T21:05:04.606+00:00</ns0:last-modified>
+    <ns0:description>OPERA prediction CSV to detailed QPRF HTML and PDF reports, with bundled model documentation and graphical or command-line input.</ns0:description>
+</ns0:workflow-metadata>

@@ -1,0 +1,28 @@
+{
+  "required_user_data": [
+    "OPERA prediction CSV"
+  ],
+  "reporting_fixture": {
+    "file": "Reporting minimal example.knwf",
+    "sha256": "0992c645858c7c660beabefc2c5d837f7cdc35c1b751fd7cb99af483e8de82c8"
+  },
+  "gui_cli_reference": {
+    "file": "QSAR-ready_2.5.8_knime_4.5.knwf",
+    "sha256": "3f1c3767c48740d443e7330ba1450639f7495ba3f939a6a80542bf3609179b50"
+  },
+  "embedded_qmrfs": 14,
+  "embedded_tables": [
+    "model_metadata.csv",
+    "query_field_map.csv",
+    "neighbor_field_map.csv",
+    "descriptor_field_map.csv",
+    "model_descriptors.csv",
+    "general_field_map.csv",
+    "chemical_context.csv"
+  ],
+  "runtime_scripts": false,
+  "network_required_for_reports": false,
+  "optional_online_lookup": "PubChem candidates; gated by internet_mode",
+  "pdf_layout": "Native rich Text Views, nine native report Table Views with genuine full-cell wrapping and AUTO row height and two native Bar Charts, A4 Report Template Creator, Report PDF Writer",
+  "native_execution_verified": false
+}
