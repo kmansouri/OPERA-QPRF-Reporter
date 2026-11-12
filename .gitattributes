@@ -1,2 +1,11 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.cff text eol=lf
+# Preserve workflow bytes and embedded integrity hashes on Windows.
+# -text disables EOL conversion; XML and CSV can still have textual diffs.
+workflow/** -text
+*.pdf binary
+*.knwf binary
+*.zip binary

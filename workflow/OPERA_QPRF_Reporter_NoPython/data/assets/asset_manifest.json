@@ -1,0 +1,30 @@
+{
+  "runtime": "Native KNIME CSV Reader and standard transformations only; this compiler is a development tool and need not be delivered.",
+  "endpoint_count": 14,
+  "query_map_rows": 87,
+  "neighbor_map_rows": 70,
+  "descriptor_rows": 158,
+  "files": {
+    "chemical_context.csv": "56d317a4af96b7e53151c60caf7c0b4fbf53b40483a6c7653ca867124ef0389a",
+    "descriptor_field_map.csv": "2c75211ff8b23beb3e04cf5c9210006f1790a9a3a88b020fd171eeaf7ea0e831",
+    "general_field_map.csv": "77b96dcc857e356b10dbbcc2818eb363fcbde1da6485de57e0f80f6963c8a007",
+    "model_descriptors.csv": "9e453bf29702af64bbb63ed1e26091216322b6349f219ef8cd25913ef14fdcf8",
+    "model_metadata.csv": "057969163972198bc762c3b8473a42bf06326aaf9e36e371b554b2d39a468e9d",
+    "neighbor_field_map.csv": "a6988a4211962465413a22cb3a284977ad56cca31a549468e3aeb09e4055211a",
+    "qmrfs/AOH.pdf": "fd09d4d4ac445fff61d334228ae6379d4931076131ba70d4562a4f77d9d74851",
+    "qmrfs/BCF.pdf": "216f07886481ed63ad19408bab116e35ad12123ac119a61be2efeacdf6986f9a",
+    "qmrfs/BP.pdf": "a6f756993fde5efdf163f446fe21467dc81d6f58c17ced2af69e7b7e096e863b",
+    "qmrfs/BiodegHL.pdf": "c0d43f062468e76d216a44b6053e02f97e5ac1b72cc9f79f1eb3a72b27ce7195",
+    "qmrfs/CATMoS.pdf": "5a8d8bd5bc0d2defb8c05e05e964329254b0e54083f93401987438f3c15df689",
+    "qmrfs/HL.pdf": "ec31b3530e37af2a1564a8c8c6d3a2c69d63094583e901a97acb690cb10598af",
+    "qmrfs/KM.pdf": "5d8915b0b67fb3fcde078447b174478dbbe83ede827d1c4c1865cd13f277f9eb",
+    "qmrfs/KOA.pdf": "7f44d5d6801e06ab9df9879bf8a78ac8cf27902e258356ba9be1595fe0745641",
+    "qmrfs/KOC.pdf": "e8695328159edbcff364d39d887dd52ad17de83f13a176edd0e8c6983092589a",
+    "qmrfs/LogP.pdf": "073c5d1f4c9b22ed904ac94d87ecc63b45b82fdc5b76c405613bee56105a5e65",
+    "qmrfs/MP.pdf": "78f79db9d0c7ef5e4f08c9d2e2328b718bac1e4983ca8f27a0cb3924161f6e81",
+    "qmrfs/RBiodeg.pdf": "b0a543c1ffbe7e9f113e5dffc20ddec59e8bcf6c5b11b1abd3a31a126ee00154",
+    "qmrfs/VP.pdf": "96b83df86114d1c19349bc1ad0fa7a653b8d500453f9e92adf1864571f34f6aa",
+    "qmrfs/WS.pdf": "7030dff51e5b43d200bb803cb27d86ea3dbf93a0541852e781145f274d574059",
+    "query_field_map.csv": "52b893008e66bb9ee0a7af34eb3dc3a84818484fd59a3586de51ad098f93aeb7"
+  }
+}

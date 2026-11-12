@@ -1,0 +1,20 @@
+# Generated files and local KNIME workspaces
+.DS_Store
+Thumbs.db
+.metadata/
+.knimeLock
+*.log
+*.lck
+*.tmp
+*.bak
+**/port_*/
+**/filestore/
+**/file_store/
+**/.savedWithData
+/generated-reports/
+/local-workspace/
+/release-assets/
+/historical-snapshots/
+# Installable workflow archives belong in GitHub Releases.
+*.knwf
+# Do not ignore workflow/data/, CSV files, or PDF model documentation.

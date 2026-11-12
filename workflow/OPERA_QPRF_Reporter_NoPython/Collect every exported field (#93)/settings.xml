@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" key="settings.xml" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd">
+    <entry key="node_file" type="xstring" value="settings.xml" />
+    <config key="flow_stack" />
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory" />
+    </config>
+    <config key="model">
+        <config key="grouByColumns">
+            <config key="ExclList">
+                <entry key="array-size" type="xint" value="0" />
+            </config>
+            <entry key="keep_all_columns_selected" type="xboolean" value="false" />
+            <config key="InclList">
+                <entry key="array-size" type="xint" value="2" />
+                <entry key="0" type="xstring" value="source_row" />
+                <entry key="1" type="xstring" value="MoleculeID" />
+            </config>
+        </config>
+        <entry key="maxNoneNumericalVals" type="xint" value="10000" />
+        <entry key="enableHilite" type="xboolean" value="false" />
+        <entry key="sortInMemory" type="xboolean" value="false" />
+        <entry key="columnNamePolicy" type="xstring" value="Aggregation method (column name)" />
+        <entry key="retainOrder" type="xboolean" value="false" />
+        <entry key="inMemory" type="xboolean" value="false" />
+        <entry key="valueDelimiter" type="xstring" value="" />
+        <entry key="nodeVersion" type="xint" value="1" />
+        <config key="aggregationColumn">
+            <config key="columnNames">
+                <entry key="array-size" type="xint" value="1" />
+                <entry key="0" type="xstring" value="raw_html" />
+            </config>
+            <config key="columnTypes">
+                <entry key="array-size" type="xint" value="1" />
+                <config key="0">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.StringCell" />
+                    <entry key="is_null" type="xboolean" value="false" />
+                </config>
+            </config>
+            <config key="aggregationMethod">
+                <entry key="array-size" type="xint" value="1" />
+                <entry key="0" type="xstring" value="Concatenate_V2.4" />
+            </config>
+            <config key="inclMissingVals">
+                <entry key="array-size" type="xint" value="1" />
+                <entry key="0" type="xboolean" value="false" />
+            </config>
+        </config>
+        <config key="aggregationOperatorSettings" />
+    </config>
+    <config key="variables" />
+    <config key="nodeAnnotation">
+        <entry key="text" type="xstring" value="Collect every exported field" />
+        <entry key="contentType" type="xstring" value="text/plain" />
+        <entry key="bgcolor" type="xint" value="16777215" />
+        <entry key="x-coordinate" type="xint" value="1830" />
+        <entry key="y-coordinate" type="xint" value="3195" />
+        <entry key="width" type="xint" value="160" />
+        <entry key="height" type="xint" value="60" />
+        <entry key="alignment" type="xstring" value="CENTER" />
+        <entry key="borderSize" type="xint" value="0" />
+        <entry key="borderColor" type="xint" value="0" />
+        <entry key="defFontSize" type="xint" value="10" />
+        <entry key="annotation-version" type="xint" value="20230412" />
+        <config key="styles" />
+    </config>
+    <entry key="customDescription" type="xstring" value="Collect every exported field" />
+    <entry key="state" type="xstring" value="CONFIGURED" />
+    <entry key="factory" type="xstring" value="org.knime.base.node.preproc.groupby.GroupByNodeFactory" />
+    <entry key="node-name" type="xstring" value="GroupBy" />
+    <entry key="node-bundle-name" type="xstring" isnull="true" value="" />
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base" />
+    <entry key="node-bundle-vendor" type="xstring" isnull="true" value="" />
+    <entry key="node-bundle-version" type="xstring" value="" />
+    <entry key="node-feature-name" type="xstring" isnull="true" value="" />
+    <entry key="node-feature-symbolic-name" type="xstring" isnull="true" value="" />
+    <entry key="node-feature-vendor" type="xstring" isnull="true" value="" />
+    <entry key="node-feature-version" type="xstring" value="" />
+    <config key="factory_settings" />
+    <entry key="hasContent" type="xboolean" value="false" />
+    <entry key="isInactive" type="xboolean" value="false" />
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1" />
+            <entry key="port_dir_location" type="xstring" isnull="true" value="" />
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value="" />
+        <entry key="file_store_id" type="xstring" isnull="true" value="" />
+    </config>
+</config>
