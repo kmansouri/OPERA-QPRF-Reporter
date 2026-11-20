@@ -1,0 +1,944 @@
+{
+  "result": "PASS",
+  "version": "4.3.10",
+  "based_on": "4.3.9",
+  "compact_diagnostic_baseline": "4.3.8",
+  "prepared_date": "2026-11-17",
+  "user_requested_change": "Remove runtime salt analysis and restore compact neighbor processing; retain a static explanation of OPERA salt handling.",
+  "removed": [
+    "Salt-code extraction from formatted HTML",
+    "Salt alias/status reconciliation",
+    "Salt conflicts in target/record diagnostics",
+    "Expanded salt mapping-table rows"
+  ],
+  "retained": [
+    "Original OPERA predictions, observations, ranges and AD/confidence",
+    "All-record and qualified sensitivity statistics",
+    "Registered-ID target and repeated-record checks",
+    "Qualified structure-only correspondence",
+    "All figures and depiction cache",
+    "GUI/CLI options and automatic model selection",
+    "Offline gates and existing online enrichment",
+    "Report writer/capture sequencing and output paths"
+  ],
+  "diagnostic_node_id": "3:10012:13470",
+  "diagnostic_expressions_before": 290,
+  "diagnostic_expressions_after": 99,
+  "diagnostic_script_characters_before": 175232,
+  "diagnostic_script_characters_after": 43256,
+  "numerical_expression_strings_preserved": 30,
+  "prior_v439_user_timings_seconds": {
+    "online": 94.762,
+    "offline": 88.776
+  },
+  "current_native_runtime_benchmark_performed": false,
+  "runtime_salt_analysis": false,
+  "intentional_policy_limit": "Salt codes are not independently assessed or used to reconcile/exclude records. Supplied structural correspondence does not independently establish same material. The raw input audit remains available.",
+  "validation": {
+    "diagnostics_patch_result.json": {
+      "result": "PASS",
+      "version": "4.3.10",
+      "node": "12_Assessment_and_evidence_figures (#10012)/Summarize exported neighbor identities and exact evidence (#13470)/settings.xml",
+      "expressions": 99,
+      "baseline_expressions": 94,
+      "v439_expressions": 290,
+      "script_characters": 43256,
+      "baseline_script_characters": 36927,
+      "preserved_numeric_expression_count": 30,
+      "preserved_numeric_expressions": [
+        "_qprf434_nn_pair_1",
+        "_qprf434_nn_delta_1",
+        "_qprf434_nn_eligible_1",
+        "_qprf434_nn_keep_1",
+        "_qprf434_nn_pair_2",
+        "_qprf434_nn_delta_2",
+        "_qprf434_nn_eligible_2",
+        "_qprf434_nn_keep_2",
+        "_qprf434_nn_pair_3",
+        "_qprf434_nn_delta_3",
+        "_qprf434_nn_eligible_3",
+        "_qprf434_nn_keep_3",
+        "_qprf434_nn_pair_4",
+        "_qprf434_nn_delta_4",
+        "_qprf434_nn_eligible_4",
+        "_qprf434_nn_keep_4",
+        "_qprf434_nn_pair_5",
+        "_qprf434_nn_delta_5",
+        "_qprf434_nn_eligible_5",
+        "_qprf434_nn_keep_5",
+        "_qprf434_nn_sensitivity_n",
+        "_qprf434_nn_min_delta",
+        "_qprf434_nn_max_delta",
+        "_qprf434_nn_sensitivity_bias",
+        "_qprf434_nn_sensitivity_mae",
+        "_qprf434_nn_sensitivity_scale",
+        "_qprf434_nn_sensitivity_rmse",
+        "_qprf434_nn_class_matches",
+        "_qprf434_nn_sensitivity_class_matches",
+        "_qprf434_nn_target_response_differences"
+      ],
+      "helper_contract": [
+        "_qprf4310_nn_dtxsid_1",
+        "_qprf4310_nn_dtxsid_2",
+        "_qprf4310_nn_dtxsid_3",
+        "_qprf4310_nn_dtxsid_4",
+        "_qprf4310_nn_dtxsid_5"
+      ],
+      "salt_processing": "Removed entirely; no salt fields, reconstruction, code parsing or comparisons.",
+      "target_policy": "CAS/DTXSID token correspondence only; structure-only matches remain contextual.",
+      "legacy_full_InChIKey": "Eligible descriptive exact pairs retained, never automatically target-excluded or deduplicated as confirmed material records.",
+      "topology_changes": 0,
+      "native_execution": false
+    },
+    "diagnostics_tests_result.json": {
+      "result": "PASS",
+      "fixtures": [
+        "BP_target_duplicate_and_distinct_records",
+        "CATMoS_interval_and_one_exact",
+        "MP_target_stored_prediction_difference",
+        "different_identifier_same_parent_retained",
+        "same_identifier_different_observations",
+        "same_identifier_different_representation",
+        "DTXSID_target_matches_neighbor_metadata",
+        "DTXSID_target_matches_primary",
+        "CAS_alias_tokens_match_target",
+        "full_InChIKey_only_target_is_not_self",
+        "full_InChIKey_metadata_missing_primary_retained",
+        "repeated_full_InChIKey_not_confirmed_material_duplicate",
+        "registered_same_CAS_different_full_InChIKey_not_duplicate",
+        "SMILES_only_matches_remain_contextual",
+        "unsafe_target_text_does_not_enter_regex",
+        "all_missing",
+        "CATMoS_nonpositive_excluded",
+        "ReadyBiodeg_classes",
+        "bound_and_negative_interval_not_points",
+        "overflow_pair_excluded",
+        "tiny_values_preserved",
+        "endpoint_exact_AOH",
+        "endpoint_empty_AOH",
+        "endpoint_exact_BCF",
+        "endpoint_empty_BCF",
+        "endpoint_exact_BioDeg",
+        "endpoint_empty_BioDeg",
+        "endpoint_exact_BP",
+        "endpoint_empty_BP",
+        "endpoint_exact_HL",
+        "endpoint_empty_HL",
+        "endpoint_exact_KM",
+        "endpoint_empty_KM",
+        "endpoint_exact_KOA",
+        "endpoint_empty_KOA",
+        "endpoint_exact_Koc",
+        "endpoint_empty_Koc",
+        "endpoint_exact_LogP",
+        "endpoint_empty_LogP",
+        "endpoint_exact_MP",
+        "endpoint_empty_MP",
+        "endpoint_exact_ReadyBiodeg",
+        "endpoint_empty_ReadyBiodeg",
+        "endpoint_exact_VP",
+        "endpoint_empty_VP",
+        "endpoint_exact_WS",
+        "endpoint_empty_WS",
+        "endpoint_exact_CATMoS",
+        "endpoint_empty_CATMoS",
+        "duplicate_evidence_pattern_0",
+        "duplicate_evidence_pattern_1",
+        "duplicate_evidence_pattern_2",
+        "duplicate_evidence_pattern_3",
+        "duplicate_evidence_pattern_4",
+        "duplicate_evidence_pattern_5",
+        "duplicate_evidence_pattern_6",
+        "duplicate_evidence_pattern_7",
+        "duplicate_evidence_pattern_8",
+        "duplicate_evidence_pattern_9",
+        "duplicate_evidence_pattern_10",
+        "duplicate_evidence_pattern_11",
+        "duplicate_evidence_pattern_12",
+        "duplicate_evidence_pattern_13",
+        "duplicate_evidence_pattern_14",
+        "duplicate_evidence_pattern_15",
+        "duplicate_evidence_pattern_16",
+        "duplicate_evidence_pattern_17",
+        "duplicate_evidence_pattern_18",
+        "duplicate_evidence_pattern_19",
+        "duplicate_evidence_pattern_20",
+        "duplicate_evidence_pattern_21",
+        "duplicate_evidence_pattern_22",
+        "duplicate_evidence_pattern_23",
+        "duplicate_evidence_pattern_24",
+        "duplicate_evidence_pattern_25",
+        "duplicate_evidence_pattern_26",
+        "duplicate_evidence_pattern_27",
+        "duplicate_evidence_pattern_28",
+        "duplicate_evidence_pattern_29",
+        "duplicate_evidence_pattern_30",
+        "duplicate_evidence_pattern_31"
+      ],
+      "fixture_count": 81,
+      "expressions_reference_parsed": 99,
+      "all_covered_endpoints": [
+        "AOH",
+        "BCF",
+        "BioDeg",
+        "BP",
+        "HL",
+        "KM",
+        "KOA",
+        "Koc",
+        "LogP",
+        "MP",
+        "ReadyBiodeg",
+        "VP",
+        "WS",
+        "CATMoS"
+      ],
+      "scope": "Actual serialized native Expression strings reference-executed against independently calculated expectations; no native KNIME runtime or timing claim.",
+      "salt_runtime_removed": true,
+      "native_execution": false
+    },
+    "NARRATIVE_TESTS.json": {
+      "result": "PASS",
+      "version": "4.3.10",
+      "cases": [
+        "AOH_registered_identifier",
+        "BCF_registered_identifier",
+        "BioDeg_registered_identifier",
+        "BP_registered_identifier",
+        "HL_registered_identifier",
+        "KM_registered_identifier",
+        "KOA_registered_identifier",
+        "Koc_registered_identifier",
+        "LogP_registered_identifier",
+        "MP_registered_identifier",
+        "ReadyBiodeg_registered_identifier",
+        "VP_registered_identifier",
+        "WS_registered_identifier",
+        "CATMoS_registered_identifier",
+        "DTXSID_without_graph",
+        "full_InChIKey_only_context",
+        "same_parent_different_registered_ID",
+        "punctuated_identifier_not_regex_replacement",
+        "benzylsodium_parent_qualified_context",
+        "no_exported_ranks_no_fabrication",
+        "AOH_static_Section6_note",
+        "BCF_static_Section6_note",
+        "BioDeg_static_Section6_note",
+        "BP_static_Section6_note",
+        "HL_static_Section6_note",
+        "KM_static_Section6_note",
+        "KOA_static_Section6_note",
+        "Koc_static_Section6_note",
+        "LogP_static_Section6_note",
+        "MP_static_Section6_note",
+        "ReadyBiodeg_static_Section6_note",
+        "VP_static_Section6_note",
+        "WS_static_Section6_note",
+        "CATMoS_static_Section6_note"
+      ],
+      "fixture_count": 34,
+      "serialized_display_expressions": 38,
+      "changed_expressions_reference_parse": 32,
+      "node_expression_count_unchanged": 147,
+      "unchanged_raw_evidence_and_diagnostic_flags": true,
+      "literal_dollar_and_backslash_safe": true,
+      "all_14_endpoint_section6_notes_tested": true,
+      "static_salt_note_endpoints": [
+        "LogP",
+        "MP",
+        "BP",
+        "VP",
+        "WS",
+        "CATMoS"
+      ],
+      "no_runtime_salt_dependencies_or_new_helper_columns": true,
+      "native_KNIME_execution": false,
+      "scope": "Reference interpreter executes the actual serialized Expression strings; no native KNIME or CEF/PDF execution claimed."
+    },
+    "independent_validation.json": {
+      "result": "PASS",
+      "version": "4.3.10",
+      "report_derived_fixture_count": 25,
+      "report_derived_results": [
+        {
+          "source_row": "1",
+          "endpoint": "BP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 1.8,
+              "RMSE": 4.024922359499621,
+              "bias": -1.8
+            },
+            "sensitivity": {
+              "n": 2,
+              "MAE": 4.5,
+              "RMSE": 6.3639610306789285,
+              "bias": -4.5
+            }
+          },
+          "target_matches": 2,
+          "repeated_records": 2
+        },
+        {
+          "source_row": "1",
+          "endpoint": "CATMoS",
+          "metrics": {
+            "all": {
+              "n": 1,
+              "MAE": 365.52,
+              "RMSE": 365.52,
+              "bias": 365.52
+            },
+            "sensitivity": {
+              "n": 1,
+              "MAE": 365.52,
+              "RMSE": 365.52,
+              "bias": 365.52
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "1",
+          "endpoint": "LogP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 0.23600000000000004,
+              "RMSE": 0.35849686191095176,
+              "bias": 0.09200000000000001
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 0.24000000000000002,
+              "RMSE": 0.38542184681203534,
+              "bias": 0.17
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "1",
+          "endpoint": "MP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 41.0,
+              "RMSE": 51.56549233741495,
+              "bias": -11.4
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 26.5,
+              "RMSE": 29.5550334122633,
+              "bias": 10.5
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "1",
+          "endpoint": "VP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 1.6,
+              "RMSE": 2.280350850198276,
+              "bias": 0.4
+            },
+            "sensitivity": {
+              "n": 5,
+              "MAE": 1.6,
+              "RMSE": 2.280350850198276,
+              "bias": 0.4
+            }
+          },
+          "target_matches": 0,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "2",
+          "endpoint": "BP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 0.6,
+              "RMSE": 1.3416407864998738,
+              "bias": 0.6
+            },
+            "sensitivity": {
+              "n": 3,
+              "MAE": 1.0,
+              "RMSE": 1.7320508075688772,
+              "bias": 1.0
+            }
+          },
+          "target_matches": 0,
+          "repeated_records": 2
+        },
+        {
+          "source_row": "2",
+          "endpoint": "CATMoS",
+          "metrics": {
+            "all": {
+              "n": 1,
+              "MAE": 1572.14,
+              "RMSE": 1572.14,
+              "bias": -1572.14
+            },
+            "sensitivity": {
+              "n": 0,
+              "MAE": null,
+              "RMSE": null,
+              "bias": null
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "2",
+          "endpoint": "LogP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 0.26999999999999996,
+              "RMSE": 0.3066920279368213,
+              "bias": 0.07799999999999999
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 0.27249999999999996,
+              "RMSE": 0.31729323976410206,
+              "bias": 0.0325
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "2",
+          "endpoint": "MP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 36.8,
+              "RMSE": 43.11380289420083,
+              "bias": -4.4
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 39.25,
+              "RMSE": 46.273642605699415,
+              "bias": 1.25
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "2",
+          "endpoint": "VP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 2.0,
+              "RMSE": 2.1908902300206643,
+              "bias": 0.4
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 1.75,
+              "RMSE": 1.9364916731037085,
+              "bias": 1.25
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "3",
+          "endpoint": "BP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 7.4,
+              "RMSE": 8.660254037844387,
+              "bias": 5.0
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 5.5,
+              "RMSE": 6.123724356957945,
+              "bias": 2.5
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "3",
+          "endpoint": "CATMoS",
+          "metrics": {
+            "all": {
+              "n": 3,
+              "MAE": 1851.0033333333333,
+              "RMSE": 1855.9380221961435,
+              "bias": -1851.0033333333333
+            },
+            "sensitivity": {
+              "n": 3,
+              "MAE": 1851.0033333333333,
+              "RMSE": 1855.9380221961435,
+              "bias": -1851.0033333333333
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "3",
+          "endpoint": "LogP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 0.14000000000000004,
+              "RMSE": 0.16601204775557712,
+              "bias": -0.040000000000000036
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 0.11250000000000004,
+              "RMSE": 0.13720422734012253,
+              "bias": 0.012499999999999956
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "3",
+          "endpoint": "MP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 28.2,
+              "RMSE": 34.24324750954558,
+              "bias": 9.0
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 19.25,
+              "RMSE": 21.017849556983702,
+              "bias": -4.75
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "3",
+          "endpoint": "VP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 0.2,
+              "RMSE": 0.4472135954999579,
+              "bias": -0.2
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 0.25,
+              "RMSE": 0.5,
+              "bias": -0.25
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "4",
+          "endpoint": "BP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 1.8,
+              "RMSE": 4.024922359499621,
+              "bias": -1.8
+            },
+            "sensitivity": {
+              "n": 2,
+              "MAE": 4.5,
+              "RMSE": 6.3639610306789285,
+              "bias": -4.5
+            }
+          },
+          "target_matches": 2,
+          "repeated_records": 2
+        },
+        {
+          "source_row": "4",
+          "endpoint": "CATMoS",
+          "metrics": {
+            "all": {
+              "n": 1,
+              "MAE": 365.52,
+              "RMSE": 365.52,
+              "bias": 365.52
+            },
+            "sensitivity": {
+              "n": 1,
+              "MAE": 365.52,
+              "RMSE": 365.52,
+              "bias": 365.52
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "4",
+          "endpoint": "LogP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 0.23600000000000004,
+              "RMSE": 0.35849686191095176,
+              "bias": 0.09200000000000001
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 0.24000000000000002,
+              "RMSE": 0.38542184681203534,
+              "bias": 0.17
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "4",
+          "endpoint": "MP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 41.0,
+              "RMSE": 51.56549233741495,
+              "bias": -11.4
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 26.5,
+              "RMSE": 29.5550334122633,
+              "bias": 10.5
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "4",
+          "endpoint": "VP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 1.6,
+              "RMSE": 2.280350850198276,
+              "bias": 0.4
+            },
+            "sensitivity": {
+              "n": 5,
+              "MAE": 1.6,
+              "RMSE": 2.280350850198276,
+              "bias": 0.4
+            }
+          },
+          "target_matches": 0,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "5",
+          "endpoint": "BP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 0.6,
+              "RMSE": 1.3416407864998738,
+              "bias": 0.6
+            },
+            "sensitivity": {
+              "n": 3,
+              "MAE": 1.0,
+              "RMSE": 1.7320508075688772,
+              "bias": 1.0
+            }
+          },
+          "target_matches": 0,
+          "repeated_records": 2
+        },
+        {
+          "source_row": "5",
+          "endpoint": "CATMoS",
+          "metrics": {
+            "all": {
+              "n": 1,
+              "MAE": 1572.14,
+              "RMSE": 1572.14,
+              "bias": -1572.14
+            },
+            "sensitivity": {
+              "n": 0,
+              "MAE": null,
+              "RMSE": null,
+              "bias": null
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "5",
+          "endpoint": "LogP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 0.26999999999999996,
+              "RMSE": 0.3066920279368213,
+              "bias": 0.07799999999999999
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 0.27249999999999996,
+              "RMSE": 0.31729323976410206,
+              "bias": 0.0325
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "5",
+          "endpoint": "MP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 36.8,
+              "RMSE": 43.11380289420083,
+              "bias": -4.4
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 39.25,
+              "RMSE": 46.273642605699415,
+              "bias": 1.25
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        },
+        {
+          "source_row": "5",
+          "endpoint": "VP",
+          "metrics": {
+            "all": {
+              "n": 5,
+              "MAE": 2.0,
+              "RMSE": 2.1908902300206643,
+              "bias": 0.4
+            },
+            "sensitivity": {
+              "n": 4,
+              "MAE": 1.75,
+              "RMSE": 1.9364916731037085,
+              "bias": 1.25
+            }
+          },
+          "target_matches": 1,
+          "repeated_records": 0
+        }
+      ],
+      "adversarial_fixture_count": 14,
+      "adversarial_fixtures": [
+        "same_CAS_excluded",
+        "DTXSID_metadata_target_excluded",
+        "same_parent_different_CAS_retained",
+        "SMILES_only_not_self_or_identified",
+        "anonymous_same_parent_not_self",
+        "full_InChIKey_primary_not_self_but_retained",
+        "full_InChIKey_metadata_not_self_but_retained",
+        "two_structure_only_records_not_collapsed_as_material",
+        "identical_registered_records_once",
+        "different_observations_remain_separate",
+        "case_sensitive_supplied_SMILES_in_record_key",
+        "invalid_target_regex_not_interpolated",
+        "censored_response_stays_constraint",
+        "missing_response_stays_missing"
+      ],
+      "graph_checks": {
+        "graphs": 25,
+        "factories_unchanged": true
+      },
+      "dependency_checks": {
+        "native_expression_nodes_parsed": 54,
+        "expression_counts": {
+          "18_Local_SMILES_structure_cache (#10018)/Read supplied SMILES without changing chemical identity (#13001)/settings.xml": 3,
+          "18_Local_SMILES_structure_cache (#10018)/Name target structure join key (#13004)/settings.xml": 1,
+          "18_Local_SMILES_structure_cache (#10018)/Share image strings across six figure roles (#13012)/settings.xml": 6,
+          "18_Local_SMILES_structure_cache (#10018)/Keep text key while typing molecular input (#13007)/settings.xml": 1,
+          "06_Neighbor_identity_and_structural_context (#10006)/Retain raw observed and reference neighbor values (#4503)/settings.xml": 20,
+          "17_Original_source_row_audit (#10017)/Shared raw source audit calculations 6 (#6006)/settings.xml": 3,
+          "17_Original_source_row_audit (#10017)/Shared raw source audit calculations 5 (#6005)/settings.xml": 3,
+          "02_Detect_models_and_retain_typed_evidence (#10002)/Normalize absent query evidence to empty text (#4502)/settings.xml": 10,
+          "02_Detect_models_and_retain_typed_evidence (#10002)/Retain raw query evidence before formatting (#4501)/settings.xml": 10,
+          "13_Chemical_and_response_rationale (#10013)/Shared chemical and response rationale calculations 1 (#6001)/settings.xml": 9,
+          "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml": 147,
+          "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml": 15,
+          "12_Assessment_and_evidence_figures (#10012)/Summarize exported neighbor identities and exact evidence (#13470)/settings.xml": 99,
+          "12_Assessment_and_evidence_figures (#10012)/Build target and nearest-neighbor structure-response figure (#337)/settings.xml": 104,
+          "12_Assessment_and_evidence_figures (#10012)/Normalize optional structure keys (#13102)/settings.xml": 6,
+          "16_Native_report_views_and_files (#10016)/Read the current report group vector figures (#13201)/settings.xml": 1,
+          "16_Native_report_views_and_files (#10016)/Name complete SVG figure text (#13205)/settings.xml": 1,
+          "16_Native_report_views_and_files (#10016)/Shared native report and files calculations 4 (#6004)/settings.xml": 8,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared descriptors table shared preparation (#262)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table shared preparation (#267)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared pathway table shared preparation (#264)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table shared preparation (#268)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Prepare all report narrative fragments (#247)/settings.xml": 37,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared adequacy table shared preparation (#265)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared pathway table prepare complete record (#244)/settings.xml": 3,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared descriptors table prepare complete record (#243)/settings.xml": 3,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared adequacy table shared preparation (#266)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared adequacy table prepare complete record (#245)/settings.xml": 3,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table prepare complete record (#246)/settings.xml": 3,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared descriptors table shared preparation (#261)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared pathway table shared preparation (#263)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table prepare complete record (#242)/settings.xml": 5,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared domain table shared preparation (#253)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared fields table shared preparation (#251)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Prepare all report narrative fragments (#247)/settings.xml": 39,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Cover table read five cells (#286)/settings.xml": 5,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Cover table prepare row (#284)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared validation table shared preparation (#256)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table shared preparation (#257)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared fields table shared preparation (#252)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Residual table read five cells (#266)/settings.xml": 5,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared validation table prepare complete record (#241)/settings.xml": 5,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared domain table shared preparation (#254)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared fields table prepare complete record (#239)/settings.xml": 4,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared identity table prepare complete record (#238)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared domain table prepare complete record (#240)/settings.xml": 3,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table shared preparation (#258)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Cover table read model summaries (#280)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Residual table read exact source rows (#260)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Residual table prepare logical row (#264)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared identity table shared preparation (#249)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared validation table shared preparation (#255)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared identity table shared preparation (#250)/settings.xml": 2,
+          "09_Join_shared_evidence_once (#10009)/Normalize absent neighbor values after left join (#4504)/settings.xml": 20
+        },
+        "new_helper_names_resolved": [
+          "_qprf4310_nn_dtxsid_1",
+          "_qprf4310_nn_dtxsid_2",
+          "_qprf4310_nn_dtxsid_3",
+          "_qprf4310_nn_dtxsid_4",
+          "_qprf4310_nn_dtxsid_5"
+        ],
+        "no_old_runtime_salt_or_form_helper_dependencies": true,
+        "preexisting_input_dependencies_preserved": [
+          [
+            "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+            "pdf_section_2",
+            [
+              "model_names"
+            ]
+          ],
+          [
+            "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+            "pdf_section_3",
+            [
+              "model_names"
+            ]
+          ],
+          [
+            "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+            "pdf_section_4",
+            [
+              "model_names"
+            ]
+          ],
+          [
+            "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+            "pdf_section_5",
+            [
+              "model_names"
+            ]
+          ],
+          [
+            "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+            "pdf_section_6",
+            [
+              "model_names"
+            ]
+          ],
+          [
+            "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+            "pdf_section_7",
+            [
+              "model_names"
+            ]
+          ],
+          [
+            "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+            "pdf_section_8",
+            [
+              "model_names"
+            ]
+          ]
+        ]
+      },
+      "narrative_checks": {
+        "report_derived_rank_notice_checks": 125,
+        "same_parent_different_identifier_case_qualified": true,
+        "static_salt_note_endpoint_checks": 14,
+        "documented_salt_models": [
+          "BP",
+          "CATMoS",
+          "LogP",
+          "MP",
+          "VP",
+          "WS"
+        ],
+        "no_missing_salt_or_conflict_panel": true
+      },
+      "baseline_expression_count": 290,
+      "current_expression_count": 99,
+      "scope": "Independent reference execution of actual serialized native expressions and static graph/grammar/dependency checks. PDF-derived fixtures are not original input reconstruction. No native KNIME import, execution, PDF capture, GUI responsiveness or performance timing is claimed."
+    }
+  },
+  "graphs": 25,
+  "connections": 696,
+  "native_nodes": 551,
+  "factory_types": 51,
+  "topology_and_factories_unchanged": true,
+  "historical_qmrfs_unchanged": 14,
+  "changed_native_files": [
+    "02_Detect_models_and_retain_typed_evidence (#10002)/Interpret AD and output fields (#32)/settings.xml",
+    "06_Neighbor_identity_and_structural_context (#10006)/Format all neighbor evidence (#248)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Summarize exported neighbor identities and exact evidence (#13470)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+    "workflow.knime"
+  ],
+  "new_nodes": 0,
+  "new_network_requests": 0,
+  "new_chemistry_calculations": 0,
+  "native_KNIME_5_4_executed": false,
+  "limits": [
+    "Reference and static validation do not establish native import/execution or final pagination.",
+    "Actual speed improvement must be measured on the same input in KNIME 5.4."
+  ]
+}

@@ -1,0 +1,6371 @@
+{
+  "result": "PASS",
+  "package_version": "4.3.15",
+  "baseline": "4.3.14",
+  "checks": {
+    "diag_refactor_result.json": {
+      "result": "PASS",
+      "replaced_stage_id": 13470,
+      "metanode_folder": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)",
+      "internal_uid": "_qprf4315_diag_uid",
+      "source_columns": [
+        "MoleculeID",
+        "_qprf430_fig_e1_num",
+        "_qprf430_fig_e1_valid",
+        "_qprf430_fig_e2_num",
+        "_qprf430_fig_e2_valid",
+        "_qprf430_fig_e3_num",
+        "_qprf430_fig_e3_valid",
+        "_qprf430_fig_e4_num",
+        "_qprf430_fig_e4_valid",
+        "_qprf430_fig_e5_num",
+        "_qprf430_fig_e5_valid",
+        "_qprf430_fig_p0_num",
+        "_qprf430_fig_p0_valid",
+        "_qprf430_fig_p1_num",
+        "_qprf430_fig_p1_valid",
+        "_qprf430_fig_p2_num",
+        "_qprf430_fig_p2_valid",
+        "_qprf430_fig_p3_num",
+        "_qprf430_fig_p3_valid",
+        "_qprf430_fig_p4_num",
+        "_qprf430_fig_p4_valid",
+        "_qprf430_fig_p5_num",
+        "_qprf430_fig_p5_valid",
+        "endpoint",
+        "figure_cas_1",
+        "figure_cas_2",
+        "figure_cas_3",
+        "figure_cas_4",
+        "figure_cas_5",
+        "figure_observed_1",
+        "figure_observed_2",
+        "figure_observed_3",
+        "figure_observed_4",
+        "figure_observed_5",
+        "figure_reference_1",
+        "figure_reference_2",
+        "figure_reference_3",
+        "figure_reference_4",
+        "figure_reference_5",
+        "figure_smiles_0",
+        "figure_smiles_1",
+        "figure_smiles_2",
+        "figure_smiles_3",
+        "figure_smiles_4",
+        "figure_smiles_5",
+        "neighbor_html",
+        "unit"
+      ],
+      "source_column_count": 47,
+      "original_output_columns": [
+        "_qprf434_nn_target_id",
+        "_qprf434_nn_target_smiles",
+        "_qprf4310_nn_dtxsid_1",
+        "_qprf434_nn_id_1",
+        "_qprf434_nn_smiles_1",
+        "_qprf434_nn_observed_1",
+        "_qprf434_nn_predicted_1",
+        "_qprf434_nn_active_1",
+        "_qprf434_nn_key_1",
+        "_qprf434_nn_target_1",
+        "_qprf434_nn_repeat_key_1",
+        "_qprf434_nn_repeat_record_1",
+        "_qprf434_nn_pair_1",
+        "_qprf434_nn_delta_1",
+        "_qprf434_nn_eligible_1",
+        "_qprf434_nn_keep_1",
+        "_qprf434_nn_constraint_1",
+        "_qprf4310_nn_dtxsid_2",
+        "_qprf434_nn_id_2",
+        "_qprf434_nn_smiles_2",
+        "_qprf434_nn_observed_2",
+        "_qprf434_nn_predicted_2",
+        "_qprf434_nn_active_2",
+        "_qprf434_nn_key_2",
+        "_qprf434_nn_target_2",
+        "_qprf434_nn_repeat_key_2",
+        "_qprf434_nn_repeat_record_2",
+        "_qprf434_nn_pair_2",
+        "_qprf434_nn_delta_2",
+        "_qprf434_nn_eligible_2",
+        "_qprf434_nn_keep_2",
+        "_qprf434_nn_constraint_2",
+        "_qprf4310_nn_dtxsid_3",
+        "_qprf434_nn_id_3",
+        "_qprf434_nn_smiles_3",
+        "_qprf434_nn_observed_3",
+        "_qprf434_nn_predicted_3",
+        "_qprf434_nn_active_3",
+        "_qprf434_nn_key_3",
+        "_qprf434_nn_target_3",
+        "_qprf434_nn_repeat_key_3",
+        "_qprf434_nn_repeat_record_3",
+        "_qprf434_nn_pair_3",
+        "_qprf434_nn_delta_3",
+        "_qprf434_nn_eligible_3",
+        "_qprf434_nn_keep_3",
+        "_qprf434_nn_constraint_3",
+        "_qprf4310_nn_dtxsid_4",
+        "_qprf434_nn_id_4",
+        "_qprf434_nn_smiles_4",
+        "_qprf434_nn_observed_4",
+        "_qprf434_nn_predicted_4",
+        "_qprf434_nn_active_4",
+        "_qprf434_nn_key_4",
+        "_qprf434_nn_target_4",
+        "_qprf434_nn_repeat_key_4",
+        "_qprf434_nn_repeat_record_4",
+        "_qprf434_nn_pair_4",
+        "_qprf434_nn_delta_4",
+        "_qprf434_nn_eligible_4",
+        "_qprf434_nn_keep_4",
+        "_qprf434_nn_constraint_4",
+        "_qprf4310_nn_dtxsid_5",
+        "_qprf434_nn_id_5",
+        "_qprf434_nn_smiles_5",
+        "_qprf434_nn_observed_5",
+        "_qprf434_nn_predicted_5",
+        "_qprf434_nn_active_5",
+        "_qprf434_nn_key_5",
+        "_qprf434_nn_target_5",
+        "_qprf434_nn_repeat_key_5",
+        "_qprf434_nn_repeat_record_5",
+        "_qprf434_nn_pair_5",
+        "_qprf434_nn_delta_5",
+        "_qprf434_nn_eligible_5",
+        "_qprf434_nn_keep_5",
+        "_qprf434_nn_constraint_5",
+        "_qprf434_nn_records",
+        "_qprf434_nn_identified",
+        "_qprf434_nn_unique",
+        "_qprf434_nn_target_matches",
+        "_qprf434_nn_repeat_records",
+        "_qprf434_nn_exact_pairs",
+        "_qprf434_nn_constraints",
+        "_qprf434_nn_missing_experiments",
+        "_qprf434_nn_sensitivity_n",
+        "_qprf434_nn_unknown_identity",
+        "_qprf434_nn_min_delta",
+        "_qprf434_nn_max_delta",
+        "_qprf434_nn_sensitivity_bias",
+        "_qprf434_nn_sensitivity_mae",
+        "_qprf434_nn_sensitivity_scale",
+        "_qprf434_nn_sensitivity_rmse",
+        "_qprf434_nn_class_matches",
+        "_qprf434_nn_sensitivity_class_matches",
+        "_qprf434_nn_target_response_differences",
+        "_qprf434_nn_unit",
+        "qprf434_neighbor_summary_html",
+        "qprf434_neighbor_quality_html"
+      ],
+      "preserved_original_output_count": 99,
+      "stage_expression_counts": [
+        32,
+        30,
+        20,
+        12,
+        8,
+        1,
+        1
+      ],
+      "largest_expression_stage": 32,
+      "old_monolithic_expressions": 99,
+      "added_internal_InChIKey_cache_outputs": 5,
+      "native_internal_nodes": 14,
+      "expression_nodes": 7,
+      "column_filters": 4,
+      "joiners": 1,
+      "temporary_key_nodes": 1,
+      "new_molecular_calculations": 0,
+      "new_network_calls": 0,
+      "native_KNIME_executed": false,
+      "timing_benchmark_performed": false,
+      "intentional_semantic_fix": "A nonmissing DTXSID field contributes to rank active-information status, preventing negative unknown-identity counts for DTXSID-only records. Matching, duplicate, exact-pair and statistical rules remain unchanged.",
+      "original_all_record_and_retained_statistical_scripts_byte_identical": true,
+      "row_key_note": "Unique ordinal join preserves one output per source row. KNIME Joiner may regenerate internal RowKeys; source_row/endpoint/MoleculeID and all input columns remain present.",
+      "internal_node_paths": {
+        "1": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Unique temporary row key (#1)/settings.xml",
+        "2": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Keep only diagnostic source fields (#2)/settings.xml",
+        "3": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/01 Normalize identifiers and raw responses (#3)/settings.xml",
+        "4": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Release HTML audit after extracting identifiers (#4)/settings.xml",
+        "5": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/02 Identity correspondence and exact-pair flags (#5)/settings.xml",
+        "6": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/03 Repeated records and retained membership (#6)/settings.xml",
+        "7": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/04 Materialize counts and discrepancy bounds (#7)/settings.xml",
+        "8": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/05 Scaled errors and classification agreement (#8)/settings.xml",
+        "9": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/06 Format local response summary (#9)/settings.xml",
+        "10": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/07 Format evidence quality and sensitivity (#10)/settings.xml",
+        "11": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Publish the original diagnostic output contract (#11)/settings.xml",
+        "12": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Reattach diagnostics to unchanged source row (#12)/settings.xml",
+        "13": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Remove the temporary row key (#13)/settings.xml",
+        "14": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Restore the original diagnostic column order (#14)/settings.xml"
+      },
+      "column_resorters": 1,
+      "public_diagnostic_column_order_explicitly_restored": true
+    },
+    "diag_own_checks.json": {
+      "result": "PASS",
+      "xml_config_keys_valid": true,
+      "stage_dependencies_resolve": true,
+      "stage_expression_counts": [
+        [
+          3,
+          32
+        ],
+        [
+          5,
+          30
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          10,
+          1
+        ]
+      ],
+      "temporary_uid_append_schema_matches_known_template": true,
+      "large_HTML_payload_dropped_after_normalization": true,
+      "cached_InChIKeys_materialized_once": 5,
+      "original_diagnostic_outputs": 99,
+      "temporary_outputs_removed_at_publication": 6,
+      "native_KNIME_executed": false,
+      "explicit_final_column_order": [
+        "_qprf4315_diag_uid",
+        "_qprf434_nn_target_id",
+        "_qprf434_nn_target_smiles",
+        "_qprf4310_nn_dtxsid_1",
+        "_qprf434_nn_id_1",
+        "_qprf434_nn_smiles_1",
+        "_qprf434_nn_observed_1",
+        "_qprf434_nn_predicted_1",
+        "_qprf434_nn_active_1",
+        "_qprf434_nn_key_1",
+        "_qprf434_nn_target_1",
+        "_qprf434_nn_repeat_key_1",
+        "_qprf434_nn_repeat_record_1",
+        "_qprf434_nn_pair_1",
+        "_qprf434_nn_delta_1",
+        "_qprf434_nn_eligible_1",
+        "_qprf434_nn_keep_1",
+        "_qprf434_nn_constraint_1",
+        "_qprf4310_nn_dtxsid_2",
+        "_qprf434_nn_id_2",
+        "_qprf434_nn_smiles_2",
+        "_qprf434_nn_observed_2",
+        "_qprf434_nn_predicted_2",
+        "_qprf434_nn_active_2",
+        "_qprf434_nn_key_2",
+        "_qprf434_nn_target_2",
+        "_qprf434_nn_repeat_key_2",
+        "_qprf434_nn_repeat_record_2",
+        "_qprf434_nn_pair_2",
+        "_qprf434_nn_delta_2",
+        "_qprf434_nn_eligible_2",
+        "_qprf434_nn_keep_2",
+        "_qprf434_nn_constraint_2",
+        "_qprf4310_nn_dtxsid_3",
+        "_qprf434_nn_id_3",
+        "_qprf434_nn_smiles_3",
+        "_qprf434_nn_observed_3",
+        "_qprf434_nn_predicted_3",
+        "_qprf434_nn_active_3",
+        "_qprf434_nn_key_3",
+        "_qprf434_nn_target_3",
+        "_qprf434_nn_repeat_key_3",
+        "_qprf434_nn_repeat_record_3",
+        "_qprf434_nn_pair_3",
+        "_qprf434_nn_delta_3",
+        "_qprf434_nn_eligible_3",
+        "_qprf434_nn_keep_3",
+        "_qprf434_nn_constraint_3",
+        "_qprf4310_nn_dtxsid_4",
+        "_qprf434_nn_id_4",
+        "_qprf434_nn_smiles_4",
+        "_qprf434_nn_observed_4",
+        "_qprf434_nn_predicted_4",
+        "_qprf434_nn_active_4",
+        "_qprf434_nn_key_4",
+        "_qprf434_nn_target_4",
+        "_qprf434_nn_repeat_key_4",
+        "_qprf434_nn_repeat_record_4",
+        "_qprf434_nn_pair_4",
+        "_qprf434_nn_delta_4",
+        "_qprf434_nn_eligible_4",
+        "_qprf434_nn_keep_4",
+        "_qprf434_nn_constraint_4",
+        "_qprf4310_nn_dtxsid_5",
+        "_qprf434_nn_id_5",
+        "_qprf434_nn_smiles_5",
+        "_qprf434_nn_observed_5",
+        "_qprf434_nn_predicted_5",
+        "_qprf434_nn_active_5",
+        "_qprf434_nn_key_5",
+        "_qprf434_nn_target_5",
+        "_qprf434_nn_repeat_key_5",
+        "_qprf434_nn_repeat_record_5",
+        "_qprf434_nn_pair_5",
+        "_qprf434_nn_delta_5",
+        "_qprf434_nn_eligible_5",
+        "_qprf434_nn_keep_5",
+        "_qprf434_nn_constraint_5",
+        "_qprf434_nn_records",
+        "_qprf434_nn_identified",
+        "_qprf434_nn_unique",
+        "_qprf434_nn_target_matches",
+        "_qprf434_nn_repeat_records",
+        "_qprf434_nn_exact_pairs",
+        "_qprf434_nn_constraints",
+        "_qprf434_nn_missing_experiments",
+        "_qprf434_nn_sensitivity_n",
+        "_qprf434_nn_unknown_identity",
+        "_qprf434_nn_min_delta",
+        "_qprf434_nn_max_delta",
+        "_qprf434_nn_sensitivity_bias",
+        "_qprf434_nn_sensitivity_mae",
+        "_qprf434_nn_sensitivity_scale",
+        "_qprf434_nn_sensitivity_rmse",
+        "_qprf434_nn_class_matches",
+        "_qprf434_nn_sensitivity_class_matches",
+        "_qprf434_nn_target_response_differences",
+        "_qprf434_nn_unit",
+        "qprf434_neighbor_summary_html",
+        "qprf434_neighbor_quality_html"
+      ],
+      "known_ColumnResorter_template_used": true,
+      "native_internal_nodes": 14
+    },
+    "independent_reference_result.json": {
+      "result": "PASS",
+      "reference_cases": 256,
+      "covered_endpoints": [
+        "AOH",
+        "BCF",
+        "BioDeg",
+        "BP",
+        "HL",
+        "KM",
+        "KOA",
+        "Koc",
+        "LogP",
+        "MP",
+        "ReadyBiodeg",
+        "VP",
+        "WS",
+        "CATMoS"
+      ],
+      "outputs": 99,
+      "type_categories": {
+        "String": 35,
+        "Boolean": 40,
+        "Integer-count": 13,
+        "Double": 11
+      },
+      "output_contract": {
+        "_qprf434_nn_target_id": "String",
+        "_qprf434_nn_target_smiles": "String",
+        "_qprf4310_nn_dtxsid_1": "String",
+        "_qprf434_nn_id_1": "String",
+        "_qprf434_nn_smiles_1": "String",
+        "_qprf434_nn_observed_1": "String",
+        "_qprf434_nn_predicted_1": "String",
+        "_qprf434_nn_active_1": "Boolean",
+        "_qprf434_nn_key_1": "String",
+        "_qprf434_nn_target_1": "Boolean",
+        "_qprf434_nn_repeat_key_1": "Boolean",
+        "_qprf434_nn_repeat_record_1": "Boolean",
+        "_qprf434_nn_pair_1": "Boolean",
+        "_qprf434_nn_delta_1": "Double",
+        "_qprf434_nn_eligible_1": "Boolean",
+        "_qprf434_nn_keep_1": "Boolean",
+        "_qprf434_nn_constraint_1": "Boolean",
+        "_qprf4310_nn_dtxsid_2": "String",
+        "_qprf434_nn_id_2": "String",
+        "_qprf434_nn_smiles_2": "String",
+        "_qprf434_nn_observed_2": "String",
+        "_qprf434_nn_predicted_2": "String",
+        "_qprf434_nn_active_2": "Boolean",
+        "_qprf434_nn_key_2": "String",
+        "_qprf434_nn_target_2": "Boolean",
+        "_qprf434_nn_repeat_key_2": "Boolean",
+        "_qprf434_nn_repeat_record_2": "Boolean",
+        "_qprf434_nn_pair_2": "Boolean",
+        "_qprf434_nn_delta_2": "Double",
+        "_qprf434_nn_eligible_2": "Boolean",
+        "_qprf434_nn_keep_2": "Boolean",
+        "_qprf434_nn_constraint_2": "Boolean",
+        "_qprf4310_nn_dtxsid_3": "String",
+        "_qprf434_nn_id_3": "String",
+        "_qprf434_nn_smiles_3": "String",
+        "_qprf434_nn_observed_3": "String",
+        "_qprf434_nn_predicted_3": "String",
+        "_qprf434_nn_active_3": "Boolean",
+        "_qprf434_nn_key_3": "String",
+        "_qprf434_nn_target_3": "Boolean",
+        "_qprf434_nn_repeat_key_3": "Boolean",
+        "_qprf434_nn_repeat_record_3": "Boolean",
+        "_qprf434_nn_pair_3": "Boolean",
+        "_qprf434_nn_delta_3": "Double",
+        "_qprf434_nn_eligible_3": "Boolean",
+        "_qprf434_nn_keep_3": "Boolean",
+        "_qprf434_nn_constraint_3": "Boolean",
+        "_qprf4310_nn_dtxsid_4": "String",
+        "_qprf434_nn_id_4": "String",
+        "_qprf434_nn_smiles_4": "String",
+        "_qprf434_nn_observed_4": "String",
+        "_qprf434_nn_predicted_4": "String",
+        "_qprf434_nn_active_4": "Boolean",
+        "_qprf434_nn_key_4": "String",
+        "_qprf434_nn_target_4": "Boolean",
+        "_qprf434_nn_repeat_key_4": "Boolean",
+        "_qprf434_nn_repeat_record_4": "Boolean",
+        "_qprf434_nn_pair_4": "Boolean",
+        "_qprf434_nn_delta_4": "Double",
+        "_qprf434_nn_eligible_4": "Boolean",
+        "_qprf434_nn_keep_4": "Boolean",
+        "_qprf434_nn_constraint_4": "Boolean",
+        "_qprf4310_nn_dtxsid_5": "String",
+        "_qprf434_nn_id_5": "String",
+        "_qprf434_nn_smiles_5": "String",
+        "_qprf434_nn_observed_5": "String",
+        "_qprf434_nn_predicted_5": "String",
+        "_qprf434_nn_active_5": "Boolean",
+        "_qprf434_nn_key_5": "String",
+        "_qprf434_nn_target_5": "Boolean",
+        "_qprf434_nn_repeat_key_5": "Boolean",
+        "_qprf434_nn_repeat_record_5": "Boolean",
+        "_qprf434_nn_pair_5": "Boolean",
+        "_qprf434_nn_delta_5": "Double",
+        "_qprf434_nn_eligible_5": "Boolean",
+        "_qprf434_nn_keep_5": "Boolean",
+        "_qprf434_nn_constraint_5": "Boolean",
+        "_qprf434_nn_records": "Integer-count",
+        "_qprf434_nn_identified": "Integer-count",
+        "_qprf434_nn_unique": "Integer-count",
+        "_qprf434_nn_target_matches": "Integer-count",
+        "_qprf434_nn_repeat_records": "Integer-count",
+        "_qprf434_nn_exact_pairs": "Integer-count",
+        "_qprf434_nn_constraints": "Integer-count",
+        "_qprf434_nn_missing_experiments": "Integer-count",
+        "_qprf434_nn_sensitivity_n": "Integer-count",
+        "_qprf434_nn_unknown_identity": "Integer-count",
+        "_qprf434_nn_min_delta": "Double",
+        "_qprf434_nn_max_delta": "Double",
+        "_qprf434_nn_sensitivity_bias": "Double",
+        "_qprf434_nn_sensitivity_mae": "Double",
+        "_qprf434_nn_sensitivity_scale": "Double",
+        "_qprf434_nn_sensitivity_rmse": "Double",
+        "_qprf434_nn_class_matches": "Integer-count",
+        "_qprf434_nn_sensitivity_class_matches": "Integer-count",
+        "_qprf434_nn_target_response_differences": "Integer-count",
+        "_qprf434_nn_unit": "String",
+        "qprf434_neighbor_summary_html": "String",
+        "qprf434_neighbor_quality_html": "String"
+      },
+      "cases": [
+        {
+          "case": "actual_BP",
+          "endpoint": "BP",
+          "exact_pairs": 5,
+          "retained_pairs": 2
+        },
+        {
+          "case": "actual_MP",
+          "endpoint": "MP",
+          "exact_pairs": 5,
+          "retained_pairs": 4
+        },
+        {
+          "case": "actual_LogP",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 4
+        },
+        {
+          "case": "actual_VP",
+          "endpoint": "VP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "actual_CATMoS",
+          "endpoint": "CATMoS",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "AOH_base",
+          "endpoint": "AOH",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "AOH_missing",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "AOH_constraints",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "AOH_nonfinite",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "BCF_base",
+          "endpoint": "BCF",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "BCF_missing",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "BCF_constraints",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "BCF_nonfinite",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "BioDeg_base",
+          "endpoint": "BioDeg",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "BioDeg_missing",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "BioDeg_constraints",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "BioDeg_nonfinite",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "BP_base",
+          "endpoint": "BP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "BP_missing",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "BP_constraints",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "BP_nonfinite",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "HL_base",
+          "endpoint": "HL",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "HL_missing",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "HL_constraints",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "HL_nonfinite",
+          "endpoint": "HL",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "KM_base",
+          "endpoint": "KM",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "KM_missing",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "KM_constraints",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "KM_nonfinite",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "KOA_base",
+          "endpoint": "KOA",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "KOA_missing",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "KOA_constraints",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "KOA_nonfinite",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "Koc_base",
+          "endpoint": "Koc",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "Koc_missing",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "Koc_constraints",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "Koc_nonfinite",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "LogP_base",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "LogP_missing",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "LogP_constraints",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "LogP_nonfinite",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "MP_base",
+          "endpoint": "MP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "MP_missing",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "MP_constraints",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "MP_nonfinite",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "ReadyBiodeg_base",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "ReadyBiodeg_missing",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "ReadyBiodeg_constraints",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "ReadyBiodeg_nonfinite",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "VP_base",
+          "endpoint": "VP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "VP_missing",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "VP_constraints",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "VP_nonfinite",
+          "endpoint": "VP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "WS_base",
+          "endpoint": "WS",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "WS_missing",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "WS_constraints",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "WS_nonfinite",
+          "endpoint": "WS",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "CATMoS_base",
+          "endpoint": "CATMoS",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "CATMoS_missing",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "CATMoS_constraints",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "CATMoS_nonfinite",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "identical_registered_records",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 1
+        },
+        {
+          "case": "raw_response_and_SMILES_case_distinctions",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 4
+        },
+        {
+          "case": "DTXSID_only_inactive_but_identified",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "InChiKey_only_not_registered_dedup",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "SMILES_only_not_retained",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 0
+        },
+        {
+          "case": "case_insensitive_target_case_sensitive_key",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 0
+        },
+        {
+          "case": "registered_token_boundaries",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 0
+        },
+        {
+          "case": "key_delimiter_escaping",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "all_zero_errors",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "eligible_residual_limit",
+          "endpoint": "LogP",
+          "exact_pairs": 2,
+          "retained_pairs": 2
+        },
+        {
+          "case": "subtraction_overflow",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "scaled_RMSE_no_square_overflow",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "HTML_rounding_boundaries",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5
+        },
+        {
+          "case": "target_difference_without_exact_observation",
+          "endpoint": "LogP",
+          "exact_pairs": 3,
+          "retained_pairs": 1
+        },
+        {
+          "case": "HTML_escaping_and_unknown_identifiers",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_0",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_1",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_2",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_3",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_4",
+          "endpoint": "HL",
+          "exact_pairs": 2,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_5",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_6",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_7",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_8",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_9",
+          "endpoint": "MP",
+          "exact_pairs": 2,
+          "retained_pairs": 2
+        },
+        {
+          "case": "random_10",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_11",
+          "endpoint": "VP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_12",
+          "endpoint": "WS",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_13",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_14",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_15",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_16",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_17",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_18",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_19",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_20",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_21",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_22",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_23",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_24",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_25",
+          "endpoint": "VP",
+          "exact_pairs": 2,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_26",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_27",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_28",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_29",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_30",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_31",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_32",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_33",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_34",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_35",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_36",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_37",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_38",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_39",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_40",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_41",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_42",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_43",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_44",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_45",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_46",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_47",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_48",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_49",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_50",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_51",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_52",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_53",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_54",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_55",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_56",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_57",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_58",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_59",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_60",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_61",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_62",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_63",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_64",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_65",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_66",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_67",
+          "endpoint": "VP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_68",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_69",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_70",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_71",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_72",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_73",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_74",
+          "endpoint": "HL",
+          "exact_pairs": 2,
+          "retained_pairs": 2
+        },
+        {
+          "case": "random_75",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_76",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_77",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_78",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_79",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_80",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_81",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_82",
+          "endpoint": "WS",
+          "exact_pairs": 2,
+          "retained_pairs": 2
+        },
+        {
+          "case": "random_83",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_84",
+          "endpoint": "AOH",
+          "exact_pairs": 2,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_85",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_86",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_87",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_88",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_89",
+          "endpoint": "KM",
+          "exact_pairs": 3,
+          "retained_pairs": 2
+        },
+        {
+          "case": "random_90",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_91",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_92",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_93",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_94",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_95",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_96",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_97",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_98",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_99",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_100",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_101",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_102",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_103",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_104",
+          "endpoint": "KOA",
+          "exact_pairs": 2,
+          "retained_pairs": 2
+        },
+        {
+          "case": "random_105",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_106",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_107",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_108",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_109",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_110",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_111",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_112",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_113",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_114",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_115",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_116",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_117",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_118",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_119",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_120",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_121",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_122",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_123",
+          "endpoint": "VP",
+          "exact_pairs": 2,
+          "retained_pairs": 2
+        },
+        {
+          "case": "random_124",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_125",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_126",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_127",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_128",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_129",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_130",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_131",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_132",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_133",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_134",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_135",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_136",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_137",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_138",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_139",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_140",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_141",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_142",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_143",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_144",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_145",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_146",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_147",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_148",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_149",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_150",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_151",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_152",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_153",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_154",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_155",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_156",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_157",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_158",
+          "endpoint": "HL",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_159",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_160",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_161",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_162",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_163",
+          "endpoint": "MP",
+          "exact_pairs": 2,
+          "retained_pairs": 2
+        },
+        {
+          "case": "random_164",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_165",
+          "endpoint": "VP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_166",
+          "endpoint": "WS",
+          "exact_pairs": 1,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_167",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_168",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_169",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_170",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_171",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_172",
+          "endpoint": "HL",
+          "exact_pairs": 2,
+          "retained_pairs": 2
+        },
+        {
+          "case": "random_173",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_174",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_175",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_176",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_177",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1
+        },
+        {
+          "case": "random_178",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        },
+        {
+          "case": "random_179",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0
+        }
+      ],
+      "native_KNIME_executed": false,
+      "known_baseline_edgecase": "DTXSID-only inactive ranks can make unknown_identity negative; parity preserves existing contract."
+    },
+    "independent_new_validation.json": {
+      "result": "PASS",
+      "version": "4.3.15",
+      "differential_cases": 256,
+      "actual_report_cases": [
+        "actual_BP",
+        "actual_MP",
+        "actual_LogP",
+        "actual_VP",
+        "actual_CATMoS"
+      ],
+      "covered_endpoints": [
+        "AOH",
+        "BCF",
+        "BioDeg",
+        "BP",
+        "HL",
+        "KM",
+        "KOA",
+        "Koc",
+        "LogP",
+        "MP",
+        "ReadyBiodeg",
+        "VP",
+        "WS",
+        "CATMoS"
+      ],
+      "compared_outputs_per_case": 99,
+      "value_comparisons": 25344,
+      "output_type_categories": {
+        "String": 35,
+        "Boolean": 40,
+        "Integer-count": 13,
+        "Double": 11
+      },
+      "legacy_reference_and_independent_math_agree": true,
+      "intentional_DTXSID_information_fix_cases": [
+        {
+          "case": "DTXSID_only_inactive_but_identified",
+          "changed_outputs": [
+            "_qprf434_nn_active_1",
+            "_qprf434_nn_records",
+            "_qprf434_nn_missing_experiments",
+            "_qprf434_nn_unknown_identity",
+            "qprf434_neighbor_quality_html"
+          ],
+          "old_records": 0,
+          "new_records": 1,
+          "old_unknown": -1,
+          "new_unknown": 0
+        },
+        {
+          "case": "random_129",
+          "changed_outputs": [
+            "_qprf434_nn_active_2",
+            "_qprf434_nn_records",
+            "_qprf434_nn_missing_experiments",
+            "_qprf434_nn_unknown_identity",
+            "qprf434_neighbor_quality_html"
+          ],
+          "old_records": 4,
+          "new_records": 5,
+          "old_unknown": -1,
+          "new_unknown": 0
+        },
+        {
+          "case": "random_165",
+          "changed_outputs": [
+            "_qprf434_nn_active_3",
+            "_qprf434_nn_records",
+            "_qprf434_nn_missing_experiments",
+            "_qprf434_nn_unknown_identity",
+            "qprf434_neighbor_quality_html"
+          ],
+          "old_records": 4,
+          "new_records": 5,
+          "old_unknown": -1,
+          "new_unknown": 0
+        }
+      ],
+      "all_other_legacy_values_preserved": true,
+      "multirow_unique_join_cases": 37,
+      "duplicate_visible_identifiers_preserve_association": true,
+      "empty_input_schema_flow_structurally_checked": true,
+      "empty_input_rows": 0,
+      "input_payloads_preserved": true,
+      "input_and_original99_output_column_order_preserved": true,
+      "large_payload_excluded_from_diagnostic_stages": true,
+      "HTML_audit_released_after_identifier_extraction": true,
+      "contract": {
+        "internal_nodes": 14,
+        "internal_connections": 16,
+        "expression_outputs_including5cachehelpers": 104,
+        "max_expression_stage": 32,
+        "external_diagnostic_columns": 47,
+        "parent_port_connections": [
+          {
+            "sourceID": 13470,
+            "destID": -1,
+            "sourcePort": 0,
+            "destPort": 0
+          },
+          {
+            "sourceID": 337,
+            "destID": 13470,
+            "sourcePort": 1,
+            "destPort": 0
+          }
+        ],
+        "numeric_and_formatting_scripts_identical": [
+          "_qprf434_nn_delta_1",
+          "_qprf434_nn_delta_2",
+          "_qprf434_nn_delta_3",
+          "_qprf434_nn_delta_4",
+          "_qprf434_nn_delta_5",
+          "_qprf434_nn_records",
+          "_qprf434_nn_identified",
+          "_qprf434_nn_unique",
+          "_qprf434_nn_target_matches",
+          "_qprf434_nn_repeat_records",
+          "_qprf434_nn_exact_pairs",
+          "_qprf434_nn_constraints",
+          "_qprf434_nn_missing_experiments",
+          "_qprf434_nn_sensitivity_n",
+          "_qprf434_nn_unknown_identity",
+          "_qprf434_nn_min_delta",
+          "_qprf434_nn_max_delta",
+          "_qprf434_nn_sensitivity_bias",
+          "_qprf434_nn_sensitivity_mae",
+          "_qprf434_nn_sensitivity_scale",
+          "_qprf434_nn_sensitivity_rmse",
+          "_qprf434_nn_class_matches",
+          "_qprf434_nn_sensitivity_class_matches",
+          "_qprf434_nn_target_response_differences",
+          "_qprf434_nn_unit",
+          "qprf434_neighbor_summary_html",
+          "qprf434_neighbor_quality_html"
+        ],
+        "new_runtime_factories": [
+          "org.knime.base.expressions.node.row.mapper.ExpressionRowMapperNodeFactory",
+          "org.knime.base.node.preproc.columnresorter.ColumnResorterNodeFactory",
+          "org.knime.base.node.preproc.filter.column.DataColumnSpecFilterNodeFactory",
+          "org.knime.base.node.preproc.joiner.Joiner2NodeFactory",
+          "org.knime.base.node.preproc.stringmanipulation.StringManipulationNodeFactory"
+        ]
+      },
+      "stage_trace_column_counts": {
+        "1": 183,
+        "2": 48,
+        "3": 80,
+        "4": 79,
+        "5": 109,
+        "6": 129,
+        "7": 141,
+        "8": 149,
+        "9": 150,
+        "10": 151,
+        "11": 100,
+        "14": 100,
+        "12": 282,
+        "13": 281
+      },
+      "semantic_cases": [
+        {
+          "case": "actual_BP",
+          "endpoint": "BP",
+          "exact_pairs": 5,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "actual_MP",
+          "endpoint": "MP",
+          "exact_pairs": 5,
+          "retained_pairs": 4,
+          "legacy_differences": []
+        },
+        {
+          "case": "actual_LogP",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 4,
+          "legacy_differences": []
+        },
+        {
+          "case": "actual_VP",
+          "endpoint": "VP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "actual_CATMoS",
+          "endpoint": "CATMoS",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "AOH_base",
+          "endpoint": "AOH",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "AOH_missing",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "AOH_constraints",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "AOH_nonfinite",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "BCF_base",
+          "endpoint": "BCF",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "BCF_missing",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "BCF_constraints",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "BCF_nonfinite",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "BioDeg_base",
+          "endpoint": "BioDeg",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "BioDeg_missing",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "BioDeg_constraints",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "BioDeg_nonfinite",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "BP_base",
+          "endpoint": "BP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "BP_missing",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "BP_constraints",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "BP_nonfinite",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "HL_base",
+          "endpoint": "HL",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "HL_missing",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "HL_constraints",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "HL_nonfinite",
+          "endpoint": "HL",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "KM_base",
+          "endpoint": "KM",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "KM_missing",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "KM_constraints",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "KM_nonfinite",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "KOA_base",
+          "endpoint": "KOA",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "KOA_missing",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "KOA_constraints",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "KOA_nonfinite",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "Koc_base",
+          "endpoint": "Koc",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "Koc_missing",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "Koc_constraints",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "Koc_nonfinite",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "LogP_base",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "LogP_missing",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "LogP_constraints",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "LogP_nonfinite",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "MP_base",
+          "endpoint": "MP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "MP_missing",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "MP_constraints",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "MP_nonfinite",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "ReadyBiodeg_base",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "ReadyBiodeg_missing",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "ReadyBiodeg_constraints",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "ReadyBiodeg_nonfinite",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "VP_base",
+          "endpoint": "VP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "VP_missing",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "VP_constraints",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "VP_nonfinite",
+          "endpoint": "VP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "WS_base",
+          "endpoint": "WS",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "WS_missing",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "WS_constraints",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "WS_nonfinite",
+          "endpoint": "WS",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "CATMoS_base",
+          "endpoint": "CATMoS",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "CATMoS_missing",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "CATMoS_constraints",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "CATMoS_nonfinite",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "identical_registered_records",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "raw_response_and_SMILES_case_distinctions",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 4,
+          "legacy_differences": []
+        },
+        {
+          "case": "DTXSID_only_inactive_but_identified",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": [
+            "_qprf434_nn_active_1",
+            "_qprf434_nn_records",
+            "_qprf434_nn_missing_experiments",
+            "_qprf434_nn_unknown_identity",
+            "qprf434_neighbor_quality_html"
+          ]
+        },
+        {
+          "case": "InChiKey_only_not_registered_dedup",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "SMILES_only_not_retained",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "case_insensitive_target_case_sensitive_key",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "registered_token_boundaries",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "key_delimiter_escaping",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "all_zero_errors",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "eligible_residual_limit",
+          "endpoint": "LogP",
+          "exact_pairs": 2,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "subtraction_overflow",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "scaled_RMSE_no_square_overflow",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "HTML_rounding_boundaries",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "legacy_differences": []
+        },
+        {
+          "case": "target_difference_without_exact_observation",
+          "endpoint": "LogP",
+          "exact_pairs": 3,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "HTML_escaping_and_unknown_identifiers",
+          "endpoint": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_0",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_1",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_2",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_3",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_4",
+          "endpoint": "HL",
+          "exact_pairs": 2,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_5",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_6",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_7",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_8",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_9",
+          "endpoint": "MP",
+          "exact_pairs": 2,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_10",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_11",
+          "endpoint": "VP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_12",
+          "endpoint": "WS",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_13",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_14",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_15",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_16",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_17",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_18",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_19",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_20",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_21",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_22",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_23",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_24",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_25",
+          "endpoint": "VP",
+          "exact_pairs": 2,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_26",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_27",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_28",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_29",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_30",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_31",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_32",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_33",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_34",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_35",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_36",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_37",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_38",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_39",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_40",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_41",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_42",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_43",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_44",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_45",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_46",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_47",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_48",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_49",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_50",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_51",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_52",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_53",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_54",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_55",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_56",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_57",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_58",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_59",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_60",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_61",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_62",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_63",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_64",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_65",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_66",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_67",
+          "endpoint": "VP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_68",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_69",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_70",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_71",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_72",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_73",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_74",
+          "endpoint": "HL",
+          "exact_pairs": 2,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_75",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_76",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_77",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_78",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_79",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_80",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_81",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_82",
+          "endpoint": "WS",
+          "exact_pairs": 2,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_83",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_84",
+          "endpoint": "AOH",
+          "exact_pairs": 2,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_85",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_86",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_87",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_88",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_89",
+          "endpoint": "KM",
+          "exact_pairs": 3,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_90",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_91",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_92",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_93",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_94",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_95",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_96",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_97",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_98",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_99",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_100",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_101",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_102",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_103",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_104",
+          "endpoint": "KOA",
+          "exact_pairs": 2,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_105",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_106",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_107",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_108",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_109",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_110",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_111",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_112",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_113",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_114",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_115",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_116",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_117",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_118",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_119",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_120",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_121",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_122",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_123",
+          "endpoint": "VP",
+          "exact_pairs": 2,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_124",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_125",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_126",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_127",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_128",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_129",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": [
+            "_qprf434_nn_active_2",
+            "_qprf434_nn_records",
+            "_qprf434_nn_missing_experiments",
+            "_qprf434_nn_unknown_identity",
+            "qprf434_neighbor_quality_html"
+          ]
+        },
+        {
+          "case": "random_130",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_131",
+          "endpoint": "KM",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_132",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_133",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_134",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_135",
+          "endpoint": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_136",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_137",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_138",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_139",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_140",
+          "endpoint": "AOH",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_141",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_142",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_143",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_144",
+          "endpoint": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_145",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_146",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_147",
+          "endpoint": "Koc",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_148",
+          "endpoint": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_149",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_150",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_151",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_152",
+          "endpoint": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_153",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_154",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_155",
+          "endpoint": "BCF",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_156",
+          "endpoint": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_157",
+          "endpoint": "BP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_158",
+          "endpoint": "HL",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_159",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_160",
+          "endpoint": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_161",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_162",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_163",
+          "endpoint": "MP",
+          "exact_pairs": 2,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_164",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_165",
+          "endpoint": "VP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": [
+            "_qprf434_nn_active_3",
+            "_qprf434_nn_records",
+            "_qprf434_nn_missing_experiments",
+            "_qprf434_nn_unknown_identity",
+            "qprf434_neighbor_quality_html"
+          ]
+        },
+        {
+          "case": "random_166",
+          "endpoint": "WS",
+          "exact_pairs": 1,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_167",
+          "endpoint": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_168",
+          "endpoint": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_169",
+          "endpoint": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_170",
+          "endpoint": "BioDeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_171",
+          "endpoint": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_172",
+          "endpoint": "HL",
+          "exact_pairs": 2,
+          "retained_pairs": 2,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_173",
+          "endpoint": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_174",
+          "endpoint": "KOA",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_175",
+          "endpoint": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_176",
+          "endpoint": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_177",
+          "endpoint": "MP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_178",
+          "endpoint": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        },
+        {
+          "case": "random_179",
+          "endpoint": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "legacy_differences": []
+        }
+      ],
+      "native_KNIME_executed": false,
+      "native_runtime_benchmark_performed": false,
+      "limitations": [
+        "Standard node semantics are reference-executed, not a native KNIME run.",
+        "Native KNIME Joiner may regenerate RowKeys; row association is checked by unique ordinal key. Native output ordering is not benchmarked or established by this reference emulator.",
+        "No claim of speed-up until native timing is supplied."
+      ]
+    },
+    "independent_pipeline_validation.json": {
+      "result": "PASS",
+      "version": "4.3.15",
+      "full_report_reference_cases": 75,
+      "actual_report_models": [
+        "BP",
+        "MP",
+        "LogP",
+        "VP",
+        "CATMoS"
+      ],
+      "covered_models": [
+        "AOH",
+        "BCF",
+        "BioDeg",
+        "BP",
+        "HL",
+        "KM",
+        "KOA",
+        "Koc",
+        "LogP",
+        "MP",
+        "ReadyBiodeg",
+        "VP",
+        "WS",
+        "CATMoS"
+      ],
+      "combined_model_commentaries": 6,
+      "native_commentary_fragments": {
+        "BP": [
+          "qprf_shared_fragment_437"
+        ],
+        "MP": [
+          "qprf_shared_fragment_437"
+        ],
+        "LogP": [
+          "qprf_shared_fragment_437"
+        ],
+        "VP": [
+          "qprf_shared_fragment_437"
+        ],
+        "CATMoS": [
+          "qprf_shared_fragment_437"
+        ],
+        "ReadyBiodeg": [
+          "qprf_shared_fragment_128"
+        ]
+      },
+      "empty_residual_branch128": true,
+      "actual_residual_branch437": true,
+      "offline_online_commentary_parity": true,
+      "structure": {
+        "graphs": 26,
+        "old_parent_node_set_preserved": true,
+        "parent_edges_only_native_to_meta_port_conversion": true,
+        "input_network_cache_subtrees_preserved": [
+          "04_Optional_online_query_context (#10004)",
+          "05_Optional_online_neighbor_context (#10005)",
+          "18_Local_SMILES_structure_cache (#10018)",
+          "Choose OPERA file and options (#3)"
+        ],
+        "native_expression_nodes_grammar_parsed": 60,
+        "numeric_figure_and_AD_java_preserved": true,
+        "original_constraint_expressions": 28,
+        "scientific_assets_byte_identical": true,
+        "writer_and_loop_nodes_byte_identical": true,
+        "no_runtime_scripts": true
+      },
+      "diagnostic_contract": {
+        "result": "PASS",
+        "version": "4.3.15",
+        "differential_cases": 256,
+        "actual_report_cases": [
+          "actual_BP",
+          "actual_MP",
+          "actual_LogP",
+          "actual_VP",
+          "actual_CATMoS"
+        ],
+        "covered_endpoints": [
+          "AOH",
+          "BCF",
+          "BioDeg",
+          "BP",
+          "HL",
+          "KM",
+          "KOA",
+          "Koc",
+          "LogP",
+          "MP",
+          "ReadyBiodeg",
+          "VP",
+          "WS",
+          "CATMoS"
+        ],
+        "compared_outputs_per_case": 99,
+        "value_comparisons": 25344,
+        "output_type_categories": {
+          "String": 35,
+          "Boolean": 40,
+          "Integer-count": 13,
+          "Double": 11
+        },
+        "legacy_reference_and_independent_math_agree": true,
+        "intentional_DTXSID_information_fix_cases": [
+          {
+            "case": "DTXSID_only_inactive_but_identified",
+            "changed_outputs": [
+              "_qprf434_nn_active_1",
+              "_qprf434_nn_records",
+              "_qprf434_nn_missing_experiments",
+              "_qprf434_nn_unknown_identity",
+              "qprf434_neighbor_quality_html"
+            ],
+            "old_records": 0,
+            "new_records": 1,
+            "old_unknown": -1,
+            "new_unknown": 0
+          },
+          {
+            "case": "random_129",
+            "changed_outputs": [
+              "_qprf434_nn_active_2",
+              "_qprf434_nn_records",
+              "_qprf434_nn_missing_experiments",
+              "_qprf434_nn_unknown_identity",
+              "qprf434_neighbor_quality_html"
+            ],
+            "old_records": 4,
+            "new_records": 5,
+            "old_unknown": -1,
+            "new_unknown": 0
+          },
+          {
+            "case": "random_165",
+            "changed_outputs": [
+              "_qprf434_nn_active_3",
+              "_qprf434_nn_records",
+              "_qprf434_nn_missing_experiments",
+              "_qprf434_nn_unknown_identity",
+              "qprf434_neighbor_quality_html"
+            ],
+            "old_records": 4,
+            "new_records": 5,
+            "old_unknown": -1,
+            "new_unknown": 0
+          }
+        ],
+        "all_other_legacy_values_preserved": true,
+        "multirow_unique_join_cases": 37,
+        "duplicate_visible_identifiers_preserve_association": true,
+        "empty_input_schema_flow_structurally_checked": true,
+        "empty_input_rows": 0,
+        "input_payloads_preserved": true,
+        "input_and_original99_output_column_order_preserved": true,
+        "large_payload_excluded_from_diagnostic_stages": true,
+        "HTML_audit_released_after_identifier_extraction": true,
+        "contract": {
+          "internal_nodes": 14,
+          "internal_connections": 16,
+          "expression_outputs_including5cachehelpers": 104,
+          "max_expression_stage": 32,
+          "external_diagnostic_columns": 47,
+          "parent_port_connections": [
+            {
+              "sourceID": 13470,
+              "destID": -1,
+              "sourcePort": 0,
+              "destPort": 0
+            },
+            {
+              "sourceID": 337,
+              "destID": 13470,
+              "sourcePort": 1,
+              "destPort": 0
+            }
+          ],
+          "numeric_and_formatting_scripts_identical": [
+            "_qprf434_nn_delta_1",
+            "_qprf434_nn_delta_2",
+            "_qprf434_nn_delta_3",
+            "_qprf434_nn_delta_4",
+            "_qprf434_nn_delta_5",
+            "_qprf434_nn_records",
+            "_qprf434_nn_identified",
+            "_qprf434_nn_unique",
+            "_qprf434_nn_target_matches",
+            "_qprf434_nn_repeat_records",
+            "_qprf434_nn_exact_pairs",
+            "_qprf434_nn_constraints",
+            "_qprf434_nn_missing_experiments",
+            "_qprf434_nn_sensitivity_n",
+            "_qprf434_nn_unknown_identity",
+            "_qprf434_nn_min_delta",
+            "_qprf434_nn_max_delta",
+            "_qprf434_nn_sensitivity_bias",
+            "_qprf434_nn_sensitivity_mae",
+            "_qprf434_nn_sensitivity_scale",
+            "_qprf434_nn_sensitivity_rmse",
+            "_qprf434_nn_class_matches",
+            "_qprf434_nn_sensitivity_class_matches",
+            "_qprf434_nn_target_response_differences",
+            "_qprf434_nn_unit",
+            "qprf434_neighbor_summary_html",
+            "qprf434_neighbor_quality_html"
+          ],
+          "new_runtime_factories": [
+            "org.knime.base.expressions.node.row.mapper.ExpressionRowMapperNodeFactory",
+            "org.knime.base.node.preproc.columnresorter.ColumnResorterNodeFactory",
+            "org.knime.base.node.preproc.filter.column.DataColumnSpecFilterNodeFactory",
+            "org.knime.base.node.preproc.joiner.Joiner2NodeFactory",
+            "org.knime.base.node.preproc.stringmanipulation.StringManipulationNodeFactory"
+          ]
+        },
+        "stage_trace_column_counts": {
+          "1": 183,
+          "2": 48,
+          "3": 80,
+          "4": 79,
+          "5": 109,
+          "6": 129,
+          "7": 141,
+          "8": 149,
+          "9": 150,
+          "10": 151,
+          "11": 100,
+          "14": 100,
+          "12": 282,
+          "13": 281
+        },
+        "semantic_cases": [
+          {
+            "case": "actual_BP",
+            "endpoint": "BP",
+            "exact_pairs": 5,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "actual_MP",
+            "endpoint": "MP",
+            "exact_pairs": 5,
+            "retained_pairs": 4,
+            "legacy_differences": []
+          },
+          {
+            "case": "actual_LogP",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 4,
+            "legacy_differences": []
+          },
+          {
+            "case": "actual_VP",
+            "endpoint": "VP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "actual_CATMoS",
+            "endpoint": "CATMoS",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "AOH_base",
+            "endpoint": "AOH",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "AOH_missing",
+            "endpoint": "AOH",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "AOH_constraints",
+            "endpoint": "AOH",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "AOH_nonfinite",
+            "endpoint": "AOH",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "BCF_base",
+            "endpoint": "BCF",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "BCF_missing",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "BCF_constraints",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "BCF_nonfinite",
+            "endpoint": "BCF",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "BioDeg_base",
+            "endpoint": "BioDeg",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "BioDeg_missing",
+            "endpoint": "BioDeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "BioDeg_constraints",
+            "endpoint": "BioDeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "BioDeg_nonfinite",
+            "endpoint": "BioDeg",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "BP_base",
+            "endpoint": "BP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "BP_missing",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "BP_constraints",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "BP_nonfinite",
+            "endpoint": "BP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "HL_base",
+            "endpoint": "HL",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "HL_missing",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "HL_constraints",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "HL_nonfinite",
+            "endpoint": "HL",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "KM_base",
+            "endpoint": "KM",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "KM_missing",
+            "endpoint": "KM",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "KM_constraints",
+            "endpoint": "KM",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "KM_nonfinite",
+            "endpoint": "KM",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "KOA_base",
+            "endpoint": "KOA",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "KOA_missing",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "KOA_constraints",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "KOA_nonfinite",
+            "endpoint": "KOA",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "Koc_base",
+            "endpoint": "Koc",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "Koc_missing",
+            "endpoint": "Koc",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "Koc_constraints",
+            "endpoint": "Koc",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "Koc_nonfinite",
+            "endpoint": "Koc",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "LogP_base",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "LogP_missing",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "LogP_constraints",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "LogP_nonfinite",
+            "endpoint": "LogP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "MP_base",
+            "endpoint": "MP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "MP_missing",
+            "endpoint": "MP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "MP_constraints",
+            "endpoint": "MP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "MP_nonfinite",
+            "endpoint": "MP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "ReadyBiodeg_base",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "ReadyBiodeg_missing",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "ReadyBiodeg_constraints",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "ReadyBiodeg_nonfinite",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "VP_base",
+            "endpoint": "VP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "VP_missing",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "VP_constraints",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "VP_nonfinite",
+            "endpoint": "VP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "WS_base",
+            "endpoint": "WS",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "WS_missing",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "WS_constraints",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "WS_nonfinite",
+            "endpoint": "WS",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "CATMoS_base",
+            "endpoint": "CATMoS",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "CATMoS_missing",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "CATMoS_constraints",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "CATMoS_nonfinite",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "identical_registered_records",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "raw_response_and_SMILES_case_distinctions",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 4,
+            "legacy_differences": []
+          },
+          {
+            "case": "DTXSID_only_inactive_but_identified",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": [
+              "_qprf434_nn_active_1",
+              "_qprf434_nn_records",
+              "_qprf434_nn_missing_experiments",
+              "_qprf434_nn_unknown_identity",
+              "qprf434_neighbor_quality_html"
+            ]
+          },
+          {
+            "case": "InChiKey_only_not_registered_dedup",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "SMILES_only_not_retained",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "case_insensitive_target_case_sensitive_key",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "registered_token_boundaries",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "key_delimiter_escaping",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "all_zero_errors",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "eligible_residual_limit",
+            "endpoint": "LogP",
+            "exact_pairs": 2,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "subtraction_overflow",
+            "endpoint": "LogP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "scaled_RMSE_no_square_overflow",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "HTML_rounding_boundaries",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 5,
+            "legacy_differences": []
+          },
+          {
+            "case": "target_difference_without_exact_observation",
+            "endpoint": "LogP",
+            "exact_pairs": 3,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "HTML_escaping_and_unknown_identifiers",
+            "endpoint": "LogP",
+            "exact_pairs": 5,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_0",
+            "endpoint": "AOH",
+            "exact_pairs": 1,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_1",
+            "endpoint": "BCF",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_2",
+            "endpoint": "BioDeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_3",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_4",
+            "endpoint": "HL",
+            "exact_pairs": 2,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_5",
+            "endpoint": "KM",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_6",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_7",
+            "endpoint": "Koc",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_8",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_9",
+            "endpoint": "MP",
+            "exact_pairs": 2,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_10",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_11",
+            "endpoint": "VP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_12",
+            "endpoint": "WS",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_13",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_14",
+            "endpoint": "AOH",
+            "exact_pairs": 1,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_15",
+            "endpoint": "BCF",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_16",
+            "endpoint": "BioDeg",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_17",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_18",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_19",
+            "endpoint": "KM",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_20",
+            "endpoint": "KOA",
+            "exact_pairs": 1,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_21",
+            "endpoint": "Koc",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_22",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_23",
+            "endpoint": "MP",
+            "exact_pairs": 1,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_24",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_25",
+            "endpoint": "VP",
+            "exact_pairs": 2,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_26",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_27",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_28",
+            "endpoint": "AOH",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_29",
+            "endpoint": "BCF",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_30",
+            "endpoint": "BioDeg",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_31",
+            "endpoint": "BP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_32",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_33",
+            "endpoint": "KM",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_34",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_35",
+            "endpoint": "Koc",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_36",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_37",
+            "endpoint": "MP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_38",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_39",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_40",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_41",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_42",
+            "endpoint": "AOH",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_43",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_44",
+            "endpoint": "BioDeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_45",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_46",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_47",
+            "endpoint": "KM",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_48",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_49",
+            "endpoint": "Koc",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_50",
+            "endpoint": "LogP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_51",
+            "endpoint": "MP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_52",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_53",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_54",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_55",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_56",
+            "endpoint": "AOH",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_57",
+            "endpoint": "BCF",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_58",
+            "endpoint": "BioDeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_59",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_60",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_61",
+            "endpoint": "KM",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_62",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_63",
+            "endpoint": "Koc",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_64",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_65",
+            "endpoint": "MP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_66",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_67",
+            "endpoint": "VP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_68",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_69",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_70",
+            "endpoint": "AOH",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_71",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_72",
+            "endpoint": "BioDeg",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_73",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_74",
+            "endpoint": "HL",
+            "exact_pairs": 2,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_75",
+            "endpoint": "KM",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_76",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_77",
+            "endpoint": "Koc",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_78",
+            "endpoint": "LogP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_79",
+            "endpoint": "MP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_80",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_81",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_82",
+            "endpoint": "WS",
+            "exact_pairs": 2,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_83",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_84",
+            "endpoint": "AOH",
+            "exact_pairs": 2,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_85",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_86",
+            "endpoint": "BioDeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_87",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_88",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_89",
+            "endpoint": "KM",
+            "exact_pairs": 3,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_90",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_91",
+            "endpoint": "Koc",
+            "exact_pairs": 1,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_92",
+            "endpoint": "LogP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_93",
+            "endpoint": "MP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_94",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_95",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_96",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_97",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_98",
+            "endpoint": "AOH",
+            "exact_pairs": 1,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_99",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_100",
+            "endpoint": "BioDeg",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_101",
+            "endpoint": "BP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_102",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_103",
+            "endpoint": "KM",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_104",
+            "endpoint": "KOA",
+            "exact_pairs": 2,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_105",
+            "endpoint": "Koc",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_106",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_107",
+            "endpoint": "MP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_108",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_109",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_110",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_111",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_112",
+            "endpoint": "AOH",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_113",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_114",
+            "endpoint": "BioDeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_115",
+            "endpoint": "BP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_116",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_117",
+            "endpoint": "KM",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_118",
+            "endpoint": "KOA",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_119",
+            "endpoint": "Koc",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_120",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_121",
+            "endpoint": "MP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_122",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_123",
+            "endpoint": "VP",
+            "exact_pairs": 2,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_124",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_125",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_126",
+            "endpoint": "AOH",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_127",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_128",
+            "endpoint": "BioDeg",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_129",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": [
+              "_qprf434_nn_active_2",
+              "_qprf434_nn_records",
+              "_qprf434_nn_missing_experiments",
+              "_qprf434_nn_unknown_identity",
+              "qprf434_neighbor_quality_html"
+            ]
+          },
+          {
+            "case": "random_130",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_131",
+            "endpoint": "KM",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_132",
+            "endpoint": "KOA",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_133",
+            "endpoint": "Koc",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_134",
+            "endpoint": "LogP",
+            "exact_pairs": 1,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_135",
+            "endpoint": "MP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_136",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_137",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_138",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_139",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_140",
+            "endpoint": "AOH",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_141",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_142",
+            "endpoint": "BioDeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_143",
+            "endpoint": "BP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_144",
+            "endpoint": "HL",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_145",
+            "endpoint": "KM",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_146",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_147",
+            "endpoint": "Koc",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_148",
+            "endpoint": "LogP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_149",
+            "endpoint": "MP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_150",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_151",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_152",
+            "endpoint": "WS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_153",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_154",
+            "endpoint": "AOH",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_155",
+            "endpoint": "BCF",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_156",
+            "endpoint": "BioDeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_157",
+            "endpoint": "BP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_158",
+            "endpoint": "HL",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_159",
+            "endpoint": "KM",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_160",
+            "endpoint": "KOA",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_161",
+            "endpoint": "Koc",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_162",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_163",
+            "endpoint": "MP",
+            "exact_pairs": 2,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_164",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_165",
+            "endpoint": "VP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": [
+              "_qprf434_nn_active_3",
+              "_qprf434_nn_records",
+              "_qprf434_nn_missing_experiments",
+              "_qprf434_nn_unknown_identity",
+              "qprf434_neighbor_quality_html"
+            ]
+          },
+          {
+            "case": "random_166",
+            "endpoint": "WS",
+            "exact_pairs": 1,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_167",
+            "endpoint": "CATMoS",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_168",
+            "endpoint": "AOH",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_169",
+            "endpoint": "BCF",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_170",
+            "endpoint": "BioDeg",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_171",
+            "endpoint": "BP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_172",
+            "endpoint": "HL",
+            "exact_pairs": 2,
+            "retained_pairs": 2,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_173",
+            "endpoint": "KM",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_174",
+            "endpoint": "KOA",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_175",
+            "endpoint": "Koc",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_176",
+            "endpoint": "LogP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_177",
+            "endpoint": "MP",
+            "exact_pairs": 1,
+            "retained_pairs": 1,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_178",
+            "endpoint": "ReadyBiodeg",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          },
+          {
+            "case": "random_179",
+            "endpoint": "VP",
+            "exact_pairs": 0,
+            "retained_pairs": 0,
+            "legacy_differences": []
+          }
+        ],
+        "native_KNIME_executed": false,
+        "native_runtime_benchmark_performed": false,
+        "limitations": [
+          "Standard node semantics are reference-executed, not a native KNIME run.",
+          "Native KNIME Joiner may regenerate RowKeys; row association is checked by unique ordinal key. Native output ordering is not benchmarked or established by this reference emulator.",
+          "No claim of speed-up until native timing is supplied."
+        ]
+      },
+      "native_KNIME_executed": false,
+      "native_PDF_capture_or_pagination_verified": false,
+      "native_runtime_benchmark_performed": false,
+      "limitations": [
+        "Known node semantics and serialized expressions are reference executed; KNIME import/capture/timing remain to be tested.",
+        "Native Joiner internal RowKey/order behavior is not established; unique ordinal protects row association."
+      ]
+    },
+    "integration_audit_result.json": {
+      "result": "PASS",
+      "version": "4.3.15",
+      "new_metagraph": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/workflow.knime",
+      "internal_native_nodes": 14,
+      "internal_connections": 16,
+      "outer_changed_edges": [
+        [
+          {
+            "sourceID": "13470",
+            "destID": "-1",
+            "sourcePort": "1",
+            "destPort": "0"
+          },
+          {
+            "sourceID": "13470",
+            "destID": "-1",
+            "sourcePort": "0",
+            "destPort": "0"
+          }
+        ],
+        [
+          {
+            "sourceID": "337",
+            "destID": "13470",
+            "sourcePort": "1",
+            "destPort": "1"
+          },
+          {
+            "sourceID": "337",
+            "destID": "13470",
+            "sourcePort": "1",
+            "destPort": "0"
+          }
+        ]
+      ],
+      "known_baseline_factory_profiles": {
+        "org.knime.base.node.preproc.stringmanipulation.StringManipulationNodeFactory": 1,
+        "org.knime.base.node.preproc.filter.column.DataColumnSpecFilterNodeFactory": 4,
+        "org.knime.base.expressions.node.row.mapper.ExpressionRowMapperNodeFactory": 7,
+        "org.knime.base.node.preproc.joiner.Joiner2NodeFactory": 1,
+        "org.knime.base.node.preproc.columnresorter.ColumnResorterNodeFactory": 1
+      },
+      "native_graph_acyclic_fully_reachable": true,
+      "port_connections_match_known_native_templates": true,
+      "all99outputs_produced_once": 99,
+      "private_cached_identifier_columns": [
+        "_qprf4315_diag_inchikey_1",
+        "_qprf4315_diag_inchikey_2",
+        "_qprf4315_diag_inchikey_3",
+        "_qprf4315_diag_inchikey_4",
+        "_qprf4315_diag_inchikey_5"
+      ],
+      "dependency_order_valid": true,
+      "uid_expression": [
+        [
+          1,
+          "string($$ROWINDEX$$)"
+        ]
+      ],
+      "uid_join_predicate": [
+        "_qprf4315_diag_uid"
+      ],
+      "join_is_left_outer": true,
+      "column_projection_trace": [
+        {
+          "id": 2,
+          "mode": "EnforceInclusion",
+          "columns_after": 48,
+          "HTML_audit_present": true,
+          "temporary_UID_present": true
+        },
+        {
+          "id": 4,
+          "mode": "EnforceExclusion",
+          "columns_after": 79,
+          "HTML_audit_present": false,
+          "temporary_UID_present": true
+        },
+        {
+          "id": 11,
+          "mode": "EnforceInclusion",
+          "columns_after": 100,
+          "HTML_audit_present": false,
+          "temporary_UID_present": true
+        },
+        {
+          "id": 13,
+          "mode": "EnforceExclusion",
+          "columns_after": 149,
+          "HTML_audit_present": true,
+          "temporary_UID_present": false
+        }
+      ],
+      "source_columns_and99public_outputs_projected": true,
+      "explicit_old99_column_order_restored_before_join": true,
+      "temporary_columns_removed": true,
+      "UID_cardinality_simulations": [
+        {
+          "rows": 0,
+          "all_user_level_keys_identical": true,
+          "joined_rows": 0,
+          "source_payload_correspondence_preserved": true
+        },
+        {
+          "rows": 1,
+          "all_user_level_keys_identical": true,
+          "joined_rows": 1,
+          "source_payload_correspondence_preserved": true
+        },
+        {
+          "rows": 5,
+          "all_user_level_keys_identical": true,
+          "joined_rows": 5,
+          "source_payload_correspondence_preserved": true
+        },
+        {
+          "rows": 257,
+          "all_user_level_keys_identical": true,
+          "joined_rows": 257,
+          "source_payload_correspondence_preserved": true
+        }
+      ],
+      "downstream_ROWID_dependency": false,
+      "internal_RowKeys_may_be_regenerated": true,
+      "input_network_cache_preserved": {
+        "Choose OPERA file and options (#3)": 14,
+        "04_Optional_online_query_context (#10004)": 87,
+        "05_Optional_online_neighbor_context (#10005)": 87,
+        "18_Local_SMILES_structure_cache (#10018)": 14
+      },
+      "no_runtime_scripts": true,
+      "native_KNIME_import_executed": false,
+      "limitations": [
+        "Read-only serialized configuration checks do not substitute for native KNIME5.4 import/execution.",
+        "Numeric differential correctness is covered by the separate independent reference audit.",
+        "Join row-order/cardinality semantics require exact native configuration review and data simulation; no native engine was run."
+      ]
+    },
+    "content_patch_result.json": {
+      "result": "PASS",
+      "changed_file": "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "changed_outputs": [
+        "_qprf4312_fig_response_context_html",
+        "_qprf4312_fig_interpretation_html",
+        "pdf_section_4"
+      ],
+      "new_scalar_outputs": 0,
+      "scientific_branch_changes": false,
+      "figure_heading": "Title is inside the first existing commentary paragraph rather than a standalone h3; both native fragment paths retain it.",
+      "provenance": "Limits the cause/training/domain inference statement to the target-versus-stored response difference."
+    },
+    "layout_patch_result.json": {
+      "result": "PASS",
+      "version": "4.3.15",
+      "changed_files": [
+        "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+        "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Individual exact-pair discrepancies (#269)/settings.xml",
+        "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Prepare all report narrative fragments (#247)/settings.xml"
+      ],
+      "changes": [
+        "Remove the broad residual-row/column keep-together and preamble/table boundary linkage.",
+        "Keep native TableView269 itself together and set its existing title.",
+        "Remove only the duplicate native preamble heading, preserving all explanatory prose."
+      ],
+      "native_table_title": "Individual exact-pair discrepancies",
+      "unchanged_Section7_row_keep": true,
+      "new_views_or_rows": 0,
+      "native_capture_sequence_changed": false,
+      "native_KNIME_executed": false,
+      "native_PDF_pagination_verified": false,
+      "limitations": [
+        "Oversized native discrepancy tables may still split.",
+        "Empty Table View title rendering follows the existing native empty-state behavior.",
+        "The figure-heading change is applied by the canonical6002 owner and checked separately."
+      ]
+    },
+    "layout_test_result.json": {
+      "result": "PASS",
+      "changed_native_files": [
+        "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+        "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Individual exact-pair discrepancies (#269)/settings.xml",
+        "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Prepare all report narrative fragments (#247)/settings.xml"
+      ],
+      "actual_five_model_cases": [
+        {
+          "case": "actual_BP",
+          "residual_rows": 5,
+          "commentary_native_fragment": "437",
+          "duplicate_heading_removed": true,
+          "caption_and_other_prose_preserved": true
+        },
+        {
+          "case": "actual_MP",
+          "residual_rows": 5,
+          "commentary_native_fragment": "437",
+          "duplicate_heading_removed": true,
+          "caption_and_other_prose_preserved": true
+        },
+        {
+          "case": "actual_LogP",
+          "residual_rows": 5,
+          "commentary_native_fragment": "437",
+          "duplicate_heading_removed": true,
+          "caption_and_other_prose_preserved": true
+        },
+        {
+          "case": "actual_VP",
+          "residual_rows": 5,
+          "commentary_native_fragment": "437",
+          "duplicate_heading_removed": true,
+          "caption_and_other_prose_preserved": true
+        },
+        {
+          "case": "actual_CATMoS",
+          "residual_rows": 1,
+          "commentary_native_fragment": "437",
+          "duplicate_heading_removed": true,
+          "caption_and_other_prose_preserved": true
+        }
+      ],
+      "empty_residual_case_preserved": true,
+      "combined_model_count": 5,
+      "unchanged_native_reporting_files": 189,
+      "residual_view_order_unchanged": [
+        "129",
+        "269"
+      ],
+      "native_title_setting_existing_and_only_title_changed": true,
+      "preamble_flow_not_grouped_with_table": true,
+      "TableView66_and_one_column_chart_preserved": true,
+      "Section7_keep_unchanged": true,
+      "figure_heading_inside_first_paragraph_in_both_native_paths": true,
+      "native_KNIME_executed": false,
+      "native_PDF_pagination_verified": false,
+      "scope": "Serialized configuration/reference extraction, not native report rendering."
+    }
+  },
+  "graphs": 26,
+  "connections": 712,
+  "native_nodes": 564,
+  "hierarchy_items": 589,
+  "changed_native_files": [
+    "12_Assessment_and_evidence_figures (#10012)/workflow.knime",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+    "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Individual exact-pair discrepancies (#269)/settings.xml",
+    "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Prepare all report narrative fragments (#247)/settings.xml",
+    "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+    "workflow.knime"
+  ],
+  "added_native_files": [
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/01 Normalize identifiers and raw responses (#3)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/02 Identity correspondence and exact-pair flags (#5)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/03 Repeated records and retained membership (#6)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/04 Materialize counts and discrepancy bounds (#7)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/05 Scaled errors and classification agreement (#8)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/06 Format local response summary (#9)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/07 Format evidence quality and sensitivity (#10)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Keep only diagnostic source fields (#2)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Publish the original diagnostic output contract (#11)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Reattach diagnostics to unchanged source row (#12)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Release HTML audit after extracting identifiers (#4)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Remove the temporary row key (#13)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Restore the original diagnostic column order (#14)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/Unique temporary row key (#1)/settings.xml",
+    "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)/workflow.knime"
+  ],
+  "removed_native_files": [
+    "12_Assessment_and_evidence_figures (#10012)/Summarize exported neighbor identities and exact evidence (#13470)/settings.xml"
+  ],
+  "diagnostic_contract_fields": 99,
+  "diagnostic_internal_nodes": 14,
+  "diagnostic_stage_expression_counts": [
+    32,
+    30,
+    20,
+    12,
+    8,
+    1,
+    1
+  ],
+  "largest_diagnostic_expression_stage": 32,
+  "cached_InChIKey_outputs": 5,
+  "canonical_expressions": 162,
+  "new_online_calls": 0,
+  "new_molecular_calculations": 0,
+  "new_readers_loops_report_captures": 0,
+  "new_joiners": 1,
+  "new_ordinal_key_node": 1,
+  "existing_factories_only": true,
+  "native_reporting_files_unchanged": 189,
+  "input_network_depiction_subtrees_preserved": {
+    "04_Optional_online_query_context (#10004)": 87,
+    "05_Optional_online_neighbor_context (#10005)": 87,
+    "18_Local_SMILES_structure_cache (#10018)": 14,
+    "Choose OPERA file and options (#3)": 14
+  },
+  "scientific_assets_and_original_numeric_figure_preserved": true,
+  "statistical_formula_scripts_preserved": true,
+  "constraint_calculations_preserved": 28,
+  "intentional_semantic_fix": "DTXSID information contributes to active-rank status, preventing negative unknown-identity counts. Other matching/duplicate/statistical membership rules unchanged.",
+  "rowkeys": "Unique ordinal reattachment prevents crossproducts; internal KNIME RowKeys may be regenerated and are not report identifiers.",
+  "column_order": "Explicit ColumnResorter restores UID+old99 beforejoin; UID removedafterjoin.",
+  "native_KNIME_executed": false,
+  "native_PDF_pagination_verified": false,
+  "native_runtime_benchmark_performed": false,
+  "limitations": [
+    "Staged architecture is an optimization target, not a measured speedup in this environment.",
+    "Do not interpret the metanode aggregate0/n.a.as proofof zero cost; inspect its child timings and full elapsedrun.",
+    "Native import/execution and final PDF pagination require confirmation."
+  ]
+}

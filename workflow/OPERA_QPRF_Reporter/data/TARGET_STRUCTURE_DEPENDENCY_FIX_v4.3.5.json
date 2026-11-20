@@ -1,0 +1,27 @@
+{
+  "package_version": "4.3.5",
+  "baseline_version": "4.3.4",
+  "scientific_content_library_version": "4.3.4",
+  "reported_error": "String Manipulation 3:10013:362: No such column figure_smiles_0; downstream report_path configuration warnings.",
+  "cause": "Stage 11 fans out to stages 12, 13 and 14. The target figure_smiles_0 column is created in stage 12; stage 13 cannot consume it before the branches join in stage 15.",
+  "fix": "Move the exact target supplied-SMILES presence paragraph from node 362 into the existing Section 6 assembly at node 6002 after stage 15 joins. Preserve its text and conditions.",
+  "neighbor_columns": "figure_smiles_1..5 originate in stage 6 and survive stage 9/11, so their stage-14 references are retained.",
+  "scope": {
+    "new_nodes": 0,
+    "new_connections": 0,
+    "new_joins": 0,
+    "new_loops": 0,
+    "new_readers": 0,
+    "new_rdkit_or_chemistry_calculations": 0,
+    "new_network_calls": 0
+  },
+  "preserved": [
+    "Parallel stage 12/13/14 branches",
+    "All v4.3.4 offline model metadata and neighbor evidence updates",
+    "All 14 QMRF PDFs and historical statistics",
+    "Existing structure rendering and native report export",
+    "Section 4 figure placement and writer destinations"
+  ],
+  "native_knime_execution": false,
+  "validation_limit": "Column provenance, source equivalence, archive and expression checks are performed. Full KNIME/CEF execution is unavailable in the build environment."
+}

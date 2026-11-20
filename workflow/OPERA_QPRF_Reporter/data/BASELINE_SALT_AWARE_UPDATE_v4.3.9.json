@@ -1,0 +1,24 @@
+{
+  "version": "4.3.9",
+  "increment": 1,
+  "prepared_date": "2026-11-16",
+  "based_on": "4.3.8",
+  "baseline_archive_sha256": "2357b369d464b9a78e1b199f2f9ec22c63e2ee55613c119bf5d01c40c392bfb4",
+  "scientific_content_library": "4.3.9",
+  "base_reference_catalogue": "4.3.4",
+  "purpose": "Salt-aware evidence mapping, structure-versus-material correspondence, qualified target/repeated-record sensitivity, and model/version-specific interpretation.",
+  "immutable_input_values": "OPERA predictions, observations, ranges, domain/confidence fields and raw cells are retained.",
+  "intended_diagnostic_change": "Sensitivity membership/counts/statistics can change under the documented registered-ID/form-aware policy; original all-record exact-pair arithmetic is preserved.",
+  "interface_and_topology": "Unchanged; no new native node, reader, join, loop, network call, depiction computation or report capture.",
+  "reference_sources": [
+    "https://github.com/NIEHS/OPERA/releases/tag/v2.9.5",
+    "https://raw.githubusercontent.com/kmansouri/OPERA/v2.9.6/OPERA_Source_code/OPERA.m"
+  ],
+  "not_yet_implemented": [
+    "Shared online cache",
+    "Experimental/mechanistic annotation retrieval",
+    "Optional LLM and new input settings"
+  ],
+  "native_KNIME_5_4_execution": false,
+  "manual_editing": "Use the existing native Expression nodes for operative salt-policy and correspondence rules. The versioned policy CSV/JSON records their provenance; it is not an additional runtime reader."
+}

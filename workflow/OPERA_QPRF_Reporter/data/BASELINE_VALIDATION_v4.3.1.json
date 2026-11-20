@@ -1,0 +1,9 @@
+{
+  "package_version": "4.3.1",
+  "baseline_version": "4.3.0",
+  "baseline_validation": "BASELINE_VALIDATION_v4.3.0.json",
+  "change_scope": "Restore native HTML/PDF destination variables after nested report collection using native Table Row to Variable nodes.",
+  "user_observation": "v4.3.0 generated styled BP HTML with all six molecular drawings, then native HTML writer reported unknown variable report_path.",
+  "checks": "Archive graph/configuration integrity; exact exported native node fixtures; targeted path-isolation regression fixtures; byte-for-byte scientific/structure asset preservation.",
+  "full_knime_gui_batch_rdkit_cef_pdf_execution": false
+}

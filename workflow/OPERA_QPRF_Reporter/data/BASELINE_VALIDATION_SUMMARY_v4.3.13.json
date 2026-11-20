@@ -1,0 +1,189 @@
+{
+  "result": "PASS",
+  "package_version": "4.3.13",
+  "scientific_content_library": "4.3.12",
+  "content_baseline": "4.3.12",
+  "native_report_baseline": "4.3.11",
+  "restored_reporting_files_verified": 192,
+  "restored_capture_note": {
+    "result": "PASS",
+    "baseline_content": "4.3.12",
+    "restored_native_report_implementation": "4.3.11",
+    "restored_native_files": [
+      "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Prepare all report narrative fragments (#247)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Prepare all report narrative fragments (#247)/settings.xml"
+    ],
+    "reason": "Component Output fails during native report capture after 4.3.12 rendering/layout changes; exact inner exception is not supplied. Restore complete known-working rendering route without changing enhanced canonical content.",
+    "root_cause_confirmed": false,
+    "new_nodes": 0,
+    "new_expression_outputs": 0,
+    "native_KNIME_executed": false
+  },
+  "independent_capture_check": {
+    "result": "PASS",
+    "version": "4.3.13",
+    "actual_cases": [
+      {
+        "case": "actual_BP",
+        "model": "BP",
+        "retained_pairs": 2,
+        "native_commentary_fragments": [
+          "qprf_shared_fragment_128"
+        ],
+        "styled_HTML_commentary_preserved": true
+      },
+      {
+        "case": "actual_MP",
+        "model": "MP",
+        "retained_pairs": 4,
+        "native_commentary_fragments": [
+          "qprf_shared_fragment_128"
+        ],
+        "styled_HTML_commentary_preserved": true
+      },
+      {
+        "case": "actual_LogP",
+        "model": "LogP",
+        "retained_pairs": 4,
+        "native_commentary_fragments": [
+          "qprf_shared_fragment_128"
+        ],
+        "styled_HTML_commentary_preserved": true
+      },
+      {
+        "case": "actual_VP",
+        "model": "VP",
+        "retained_pairs": 5,
+        "native_commentary_fragments": [
+          "qprf_shared_fragment_128"
+        ],
+        "styled_HTML_commentary_preserved": true
+      },
+      {
+        "case": "actual_CATMoS",
+        "model": "CATMoS",
+        "retained_pairs": 1,
+        "native_commentary_fragments": [
+          "qprf_shared_fragment_128"
+        ],
+        "styled_HTML_commentary_preserved": true
+      }
+    ],
+    "combined_figure_commentaries_preserved": 5,
+    "entire_native_reporting_subtree_byte_identical_v4311": 192,
+    "native_expression_nodes_parsed": 54,
+    "structural": {
+      "graphs_preserved": 25,
+      "factory_multiset_preserved": true,
+      "byte_identical_protected_subtrees": [
+        "04_Optional_online_query_context (#10004)",
+        "05_Optional_online_neighbor_context (#10005)",
+        "18_Local_SMILES_structure_cache (#10018)",
+        "Choose OPERA file and options (#3)"
+      ],
+      "original_numeric_figure_and99expression_diagnostic_preserved": true,
+      "original_constraint_expressions_preserved": 28,
+      "QMRFs_preserved": 14,
+      "workflow_contains_no_runtime_scripts": true,
+      "writer_loop_and_destination_nodes_byte_identical": [
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        461,
+        462,
+        469,
+        470,
+        13301,
+        13302,
+        13303
+      ],
+      "XML_and_serialized_array_indices_valid": true
+    },
+    "upstream": {
+      "additional_external_columns": [
+        "_qprf430_fig_e0_num",
+        "_qprf430_fig_e0_valid",
+        "_qprf430_fig_e1_label",
+        "_qprf430_fig_e1_num",
+        "_qprf430_fig_e1_valid",
+        "_qprf430_fig_e2_label",
+        "_qprf430_fig_e2_num",
+        "_qprf430_fig_e2_valid",
+        "_qprf430_fig_e3_label",
+        "_qprf430_fig_e3_num",
+        "_qprf430_fig_e3_valid",
+        "_qprf430_fig_e4_label",
+        "_qprf430_fig_e4_num",
+        "_qprf430_fig_e4_valid",
+        "_qprf430_fig_e5_label",
+        "_qprf430_fig_e5_num",
+        "_qprf430_fig_e5_valid",
+        "_qprf430_fig_p0_num",
+        "_qprf430_fig_p0_valid",
+        "_qprf430_fig_p1_label",
+        "_qprf430_fig_p1_num",
+        "_qprf430_fig_p1_valid",
+        "_qprf430_fig_p2_label",
+        "_qprf430_fig_p2_num",
+        "_qprf430_fig_p2_valid",
+        "_qprf430_fig_p3_label",
+        "_qprf430_fig_p3_num",
+        "_qprf430_fig_p3_valid",
+        "_qprf430_fig_p4_label",
+        "_qprf430_fig_p4_num",
+        "_qprf430_fig_p4_valid",
+        "_qprf430_fig_p5_label",
+        "_qprf430_fig_p5_num",
+        "_qprf430_fig_p5_valid",
+        "_qprf430_fig_range_valid",
+        "_qprf434_nn_class_matches",
+        "_qprf434_nn_delta_1",
+        "_qprf434_nn_delta_2",
+        "_qprf434_nn_delta_3",
+        "_qprf434_nn_delta_4",
+        "_qprf434_nn_delta_5",
+        "_qprf434_nn_eligible_1",
+        "_qprf434_nn_eligible_2",
+        "_qprf434_nn_eligible_3",
+        "_qprf434_nn_eligible_4",
+        "_qprf434_nn_eligible_5",
+        "_qprf434_nn_max_delta",
+        "_qprf434_nn_min_delta",
+        "_qprf434_nn_repeat_record_1",
+        "_qprf434_nn_repeat_record_2",
+        "_qprf434_nn_repeat_record_3",
+        "_qprf434_nn_repeat_record_4",
+        "_qprf434_nn_repeat_record_5"
+      ],
+      "all_produced_in_existing_upstream_337_or13470": true,
+      "left_join_columns_retained_through_4002_4003": true
+    },
+    "limitations": [
+      "The observed Component Output error lacks an underlying stacktrace; exact rendering failure cause is not established.",
+      "Checks restore known-working rendering configuration and verify content through serialized reference extraction, not native KNIME execution or PDF rendering."
+    ]
+  },
+  "new_nodes": 0,
+  "new_scalar_expressions": 0,
+  "new_molecular_calculations": 0,
+  "new_network_requests": 0,
+  "canonical_content_and_statistical_logic_identical_except_reporter_label": true,
+  "model_scientific_assets_preserved": true,
+  "graphs": 25,
+  "connections": 696,
+  "native_nodes": 551,
+  "native_KNIME_executed": false,
+  "native_PDF_capture_verified": false,
+  "native_runtime_benchmark_performed": false,
+  "exact_render_failure_root_cause_confirmed": false,
+  "limitations": [
+    "Supplied console lines do not include the inner report-capture exception.",
+    "Recovery restores known-working native reporting configuration; native execution of this exact package still requires confirmation.",
+    "Native table-width/chart presentation changes of4.3.12 are reverted, while styledHTML and content improvements remain."
+  ]
+}

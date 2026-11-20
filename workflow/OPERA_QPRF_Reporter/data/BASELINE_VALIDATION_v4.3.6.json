@@ -1,0 +1,91 @@
+{
+  "result": "PASS",
+  "scope": "Native report template gating and strict capture completion only.",
+  "new_nodes": [
+    13501,
+    13502
+  ],
+  "existing_factory_reused": "org.knime.reporting2.nodes.create.ReportTemplateCreatorNodeFactory",
+  "removed_edges": [
+    [
+      459,
+      1,
+      13250,
+      2
+    ],
+    [
+      459,
+      1,
+      13450,
+      2
+    ]
+  ],
+  "added_edges": [
+    [
+      460,
+      0,
+      13501,
+      0
+    ],
+    [
+      13501,
+      1,
+      13250,
+      2
+    ],
+    [
+      13209,
+      0,
+      13502,
+      0
+    ],
+    [
+      13502,
+      1,
+      13450,
+      2
+    ]
+  ],
+  "new_node_files": [
+    "16_Native_report_views_and_files (#10016)/Figure template after Sections 1-4 capture (#13501)/settings.xml",
+    "16_Native_report_views_and_files (#10016)/Sections 5-8 template after figure collection (#13502)/settings.xml"
+  ],
+  "component_output_flag_files": [
+    "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Component Output (#4)/settings.xml",
+    "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Component Output (#4)/settings.xml"
+  ],
+  "capture_order": [
+    "Prefix460 Sections1-4",
+    "All existing model figure captures13250/loop13208",
+    "Suffix13450 Sections5-8"
+  ],
+  "preserved": [
+    "Scientific root parallel branches",
+    "Report data inputs and required flow-variable filters",
+    "Figure construction and loop settings",
+    "A4 Portrait SVG template values",
+    "Final report concatenation and writer path restoration"
+  ],
+  "scope_argument": "Figure template is current-outer-loop dependent on460; suffix template is produced after13209 has the prefix and the closed inner figure loop. Templates read no variables and publish no replacement values. Component data input1 still receives456/13207 as before; no implicit flow0 edge is added to any report component.",
+  "cost": {
+    "new_template_creators": 2,
+    "new_molecular_or_scientific_calculations": 0,
+    "new_joins": 0,
+    "new_readers": 0,
+    "new_loops": 0,
+    "new_network_calls": 0
+  },
+  "mitigation_limit": "The stack proves a concurrent modification during native TableView initial-data serialization, but not which mutable collection or thread caused it. This removes concurrent workflow-level report capture; intracomponent or external-view races may remain. Full native KNIME execution is not available here.",
+  "native_knime_execution": false,
+  "package_version": "4.3.6",
+  "baseline_version": "4.3.5",
+  "scientific_content_library_version": "4.3.4",
+  "reported_failure": "Table View 3:10016:460:0:24: JsonMappingException wrapping ConcurrentModificationException through TableViewInitialDataImpl.dataTypes during native report generation.",
+  "diagnostic_limit": "The supplied wrapper stack identifies serialization of datatype metadata. It does not identify the mutated collection or prove which threads/components are responsible. No exact vendor bug/fixed version was verified.",
+  "purpose": "Mitigate simultaneous native report capture by ordering prefix, figure and suffix captures. This is not a confirmed fix of KNIME internal code.",
+  "runtime_test_advice": "Close old workflow/report/Table View tabs and restart KNIME once, then import this as a new workflow. Run without opening the report views until completion. If the exception persists, retain the complete knime.log with the underlying Caused by frames.",
+  "technical_reference_urls": [
+    "https://knime.github.io/knime-core-ui/org/knime/core/webui/node/view/table/data/TableViewInitialDataImpl.html",
+    "https://knime.github.io/knime-core-ui/org/knime/core/webui/node/view/table/TableViewUtil.html"
+  ]
+}

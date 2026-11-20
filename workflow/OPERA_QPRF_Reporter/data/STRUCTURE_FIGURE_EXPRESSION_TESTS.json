@@ -1,0 +1,302 @@
+{
+  "engine": "Actual supplied KNIME 5.4 Expression evaluator; not full AP/PDF execution",
+  "expressions": 103,
+  "axis_policy": "All responses remain on exported scales; CATMoS LD50 linear mg/kg with positive-value eligibility checks",
+  "results": [
+    {
+      "case": "nominal",
+      "status": "PASS",
+      "svg_bytes": 9660
+    },
+    {
+      "case": "censored",
+      "status": "PASS",
+      "svg_bytes": 9144
+    },
+    {
+      "case": "missing",
+      "status": "PASS",
+      "svg_bytes": 7868
+    },
+    {
+      "case": "reversed_range",
+      "status": "PASS",
+      "svg_bytes": 9405
+    },
+    {
+      "case": "negative_signed_range",
+      "status": "PASS",
+      "svg_bytes": 9663
+    },
+    {
+      "case": "negative_hyphen_range",
+      "status": "PASS",
+      "svg_bytes": 9663
+    },
+    {
+      "case": "nonfinite_underflow",
+      "status": "PASS",
+      "svg_bytes": 9148
+    },
+    {
+      "case": "huge_finite",
+      "status": "PASS",
+      "svg_bytes": 9148
+    },
+    {
+      "case": "subnormal",
+      "status": "PASS",
+      "svg_bytes": 9234
+    },
+    {
+      "case": "catmos_linear_mgkg",
+      "status": "PASS",
+      "svg_bytes": 9591
+    },
+    {
+      "case": "catmos_invalid_nonpositive",
+      "status": "PASS",
+      "svg_bytes": 9126
+    },
+    {
+      "case": "ready_discrete",
+      "status": "PASS",
+      "svg_bytes": 7577
+    },
+    {
+      "case": "ready_invalid_class",
+      "status": "PASS",
+      "svg_bytes": 7300
+    },
+    {
+      "case": "equal_zero",
+      "status": "PASS",
+      "svg_bytes": 9606
+    },
+    {
+      "case": "nested_svg",
+      "status": "PASS",
+      "svg_bytes": 9707
+    },
+    {
+      "case": "xml_escape",
+      "status": "PASS",
+      "svg_bytes": 9741
+    },
+    {
+      "case": "catmos_positive_axis_zero_clamp",
+      "status": "PASS",
+      "svg_bytes": 9671
+    },
+    {
+      "case": "negative_logp_axis_preserved",
+      "status": "PASS",
+      "svg_bytes": 9670
+    }
+  ],
+  "user_input_cases": [
+    {
+      "source_row": 1,
+      "endpoint": "LogP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 1,
+      "endpoint": "MP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 1,
+      "endpoint": "BP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 1,
+      "endpoint": "VP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 1,
+      "endpoint": "CATMoS",
+      "status": "PASS"
+    },
+    {
+      "source_row": 2,
+      "endpoint": "LogP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 2,
+      "endpoint": "MP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 2,
+      "endpoint": "BP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 2,
+      "endpoint": "VP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 2,
+      "endpoint": "CATMoS",
+      "status": "PASS"
+    },
+    {
+      "source_row": 3,
+      "endpoint": "LogP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 3,
+      "endpoint": "MP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 3,
+      "endpoint": "BP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 3,
+      "endpoint": "VP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 3,
+      "endpoint": "CATMoS",
+      "status": "PASS"
+    },
+    {
+      "source_row": 4,
+      "endpoint": "LogP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 4,
+      "endpoint": "MP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 4,
+      "endpoint": "BP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 4,
+      "endpoint": "VP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 4,
+      "endpoint": "CATMoS",
+      "status": "PASS"
+    },
+    {
+      "source_row": 5,
+      "endpoint": "LogP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 5,
+      "endpoint": "MP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 5,
+      "endpoint": "BP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 5,
+      "endpoint": "VP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 5,
+      "endpoint": "CATMoS",
+      "status": "PASS"
+    },
+    {
+      "source_row": 6,
+      "endpoint": "LogP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 6,
+      "endpoint": "MP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 6,
+      "endpoint": "BP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 6,
+      "endpoint": "VP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 6,
+      "endpoint": "CATMoS",
+      "status": "PASS"
+    },
+    {
+      "source_row": 7,
+      "endpoint": "LogP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 7,
+      "endpoint": "MP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 7,
+      "endpoint": "BP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 7,
+      "endpoint": "VP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 7,
+      "endpoint": "CATMoS",
+      "status": "PASS"
+    },
+    {
+      "source_row": 8,
+      "endpoint": "LogP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 8,
+      "endpoint": "MP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 8,
+      "endpoint": "BP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 8,
+      "endpoint": "VP",
+      "status": "PASS"
+    },
+    {
+      "source_row": 8,
+      "endpoint": "CATMoS",
+      "status": "PASS"
+    }
+  ],
+  "evaluated_edge_cases_this_run": 2,
+  "unchanged_previously_passed_cases_retained": 16,
+  "catmos_axis_minimum": "max(0.0, normalized_minimum - padding); other continuous endpoints retain negative values"
+}

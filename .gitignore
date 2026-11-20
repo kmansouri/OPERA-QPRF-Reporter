@@ -1,20 +1,22 @@
-# Generated files and local KNIME workspaces
+# Operating-system metadata
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Local KNIME workspaces and logs
 .metadata/
-.knimeLock
+knime.log*
 *.log
 *.lck
-*.tmp
-*.bak
-**/port_*/
-**/filestore/
-**/file_store/
-**/.savedWithData
-/generated-reports/
-/local-workspace/
-/release-assets/
-/historical-snapshots/
-# Installable workflow archives belong in GitHub Releases.
-*.knwf
-# Do not ignore workflow/data/, CSV files, or PDF model documentation.
+**/workflow.knime.lock
+
+# Temporary development material
+tmp/
+temp/
+__pycache__/
+
+# Runtime output inside the workflow data area; retain its explanatory README
+workflow/**/data/output/*
+!workflow/**/data/output/README.txt
+
+# Do not ignore data/assets, QMRFs, example PDFs/CSVs or workflow settings.

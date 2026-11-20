@@ -1,0 +1,263 @@
+{
+  "result": "PASS",
+  "package_version": "4.3.16",
+  "baseline": "4.3.15",
+  "validation_kind": "Serialized graph/settings checks and actual-expression reference execution; separate baseline maintainer native-output review.",
+  "current_patch_checks": {
+    "result": "PASS",
+    "version": "4.3.16",
+    "baseline": "4.3.15",
+    "changed_native_files": [
+      "15_Assemble_canonical_report_content (#10015)/PDF section 1 content (#379)/settings.xml",
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table (#126)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table column order (#125)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table prepare complete record (#242)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table wrap full cells (#124)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table (#233)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table column order (#232)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table prepare complete record (#246)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table wrap full cells (#231)/settings.xml",
+      "workflow.knime"
+    ],
+    "graphs": 26,
+    "connections": 712,
+    "native_nodes": 564,
+    "native_expression_nodes_grammar_parsed": 60,
+    "canonical_output_counts": {
+      "6002": 162,
+      "6003": 15
+    },
+    "changed_presentation_outputs": {
+      "6002": [
+        "_canonical_descriptors_prefix"
+      ],
+      "6003": [
+        "pdf_section_4",
+        "pdf_section_5",
+        "pdf_section_8"
+      ]
+    },
+    "native_model_rank_columns_consistent": true,
+    "separate_descriptor_sections_identical_models": [
+      "AOH",
+      "BCF",
+      "BioDeg",
+      "BP",
+      "HL",
+      "KM",
+      "KOA",
+      "Koc",
+      "LogP",
+      "MP",
+      "ReadyBiodeg",
+      "VP",
+      "WS",
+      "CATMoS"
+    ],
+    "combined_fixtures": [
+      {
+        "models": [
+          "AOH",
+          "BCF",
+          "BioDeg",
+          "BP",
+          "HL",
+          "KM",
+          "KOA",
+          "Koc",
+          "LogP",
+          "MP",
+          "ReadyBiodeg",
+          "VP",
+          "WS",
+          "CATMoS"
+        ],
+        "counts": {
+          "AOH": 13,
+          "BCF": 10,
+          "BioDeg": 6,
+          "BP": 13,
+          "HL": 9,
+          "KM": 12,
+          "KOA": 2,
+          "Koc": 12,
+          "LogP": 9,
+          "MP": 16,
+          "ReadyBiodeg": 10,
+          "VP": 12,
+          "WS": 11,
+          "CATMoS": 23
+        },
+        "rows": 158,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "BP",
+          "CATMoS",
+          "LogP",
+          "MP",
+          "VP"
+        ],
+        "counts": {
+          "BP": 13,
+          "CATMoS": 23,
+          "LogP": 9,
+          "MP": 16,
+          "VP": 12
+        },
+        "rows": 73,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "BP",
+          "LogP",
+          "VP"
+        ],
+        "counts": {
+          "BP": 13,
+          "LogP": 9,
+          "VP": 12
+        },
+        "rows": 34,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "CATMoS",
+          "MP",
+          "ReadyBiodeg"
+        ],
+        "counts": {
+          "CATMoS": 23,
+          "MP": 16,
+          "ReadyBiodeg": 10
+        },
+        "rows": 49,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "CATMoS"
+        ],
+        "counts": {
+          "CATMoS": 23
+        },
+        "rows": 23,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "LogP"
+        ],
+        "counts": {
+          "LogP": 9
+        },
+        "rows": 9,
+        "all_descriptor_cells_unchanged": true
+      }
+    ],
+    "empty_descriptor_cases": 3,
+    "row_markup_and_escaping_cases": 2,
+    "native_descriptor_fragment_ids": [
+      "qprf_shared_remainder_149"
+    ],
+    "scientific_assets_byte_identical": true,
+    "numeric_and_diagnostic_nodes_byte_identical": true,
+    "graph_input_network_cache_capture_writer_order_preserved": true,
+    "runtime_scripts": 0,
+    "native_KNIME_executed": false,
+    "native_PDF_pagination_verified": false,
+    "scope": "Actual serialized expressions reference-executed and original graph/setting contracts compared; not native KNIME/CEF or a new timing benchmark."
+  },
+  "identity_string_expression_tests": {
+    "result": "PASS",
+    "workflow_version": "4.3.16",
+    "expression_node": 379,
+    "source_expression_sha256": "bdf79c5184feba4a69705e3744b1d57fb417aaba773c8ed5bbb2ae1a9b3f97f6",
+    "java_runtime": "openjdk version \"21.0.13\" 2026-10-20",
+    "java_expression_compiled": true,
+    "compiled_expression_count": 2,
+    "case_count": 8,
+    "fixed_report_date": "2026-11-19T16:41:04-05:00",
+    "checks": [
+      {
+        "case": "offline_empty_bundled_mapping",
+        "only_four_intended_wording_substitutions": true,
+        "bundled_name_and_mapping_escaping_preserved": true,
+        "online_success_context_preserved": false,
+        "output_sha256": "50fc6e4d3f65726dd8599e6eab89cf6a0dd30d624cf9f8d852cf2d72788fae51"
+      },
+      {
+        "case": "offline_null_bundled_mapping",
+        "only_four_intended_wording_substitutions": true,
+        "bundled_name_and_mapping_escaping_preserved": true,
+        "online_success_context_preserved": false,
+        "output_sha256": "50fc6e4d3f65726dd8599e6eab89cf6a0dd30d624cf9f8d852cf2d72788fae51"
+      },
+      {
+        "case": "online_success_empty_bundled_mapping",
+        "only_four_intended_wording_substitutions": true,
+        "bundled_name_and_mapping_escaping_preserved": true,
+        "online_success_context_preserved": true,
+        "output_sha256": "62de5513f35d21ab93898fabb8b85fa5ae2b293baa9d55dea031c4d9c370dafe"
+      },
+      {
+        "case": "offline_populated_escaped_bundled_mapping",
+        "only_four_intended_wording_substitutions": true,
+        "bundled_name_and_mapping_escaping_preserved": true,
+        "online_success_context_preserved": false,
+        "output_sha256": "c7df8b96848584f896ebd9dc5b01cd26b5fc319aee45920d4fbb3252757c7dce"
+      },
+      {
+        "case": "online_success_populated_escaped_bundled_mapping",
+        "only_four_intended_wording_substitutions": true,
+        "bundled_name_and_mapping_escaping_preserved": true,
+        "online_success_context_preserved": true,
+        "output_sha256": "db51bed7a1943ad69680c1815612b59551b188bca05dcb5eca393fac75ee0e07"
+      },
+      {
+        "case": "bundled_name_without_mapping",
+        "only_four_intended_wording_substitutions": true,
+        "bundled_name_and_mapping_escaping_preserved": true,
+        "online_success_context_preserved": false,
+        "output_sha256": "38c88e2ab224b1cf9bfb13230e4a9ca9b9f5d4664c3f653dd82212be9bda8847"
+      },
+      {
+        "case": "bundled_mapping_without_name",
+        "only_four_intended_wording_substitutions": true,
+        "bundled_name_and_mapping_escaping_preserved": true,
+        "online_success_context_preserved": false,
+        "output_sha256": "12564c43bf1995dad5973b62aa366ad5caed12fb63188b5fc177196b7e5b7274"
+      },
+      {
+        "case": "metadata_escape_and_general_properties",
+        "only_four_intended_wording_substitutions": true,
+        "bundled_name_and_mapping_escaping_preserved": true,
+        "online_success_context_preserved": false,
+        "output_sha256": "f97010f9c86f9b5a0c1333459d25dca342f63a1f6e860917cc25593b1d502f75"
+      }
+    ],
+    "scope": "Actual serialized old/new node379 expressions compiled and evaluated in Java with literal replace, null-to-empty and join stubs. Verifies Java syntax, values, escaping and only the intended wording changes; not KNIME function implementation, workflow execution or CEF report capture.",
+    "native_KNIME_executed": false,
+    "native_PDF_pagination_verified": false,
+    "workflow_modified_by_test": false,
+    "authoring_sources_outside_workflow": true
+  },
+  "native_baseline_evidence": "MAINTAINER_VALIDATION_v4.3.15.json",
+  "current_version_native_KNIME_executed": false,
+  "current_version_native_PDF_pagination_verified": false,
+  "current_version_native_runtime_benchmark_performed": false,
+  "CLI_headless_verified": false,
+  "limits": [
+    "Current 4.3.16 native execution or final pagination",
+    "CLI/headless execution and end-to-end OPERA integration",
+    "Current companion HTML outputs",
+    "Online failure/no-hit/ambiguity paths",
+    "Native run coverage outside the five tested model families",
+    "Original eight-row CSV byte-for-byte fidelity"
+  ]
+}

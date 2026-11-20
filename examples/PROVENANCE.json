@@ -1,0 +1,779 @@
+{
+  "release_package": "4.3.16",
+  "package_role": "Public demonstration copies prepared from supplied native output; packaging does not execute KNIME, calculate OPERA predictions or redraw chemical graphs.",
+  "assembled_date": "2026-11-19",
+  "date_basis": "America/New_York packaging date; no publication date is assigned.",
+  "current_v4_3_16_offline_reports": [
+    {
+      "model": "BP",
+      "reporter_version": "4.3.16",
+      "mode": "offline",
+      "grouping": "separate",
+      "source_row": 1,
+      "target_identifier": "58-08-2",
+      "status": "Current v4.3.16 offline separate report from repeat run.",
+      "source_attachment_basename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_BP(20261120-015244).pdf",
+      "source_pdf_sha256": "33c0890571011bfb5e1059fb0d136e7939f5bb9074610ba2b4057eb925eff559",
+      "public_path": "reports/v4.3.16/offline/BP.pdf",
+      "public_pdf_sha256": "0d959ef9307e44f49217ff3479633a758ec4ed44339898bd94f72015cdd5c962",
+      "public_size_bytes": 518997,
+      "pages": 19,
+      "figure_page": 11,
+      "displayed_input_basename_retained": "test_smi_OPERA2.9Pred_with_SMILES.csv",
+      "public_copy_edits": [
+        {
+          "page": 2,
+          "operation": "True redaction of the local input directory; exact displayed basename retained.",
+          "redaction_rectangle_points": [
+            305.30003051757814,
+            659.7857177734375,
+            569.544482421875,
+            683.8876220703125
+          ]
+        },
+        "Document information and XML metadata removed."
+      ],
+      "scientific_and_nonpath_text_unchanged": true,
+      "nonpath_pixels_equal_at_144dpi": true,
+      "page_pixel_checks": [
+        {
+          "page": 1,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 2,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 3,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 4,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 5,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 6,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 7,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 8,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 9,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 10,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 11,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 12,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 13,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 14,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 15,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 16,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 17,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 18,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 19,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        }
+      ],
+      "links_and_official_reference_URLs_preserved": true,
+      "figure_vector_path_count_unchanged": true,
+      "source_attachment_unchanged": true,
+      "exact_original_input_CSV_available": false,
+      "current_companion_HTML_available": false,
+      "filename_correspondence_limit": "The displayed input basename uses test_smi_; attachment/audit basenames use test_txt-smi_. This historical difference is preserved, not asserted resolved."
+    },
+    {
+      "model": "CATMoS",
+      "reporter_version": "4.3.16",
+      "mode": "offline",
+      "grouping": "separate",
+      "source_row": 1,
+      "target_identifier": "58-08-2",
+      "status": "Current v4.3.16 offline separate report from repeat run.",
+      "source_attachment_basename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_CATMoS(20261120-015245).pdf",
+      "source_pdf_sha256": "56062d37c75dd8e877c385f5c54f72fa63f3145c49c671f4655401a89099d9ff",
+      "public_path": "reports/v4.3.16/offline/CATMoS.pdf",
+      "public_pdf_sha256": "8f3d4caeb6c7252a47b650fd7a6cb609c0bfc4fdc797b69eef91dc23a9f3ff5c",
+      "public_size_bytes": 580403,
+      "pages": 20,
+      "figure_page": 11,
+      "displayed_input_basename_retained": "test_smi_OPERA2.9Pred_with_SMILES.csv",
+      "public_copy_edits": [
+        {
+          "page": 2,
+          "operation": "True redaction of the local input directory; exact displayed basename retained.",
+          "redaction_rectangle_points": [
+            305.30003051757814,
+            659.7857177734375,
+            569.544482421875,
+            683.8876220703125
+          ]
+        },
+        "Document information and XML metadata removed."
+      ],
+      "scientific_and_nonpath_text_unchanged": true,
+      "nonpath_pixels_equal_at_144dpi": true,
+      "page_pixel_checks": [
+        {
+          "page": 1,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 2,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 3,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 4,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 5,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 6,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 7,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 8,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 9,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 10,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 11,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 12,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 13,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 14,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 15,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 16,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 17,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 18,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 19,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 20,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        }
+      ],
+      "links_and_official_reference_URLs_preserved": true,
+      "figure_vector_path_count_unchanged": true,
+      "source_attachment_unchanged": true,
+      "exact_original_input_CSV_available": false,
+      "current_companion_HTML_available": false,
+      "filename_correspondence_limit": "The displayed input basename uses test_smi_; attachment/audit basenames use test_txt-smi_. This historical difference is preserved, not asserted resolved."
+    },
+    {
+      "model": "LogP",
+      "reporter_version": "4.3.16",
+      "mode": "offline",
+      "grouping": "separate",
+      "source_row": 1,
+      "target_identifier": "58-08-2",
+      "status": "Current v4.3.16 offline separate report from repeat run.",
+      "source_attachment_basename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_LogP(20261120-015251).pdf",
+      "source_pdf_sha256": "a851385ccda8788710575e91a94fcb51481f0c9b4093f0a679567d3ad92afafd",
+      "public_path": "reports/v4.3.16/offline/LogP.pdf",
+      "public_pdf_sha256": "3b996797da50d8347e8d61c426c7a9fb6e1a1d364551db8a5b19551168ddb98f",
+      "public_size_bytes": 513929,
+      "pages": 18,
+      "figure_page": 11,
+      "displayed_input_basename_retained": "test_smi_OPERA2.9Pred_with_SMILES.csv",
+      "public_copy_edits": [
+        {
+          "page": 2,
+          "operation": "True redaction of the local input directory; exact displayed basename retained.",
+          "redaction_rectangle_points": [
+            305.30003051757814,
+            688.2857177734375,
+            569.544482421875,
+            712.3876220703125
+          ]
+        },
+        "Document information and XML metadata removed."
+      ],
+      "scientific_and_nonpath_text_unchanged": true,
+      "nonpath_pixels_equal_at_144dpi": true,
+      "page_pixel_checks": [
+        {
+          "page": 1,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 2,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 3,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 4,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 5,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 6,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 7,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 8,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 9,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 10,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 11,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 12,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 13,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 14,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 15,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 16,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 17,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 18,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        }
+      ],
+      "links_and_official_reference_URLs_preserved": true,
+      "figure_vector_path_count_unchanged": true,
+      "source_attachment_unchanged": true,
+      "exact_original_input_CSV_available": false,
+      "current_companion_HTML_available": false,
+      "filename_correspondence_limit": "The displayed input basename uses test_smi_; attachment/audit basenames use test_txt-smi_. This historical difference is preserved, not asserted resolved."
+    },
+    {
+      "model": "MP",
+      "reporter_version": "4.3.16",
+      "mode": "offline",
+      "grouping": "separate",
+      "source_row": 1,
+      "target_identifier": "58-08-2",
+      "status": "Current v4.3.16 offline separate report from repeat run.",
+      "source_attachment_basename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_MP(20261120-015245).pdf",
+      "source_pdf_sha256": "0bea9d3c78ac9b35fe0c7d59d6af2424650a066bd9b7f40b861484c65851f298",
+      "public_path": "reports/v4.3.16/offline/MP.pdf",
+      "public_pdf_sha256": "f2a8fa9feab33977f565dfe02e78146f92bb904084637df61d3c225696ea425f",
+      "public_size_bytes": 533615,
+      "pages": 19,
+      "figure_page": 11,
+      "displayed_input_basename_retained": "test_smi_OPERA2.9Pred_with_SMILES.csv",
+      "public_copy_edits": [
+        {
+          "page": 2,
+          "operation": "True redaction of the local input directory; exact displayed basename retained.",
+          "redaction_rectangle_points": [
+            305.30003051757814,
+            659.7857177734375,
+            569.544482421875,
+            683.8876220703125
+          ]
+        },
+        "Document information and XML metadata removed."
+      ],
+      "scientific_and_nonpath_text_unchanged": true,
+      "nonpath_pixels_equal_at_144dpi": true,
+      "page_pixel_checks": [
+        {
+          "page": 1,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 2,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 3,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 4,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 5,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 6,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 7,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 8,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 9,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 10,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 11,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 12,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 13,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 14,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 15,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 16,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 17,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 18,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 19,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        }
+      ],
+      "links_and_official_reference_URLs_preserved": true,
+      "figure_vector_path_count_unchanged": true,
+      "source_attachment_unchanged": true,
+      "exact_original_input_CSV_available": false,
+      "current_companion_HTML_available": false,
+      "filename_correspondence_limit": "The displayed input basename uses test_smi_; attachment/audit basenames use test_txt-smi_. This historical difference is preserved, not asserted resolved."
+    },
+    {
+      "model": "VP",
+      "reporter_version": "4.3.16",
+      "mode": "offline",
+      "grouping": "separate",
+      "source_row": 1,
+      "target_identifier": "58-08-2",
+      "status": "Current v4.3.16 offline separate report from repeat run.",
+      "source_attachment_basename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_VP(10).pdf",
+      "source_pdf_sha256": "ef509940e1246d62191b97d56c7b983bb4d184b21d61f578f162969a4ed91301",
+      "public_path": "reports/v4.3.16/offline/VP.pdf",
+      "public_pdf_sha256": "533f27ef048248036ec67571b5930aa09760ea87bf43db004809e32f36aef850",
+      "public_size_bytes": 514846,
+      "pages": 18,
+      "figure_page": 10,
+      "displayed_input_basename_retained": "test_smi_OPERA2.9Pred_with_SMILES.csv",
+      "public_copy_edits": [
+        {
+          "page": 2,
+          "operation": "True redaction of the local input directory; exact displayed basename retained.",
+          "redaction_rectangle_points": [
+            305.30003051757814,
+            659.7857177734375,
+            569.544482421875,
+            683.8876220703125
+          ]
+        },
+        "Document information and XML metadata removed."
+      ],
+      "scientific_and_nonpath_text_unchanged": true,
+      "nonpath_pixels_equal_at_144dpi": true,
+      "page_pixel_checks": [
+        {
+          "page": 1,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 2,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 3,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 4,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 5,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 6,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 7,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 8,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 9,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 10,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 11,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 12,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 13,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 14,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 15,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 16,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 17,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        },
+        {
+          "page": 18,
+          "pixels_equal_at_144dpi_outside_redacted_path": true
+        }
+      ],
+      "links_and_official_reference_URLs_preserved": true,
+      "figure_vector_path_count_unchanged": true,
+      "source_attachment_unchanged": true,
+      "exact_original_input_CSV_available": false,
+      "current_companion_HTML_available": false,
+      "filename_correspondence_limit": "The displayed input basename uses test_smi_; attachment/audit basenames use test_txt-smi_. This historical difference is preserved, not asserted resolved."
+    }
+  ],
+  "baseline_v4_3_15_online_report": {
+    "model": "LogP",
+    "reporter_version": "4.3.15",
+    "mode": "online",
+    "grouping": "separate",
+    "source_row": 1,
+    "target_identifier": "58-08-2",
+    "status": "Historical v4.3.15 online success-path baseline; not a current v4.3.16 online execution.",
+    "source_attachment_basename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_LogP(20261119-213953).pdf",
+    "source_pdf_sha256": "324d7e5947d2d56b60d08c2a2c1e2a4fa7b56cf458cf82341b9e8e8ad325c149",
+    "public_path": "reports/baseline/v4.3.15/online/LogP.pdf",
+    "public_pdf_sha256": "ff2ae885e97184ca50c72845576c4ba1c8152f5392f954e0ff162e149d48fe09",
+    "public_size_bytes": 560088,
+    "pages": 20,
+    "figure_page": 13,
+    "displayed_input_basename_retained": "test_smi_OPERA2.9Pred_with_SMILES.csv",
+    "public_copy_edits": [
+      {
+        "page": 2,
+        "operation": "True redaction of the local input directory; exact displayed basename retained.",
+        "redaction_rectangle_points": [
+          305.30003051757814,
+          688.2857177734375,
+          569.544482421875,
+          712.3876220703125
+        ]
+      },
+      "Document information and XML metadata removed."
+    ],
+    "scientific_and_nonpath_text_unchanged": true,
+    "nonpath_pixels_equal_at_144dpi": true,
+    "page_pixel_checks": [
+      {
+        "page": 1,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 2,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 3,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 4,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 5,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 6,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 7,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 8,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 9,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 10,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 11,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 12,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 13,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 14,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 15,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 16,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 17,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 18,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 19,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      },
+      {
+        "page": 20,
+        "pixels_equal_at_144dpi_outside_redacted_path": true
+      }
+    ],
+    "links_and_official_reference_URLs_preserved": true,
+    "figure_vector_path_count_unchanged": true,
+    "source_attachment_unchanged": true,
+    "exact_original_input_CSV_available": false,
+    "current_companion_HTML_available": false,
+    "filename_correspondence_limit": "The displayed input basename uses test_smi_; attachment/audit basenames use test_txt-smi_. This historical difference is preserved, not asserted resolved."
+  },
+  "current_review_scope": {
+    "input_records": 1,
+    "target_identifier": "58-08-2",
+    "models": [
+      "BP",
+      "CATMoS",
+      "LogP",
+      "MP",
+      "VP"
+    ],
+    "current_PDFs": 5,
+    "current_pages": 94,
+    "mode": "offline",
+    "grouping": "separate"
+  },
+  "collection_totals": {
+    "PDFs": 6,
+    "PDF_pages": 114,
+    "current_figures": 5,
+    "baseline_online_figures": 1
+  },
+  "historical_reconstructed_input": {
+    "path": "input/test_txt-smi_OPERA2.9Pred_with_SMILES.csv",
+    "sha256": "c540edd9186cc0edd9b80e33242e1ab9691e7cfcbf8f4834af4e55a7b7deb453",
+    "chemical_rows": 1,
+    "columns": 161,
+    "MoleculeID": "58-08-2",
+    "origin": "Reconstructed from displayed MoleculeID plus 160 parsed source fields in supplied raw-row HTML; every parsed header/value string retained.",
+    "source_audit_sha256": "e5b3f39ef81bd9468d321dc9df98a0019faedc1d8f1427f9558d344c6cde369a",
+    "source_audit_path": "reports/historical/v4.3.7/separate/test_txt-smi_OPERA2.9Pred_with_SMILES_OPERA_raw_row_1.html",
+    "original_CSV_bytes_available": false,
+    "original_execution_patch_verified": false,
+    "field_roundtrip": "PASS: authored CSV readback exactly matches all 161 source headers and 161 cell strings.",
+    "new_predictions_or_structures_created": false,
+    "included_audit_sha256": "e5b3f39ef81bd9468d321dc9df98a0019faedc1d8f1427f9558d344c6cde369a",
+    "status": "Historical reconstructed convenience input, not a newly calculated OPERA output or the original bytes used to generate the current PDF examples."
+  },
+  "previews": [
+    {
+      "path": "figures/CATMoS_structure_response.png",
+      "source_public_pdf": "reports/v4.3.16/offline/CATMoS.pdf",
+      "source_page": 11,
+      "render_dpi": 160,
+      "clip_points": [
+        30.94921875,
+        26.39861297607422,
+        568.5147705078125,
+        704.8753662109375
+      ],
+      "sha256": "628eeaef50bb5f73d4e211cbff5a4bd87540b98229d1db04e56bcb8c43a400f3",
+      "chemical_calculations_or_redrawing": false
+    },
+    {
+      "path": "figures/LogP_structure_response.png",
+      "source_public_pdf": "reports/v4.3.16/offline/LogP.pdf",
+      "source_page": 11,
+      "render_dpi": 160,
+      "clip_points": [
+        30.94921875,
+        26.39861297607422,
+        568.5147705078125,
+        704.8753662109375
+      ],
+      "sha256": "e66c34fb15a5281a41d1abeb42d5a554dad6a1107cbdcb569be0970cae299731",
+      "chemical_calculations_or_redrawing": false
+    }
+  ],
+  "limits": [
+    "The included historical CSV is not the original byte-for-byte source of these current PDFs.",
+    "The eight-row batch CSV and current companion HTML/raw-row audits were not supplied for this collection.",
+    "Only the online baseline PDF is v4.3.15; its title/build and live reference URLs remain unchanged.",
+    "Five covered models have current native offline evidence; fourteen-model content coverage is broader.",
+    "Current native combined/online/CLI execution and online failure/no-hit paths are not established by these six examples.",
+    "Public copies differ from originals only by local-directory redaction and document metadata removal. Scientific text, page count, report compilation text timestamps, source basenames, figure paths and web URLs are preserved."
+  ]
+}

@@ -1,19 +1,31 @@
 # Contributing
 
-Please open an issue describing the endpoint, OPERA export version, KNIME 5.4 patch level, extensions and observed behavior before a substantial change. Include a minimal shareable input or synthetic reproduction, selected options, relevant errors and expected output. Do not upload confidential structures or full workspaces just to report a defect.
+Contributions can be made through the KNIME graphical interface. A Python, R or other scripting environment is not required to edit the workflow.
 
-## Workflow edits
+## Report a problem
 
-Work on a branch and edit an imported copy in KNIME. Preserve the source under `workflow/OPERA_QPRF_Reporter_NoPython/`. Before committing, reset execution state and review the changed XML/CSV files in GitHub Desktop. Keep required workflow `data/` assets; do not replace them with absolute local paths or copy platform/plugin installers into the repository.
+Open a repository issue with the reporter version, KNIME version, operating system, extension versions, input/report configuration and the affected model. Include a minimal shareable OPERA CSV, the generated report and the relevant error or `knime.log` excerpt when available. Remove personal directories and confidential input data before posting.
 
-The current contract is native/community KNIME nodes without Python or other script/external-tool runtime nodes. Preserve the offline lookup gates, source precision, scientific provenance, no-empty-binding cache correction and report completion barrier. Changes to the 31 native views need corresponding layout/ID review. Read the [architecture guide](docs/ARCHITECTURE.md) before reorganizing scopes.
+Say whether the issue affects the GUI, command line, offline mode, online mode, separate reports or combined reports. A small example is more useful than a screenshot without the underlying error.
 
-## Scientific and documentation changes
+## Edit the workflow
 
-Provide a source for a model definition, descriptor meaning, unit or validation change. Keep exported observations distinct from modeled references, interval evidence distinct from exact points, and descriptive neighbor diagnostics distinct from independent validation. Do not convert missing information into a mechanism or accuracy claim.
+1. Work on a branch and import a copy into KNIME 5.4 with the documented extensions.
+2. Make changes in the annotated section responsible for the behavior. Keep the root input component accessible.
+3. Check the imported prediction values, units, interval handling and neighbor evidence against the source cells. Confirm output placement and report grouping.
+4. Inspect both PDF and HTML output. Keep matching scientific content and structure-response figures in Section 4.
+5. For changes to report capture, verify that the prefix, figure and suffix captures still complete in the required order and that writers receive current destination variables.
+6. Reset execution data before exporting the workflow for distribution. Preserve required `data/assets` and reference documents. Compare the exported source/settings with the intended changes.
+7. Update the change history, affected documentation and validation scope. Submit the change with a concrete example and describe which native runs were performed.
 
-Add representative and boundary checks for conditional changes. Record what was evaluated with reference logic versus executed in KNIME, and whether PDF/CEF and live HTTP behavior were actually tested. Update the coverage inventory, change log and release notes. Do not claim regulatory acceptance or production readiness from loader checks alone.
+Preserve case-sensitive SMILES, missing/censored observations and the separation between experiments and stored modeled responses. Do not describe generic descriptor rationale as a calculated contribution to a particular prediction. Record model documentation updates by source and version.
 
-## Release preparation
+Keep the compact v4.3.10 identifier/neighbor checks inexpensive. CAS/DTXSID target correspondence and repeated-record exclusions must remain qualified; graph or full-InChIKey correspondence alone does not verify the same experimental material. Do not reintroduce runtime salt-code extraction or reconciliation: OPERA handles its internal salt inputs during prediction, and this reporter supplies a short source-linked implementation note. Benchmark any new processing against representative offline runs before broadening the reporting path.
 
-Use a fresh, reset workflow export. Attach the installable `.knwf` and its checksums to the matching GitHub tag/release; keep expanded source in Git. Preserve third-party notices and review author/license metadata. Never tag a different source snapshot with an existing version. Historical import commits should be identified as imports rather than backdated original development history.
+## Update reference material
+
+QMRF and model catalogue updates should identify the exact endpoint and source version and explain whether historical values were superseded or retained. A new QMRF does not alone verify the executable/model bundle behind an existing CSV. Keep source attribution and version provenance with the reference data.
+
+## Release changes
+
+Use a new version for a modified distributable. Document the native examples tested and retain a checksum for the `.knwf`. Avoid committing machine-specific execution logs, temporary output or local credentials. The released `.knwf` and the editable source must describe the same workflow.

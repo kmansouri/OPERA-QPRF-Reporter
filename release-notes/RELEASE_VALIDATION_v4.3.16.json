@@ -1,0 +1,621 @@
+{
+  "release_version": "4.3.16",
+  "prepared_local_date": "2026-11-19",
+  "date_basis": "America/New_York preparation/review date; no actual publication date assigned. Some attachment filenames use UTC 2026-11-20.",
+  "artifact": {
+    "filename": "OPERA_QPRF_Reporter_KNIME54_v4.3.16.knwf",
+    "sha256": "a8ac1382e175efd97c72093f2645495ff073b0f1801f2db3b3ef0a70e47fc827",
+    "size_bytes": 2716833,
+    "runtime_binary_changed_for_this_release_package": false
+  },
+  "scope_statement": "A KNIME 5.4 workflow; package preparation did not execute KNIME or OPERA. Native evidence consists of maintainer-produced reports and timing exports reviewed here. This is report consistency/implementation evidence, not independent OPERA QSAR model validation or regulatory acceptance.",
+  "current_native_evidence": {
+    "reporter_version": "4.3.16",
+    "platform_evidence": "Maintainer KNIME 5.4 GUI environment; clean installation/every OS not established.",
+    "runs": 2,
+    "network_mode": "offline",
+    "report_grouping": "separate",
+    "input_records_per_run": 1,
+    "tested_endpoint_families": [
+      "BP",
+      "CATMoS",
+      "LogP",
+      "MP",
+      "VP"
+    ],
+    "unique_pdf_count": 10,
+    "total_pdf_pages": 188,
+    "main_structure_response_figures": 10,
+    "files": [
+      {
+        "run": "initial",
+        "model": "BP",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_BP(20261119-230853).pdf",
+        "sha256": "615be262bec27e0899737c96bd54b99a98a21dc0cc4fd50fec19645ba8fcfbd1",
+        "bytes": 544520,
+        "pages": 19,
+        "mode": "offline",
+        "grouping": "separate"
+      },
+      {
+        "run": "initial",
+        "model": "CATMoS",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_CATMoS(20261119-230853).pdf",
+        "sha256": "57e0652f57da5f819e781cd077d0d18eda8ea749527882089281718026ff6d54",
+        "bytes": 608764,
+        "pages": 20,
+        "mode": "offline",
+        "grouping": "separate"
+      },
+      {
+        "run": "initial",
+        "model": "LogP",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_LogP(20261119-230853).pdf",
+        "sha256": "e13aa936a2039c6c874bdafa55857eb7986e5a05773097cf39362a32403e54b7",
+        "bytes": 538641,
+        "pages": 18,
+        "mode": "offline",
+        "grouping": "separate"
+      },
+      {
+        "run": "initial",
+        "model": "MP",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_MP(10).pdf",
+        "sha256": "00117b480c9aaeb1ffa21f420bc5420ffa724ad3c14199197b3f401d98db0594",
+        "bytes": 559767,
+        "pages": 19,
+        "mode": "offline",
+        "grouping": "separate"
+      },
+      {
+        "run": "initial",
+        "model": "VP",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_VP(9).pdf",
+        "sha256": "217ed969bd9e8ba7fb6e8b2f5bff21468057395692c090f66c2ba31093e64315",
+        "bytes": 539990,
+        "pages": 18,
+        "mode": "offline",
+        "grouping": "separate"
+      },
+      {
+        "run": "repeat",
+        "model": "BP",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_BP(20261120-015244).pdf",
+        "sha256": "33c0890571011bfb5e1059fb0d136e7939f5bb9074610ba2b4057eb925eff559",
+        "bytes": 544515,
+        "pages": 19,
+        "mode": "offline",
+        "grouping": "separate"
+      },
+      {
+        "run": "repeat",
+        "model": "CATMoS",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_CATMoS(20261120-015245).pdf",
+        "sha256": "56062d37c75dd8e877c385f5c54f72fa63f3145c49c671f4655401a89099d9ff",
+        "bytes": 608760,
+        "pages": 20,
+        "mode": "offline",
+        "grouping": "separate"
+      },
+      {
+        "run": "repeat",
+        "model": "LogP",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_LogP(20261120-015251).pdf",
+        "sha256": "a851385ccda8788710575e91a94fcb51481f0c9b4093f0a679567d3ad92afafd",
+        "bytes": 538638,
+        "pages": 18,
+        "mode": "offline",
+        "grouping": "separate"
+      },
+      {
+        "run": "repeat",
+        "model": "MP",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_MP(20261120-015245).pdf",
+        "sha256": "0bea9d3c78ac9b35fe0c7d59d6af2424650a066bd9b7f40b861484c65851f298",
+        "bytes": 559763,
+        "pages": 19,
+        "mode": "offline",
+        "grouping": "separate"
+      },
+      {
+        "run": "repeat",
+        "model": "VP",
+        "source_attachment": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_VP(10).pdf",
+        "sha256": "ef509940e1246d62191b97d56c7b983bb4d184b21d61f578f162969a4ed91301",
+        "bytes": 539986,
+        "pages": 18,
+        "mode": "offline",
+        "grouping": "separate"
+      }
+    ],
+    "checks": [
+      "All five current single-model PDFs preserve the intended original values and scientific narrative after agreed text/version/date substitutions.",
+      "Corrected bundled identity labels and Model / rank native table headers display cleanly.",
+      "All 94 pages of the repeat match previous v4.3.16 rendering at 72 dpi after masking only the compilation-date line; extracted text differs only by compilation timestamp.",
+      "All five model figures remain present; CATMoS LD50 uses linear mg/kg. No blank pages, out-of-page words, new clipping, stacked letters or missing figures were found.",
+      "Inherited sparse continuation pages remain: CATMoS page15 and VP page13."
+    ],
+    "initial_timing_selected_stages_seconds": {
+      "neighbor_diagnostics": 4.4,
+      "canonical_content6002": 39.503,
+      "numeric_figure337": 5.914,
+      "sections1to4_capture": 46.043,
+      "sections5to8_capture": 31.041,
+      "structure_capture": 5.713,
+      "native_captures": 82.797,
+      "pdf_writer": 22.336,
+      "native_html_writer": 1.891,
+      "styled_html_writer": 0.181,
+      "query_get": 0.013,
+      "neighbor_get": 0.0
+    },
+    "repeat_timing_selected_stages_seconds": {
+      "neighbor_diagnostics": 1.56,
+      "canonical_content6002": 9.395,
+      "numeric_figure337": 2.566,
+      "sections1to4_capture": 20.653,
+      "sections5to8_capture": 11.903,
+      "structure_capture": 2.463,
+      "native_captures": 35.019,
+      "pdf_writer": 8.509,
+      "native_html_writer": 0.452,
+      "styled_html_writer": 0.092,
+      "query_get": 0.35,
+      "neighbor_get": 0.001
+    },
+    "repeat_timing_counter_checks": {
+      "node_ids": 570,
+      "all_ids_match": true,
+      "all_duration_and_count_deltas_nonnegative": true,
+      "shared_preparation_count_delta": 1,
+      "PDF_writer_count_delta": 5
+    },
+    "timing_method": "Repeat is cumulative sinceStart timings(7) minus timings(6). Durations are selected stages, not total wall-clock; component/child and parallel timings overlap.",
+    "timing_conclusion": "Node6002 duration fell from39.503s to9.395s; the40-second delay did not persist. Capture plus PDF writing was43.528s on the repeat, about8.71s per PDF. Earlier-delay cause is not identified; current preparation remains slower than an older v4.3.15 warm run across unchanged stages, so no precise universal speedup is claimed.",
+    "timing_sources": [
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_timings(6).csv",
+        "sha256": "f789e813fd198b2db36ff47b0343a71c8f3b5988b877c9dfa59f5afa5d767da0"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_timings(7).csv",
+        "sha256": "4e171b94bf78789647d686ebf5681f3a5f1ab2e4888f916ea14905122c5854ca"
+      }
+    ]
+  },
+  "previous_native_baseline": {
+    "version": "4.3.15",
+    "unique_pdf_files": 13,
+    "pages": 625,
+    "figures": 45,
+    "online_separate": {
+      "source_rows": 1,
+      "models": [
+        "BP",
+        "CATMoS",
+        "LogP",
+        "MP",
+        "VP"
+      ],
+      "PDFs": 5,
+      "pages": 102
+    },
+    "offline_combined": {
+      "source_rows": 8,
+      "models_per_row": 5,
+      "PDFs": 8,
+      "pages": 523,
+      "endpoint_assessments": 40,
+      "distinct_chemical_note": "Repeated identities and CAS/DTXSID representations included; eight input records is not eight distinct chemicals."
+    },
+    "scientific_checks": [
+      "Retained-neighbor counts/MAE/RMSE/bias match independent recalculation in reviewed cases.",
+      "Missing/zero/negative/interval observations, duplicate/target records and source-row associations remain distinct.",
+      "Global AD, local AD and confidence interpretations remain independent and integrated with retained evidence.",
+      "Five endpoint-specific model contexts and figures appear in each combined report; no cross-endpoint numerical averaging."
+    ],
+    "online_scope": "Observed PubChem success path adds source-qualified identity candidates, computed reference properties, query/neighbor comparisons and retrieval provenance; no runtime LLM, broad literature search or new independent experimental validation.",
+    "files": [
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_BP(10).pdf",
+        "sha256": "0f001c6134dde55b3b9ca06517b9782305e988cf29a60c802369fac003aa91e0",
+        "pages": 20,
+        "mode": "online_separate"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_CATMoS(20261119-213953).pdf",
+        "sha256": "41eff946a3183aea07b2c4d15430ae0732da7ebd65059be130ade53cde0586a1",
+        "pages": 22,
+        "mode": "online_separate"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_LogP(20261119-213953).pdf",
+        "sha256": "324d7e5947d2d56b60d08c2a2c1e2a4fa7b56cf458cf82341b9e8e8ad325c149",
+        "pages": 20,
+        "mode": "online_separate"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_MP(9).pdf",
+        "sha256": "73f32a0353dc9a77bbebd959d625403a1f8ab7f1728f09d889e094a9717ec7d7",
+        "pages": 20,
+        "mode": "online_separate"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_VP(8).pdf",
+        "sha256": "db1a099ac9b49e0f7168dcc8f6c4c0888f3afb72f2df19a20413672750418de1",
+        "pages": 20,
+        "mode": "online_separate"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_combined(2).pdf",
+        "sha256": "2fea657b9eb920a6fb3530de414a5e40b321a0a077cbf1b51337adfea1d3a102",
+        "pages": 65,
+        "mode": "offline_combined"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_2_combined(2).pdf",
+        "sha256": "a8814a7005a57219e98c1759bf241b27ef6685fa6b9b2e9785776a43413eeafb",
+        "pages": 66,
+        "mode": "offline_combined"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_3_combined(2).pdf",
+        "sha256": "02691ac0b76bfc5a14eb53aa6ae136d4e668b6e558acb84548198fb6e63da4e2",
+        "pages": 65,
+        "mode": "offline_combined"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_4_combined(2).pdf",
+        "sha256": "6742072f20fa17ef78982bcffa5f0d2cbdee0835049234452a5691e31deaaa0a",
+        "pages": 65,
+        "mode": "offline_combined"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_5_combined(2).pdf",
+        "sha256": "ecd28d9a5c707d2606be684049def8915adfef2a75e9c3332ef024ae5e0cbd26",
+        "pages": 65,
+        "mode": "offline_combined"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_6_combined.pdf",
+        "sha256": "b2a365ccb3ac72ff08056e7e4118042d38e73ee1c43bd6a46364dcad63c459bc",
+        "pages": 66,
+        "mode": "offline_combined"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_7_combined.pdf",
+        "sha256": "72d2db7e406651e535d5ed70748eb4ced8a9ab9845921f66f599f059a2ae0a2f",
+        "pages": 65,
+        "mode": "offline_combined"
+      },
+      {
+        "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_8_combined.pdf",
+        "sha256": "21d8d82694a4f0d2177ff6b0b74735225b1c0654160918900ca40c77e745332e",
+        "pages": 66,
+        "mode": "offline_combined"
+      }
+    ]
+  },
+  "authoring_and_structural_checks": {
+    "graphs": 26,
+    "native_nodes": 564,
+    "connections": 712,
+    "existing_native_expression_nodes": 60,
+    "runtime_script_nodes": 0,
+    "patch_reference_result": "PASS",
+    "separate_descriptor_sections_identical_models": [
+      "AOH",
+      "BCF",
+      "BioDeg",
+      "BP",
+      "HL",
+      "KM",
+      "KOA",
+      "Koc",
+      "LogP",
+      "MP",
+      "ReadyBiodeg",
+      "VP",
+      "WS",
+      "CATMoS"
+    ],
+    "combined_descriptor_reference_fixtures": [
+      {
+        "models": [
+          "AOH",
+          "BCF",
+          "BioDeg",
+          "BP",
+          "HL",
+          "KM",
+          "KOA",
+          "Koc",
+          "LogP",
+          "MP",
+          "ReadyBiodeg",
+          "VP",
+          "WS",
+          "CATMoS"
+        ],
+        "counts": {
+          "AOH": 13,
+          "BCF": 10,
+          "BioDeg": 6,
+          "BP": 13,
+          "HL": 9,
+          "KM": 12,
+          "KOA": 2,
+          "Koc": 12,
+          "LogP": 9,
+          "MP": 16,
+          "ReadyBiodeg": 10,
+          "VP": 12,
+          "WS": 11,
+          "CATMoS": 23
+        },
+        "rows": 158,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "BP",
+          "CATMoS",
+          "LogP",
+          "MP",
+          "VP"
+        ],
+        "counts": {
+          "BP": 13,
+          "CATMoS": 23,
+          "LogP": 9,
+          "MP": 16,
+          "VP": 12
+        },
+        "rows": 73,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "BP",
+          "LogP",
+          "VP"
+        ],
+        "counts": {
+          "BP": 13,
+          "LogP": 9,
+          "VP": 12
+        },
+        "rows": 34,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "CATMoS",
+          "MP",
+          "ReadyBiodeg"
+        ],
+        "counts": {
+          "CATMoS": 23,
+          "MP": 16,
+          "ReadyBiodeg": 10
+        },
+        "rows": 49,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "CATMoS"
+        ],
+        "counts": {
+          "CATMoS": 23
+        },
+        "rows": 23,
+        "all_descriptor_cells_unchanged": true
+      },
+      {
+        "models": [
+          "LogP"
+        ],
+        "counts": {
+          "LogP": 9
+        },
+        "rows": 9,
+        "all_descriptor_cells_unchanged": true
+      }
+    ],
+    "Java_identity_expression_test_result": "PASS",
+    "scope": "Actual serialized expressions were reference evaluated; graph/ports/settings/assets were compared. Java identity expressions were compiled with matching string-function stubs. These checks are not native CEF execution."
+  },
+  "bundled_documentation": {
+    "covered_endpoint_families": [
+      "AOH",
+      "BCF",
+      "BioDeg",
+      "BP",
+      "HL",
+      "KM",
+      "KOA",
+      "Koc",
+      "LogP",
+      "MP",
+      "ReadyBiodeg",
+      "VP",
+      "WS",
+      "CATMoS"
+    ],
+    "QMRF_PDF_count": 14,
+    "descriptor_definition_rows": 158,
+    "source_versions": "Historical model/QMRF/document versions retained; execution correspondence is not authenticated by the imported CSV filename.",
+    "model_QMRF_hashes": [
+      {
+        "endpoint": "AOH",
+        "filename": "AOH.pdf",
+        "sha256": "fd09d4d4ac445fff61d334228ae6379d4931076131ba70d4562a4f77d9d74851",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "BCF",
+        "filename": "BCF.pdf",
+        "sha256": "216f07886481ed63ad19408bab116e35ad12123ac119a61be2efeacdf6986f9a",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "BioDeg",
+        "filename": "BiodegHL.pdf",
+        "sha256": "c0d43f062468e76d216a44b6053e02f97e5ac1b72cc9f79f1eb3a72b27ce7195",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "BP",
+        "filename": "BP.pdf",
+        "sha256": "a6f756993fde5efdf163f446fe21467dc81d6f58c17ced2af69e7b7e096e863b",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "HL",
+        "filename": "HL.pdf",
+        "sha256": "ec31b3530e37af2a1564a8c8c6d3a2c69d63094583e901a97acb690cb10598af",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "KM",
+        "filename": "KM.pdf",
+        "sha256": "5d8915b0b67fb3fcde078447b174478dbbe83ede827d1c4c1865cd13f277f9eb",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "KOA",
+        "filename": "KOA.pdf",
+        "sha256": "7f44d5d6801e06ab9df9879bf8a78ac8cf27902e258356ba9be1595fe0745641",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "Koc",
+        "filename": "KOC.pdf",
+        "sha256": "e8695328159edbcff364d39d887dd52ad17de83f13a176edd0e8c6983092589a",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "LogP",
+        "filename": "LogP.pdf",
+        "sha256": "073c5d1f4c9b22ed904ac94d87ecc63b45b82fdc5b76c405613bee56105a5e65",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "MP",
+        "filename": "MP.pdf",
+        "sha256": "78f79db9d0c7ef5e4f08c9d2e2328b718bac1e4983ca8f27a0cb3924161f6e81",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "ReadyBiodeg",
+        "filename": "RBiodeg.pdf",
+        "sha256": "b0a543c1ffbe7e9f113e5dffc20ddec59e8bcf6c5b11b1abd3a31a126ee00154",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "VP",
+        "filename": "VP.pdf",
+        "sha256": "96b83df86114d1c19349bc1ad0fa7a653b8d500453f9e92adf1864571f34f6aa",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "WS",
+        "filename": "WS.pdf",
+        "sha256": "7030dff51e5b43d200bb803cb27d86ea3dbf93a0541852e781145f274d574059",
+        "qmrf_version": "OPERA V1.5"
+      },
+      {
+        "endpoint": "CATMoS",
+        "filename": "CATMoS.pdf",
+        "sha256": "5a8d8bd5bc0d2defb8c05e05e964329254b0e54083f93401987438f3c15df689",
+        "qmrf_version": "QMRF dated 15 June 2020; AD section refers to OPERA 2.6"
+      }
+    ],
+    "asset_manifest_all_recorded_file_hashes_match": true,
+    "all_model_metadata_QMRF_hashes_match": true
+  },
+  "root_workflow_variables": [
+    {
+      "name": "opera_csv",
+      "class": "STRING",
+      "serialized_default": "init"
+    },
+    {
+      "name": "output_dir",
+      "class": "STRING",
+      "serialized_default": ""
+    },
+    {
+      "name": "endpoints",
+      "class": "STRING",
+      "serialized_default": ""
+    },
+    {
+      "name": "internet_mode",
+      "class": "STRING",
+      "serialized_default": ""
+    },
+    {
+      "name": "report_layout",
+      "class": "STRING",
+      "serialized_default": ""
+    },
+    {
+      "name": "row_start",
+      "class": "INTEGER",
+      "serialized_default": "-2"
+    },
+    {
+      "name": "row_end",
+      "class": "INTEGER",
+      "serialized_default": "-2"
+    },
+    {
+      "name": "csv_delimiter",
+      "class": "STRING",
+      "serialized_default": ","
+    },
+    {
+      "name": "report_assessor",
+      "class": "STRING",
+      "serialized_default": ""
+    },
+    {
+      "name": "report_date",
+      "class": "STRING",
+      "serialized_default": ""
+    },
+    {
+      "name": "intended_use",
+      "class": "STRING",
+      "serialized_default": ""
+    },
+    {
+      "name": "executed_model_version",
+      "class": "STRING",
+      "serialized_default": ""
+    },
+    {
+      "name": "executed_structure_record",
+      "class": "STRING",
+      "serialized_default": ""
+    },
+    {
+      "name": "adequacy_review",
+      "class": "STRING",
+      "serialized_default": ""
+    }
+  ],
+  "not_yet_verified": [
+    "Native v4.3.16 combined Section5 introduction/counts (all supplied current reports are separate).",
+    "Native v4.3.16 online mode; v4.3.15 success-path evidence remains the related baseline.",
+    "Current native/styled HTML output comparisons.",
+    "CLI/headless or end-to-end OPERA GUI/CLI invocation.",
+    "Online unavailable-service/no-hit/ambiguity paths.",
+    "Native model coverage beyond BP/CATMoS/LogP/MP/VP.",
+    "Clean installation/every OS/simultaneous jobs.",
+    "Original eight-row CSV byte-for-byte provenance."
+  ],
+  "publication_note": "No GitHub push, tag or publication was performed by package assembly. Use a normal release tagv4.3.16 if the maintainer chooses to publish; unpublished intermediate4.3.x versions do not need public releases."
+}

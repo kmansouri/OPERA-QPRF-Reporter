@@ -1,11 +1,22 @@
 * text=auto
 *.md text eol=lf
+*.txt text eol=lf
+*.xml text eol=lf
+*.knime text eol=lf
+*.json text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
 *.cff text eol=lf
-# Preserve workflow bytes and embedded integrity hashes on Windows.
-# -text disables EOL conversion; XML and CSV can still have textual diffs.
-workflow/** -text
-*.pdf binary
+# Preserve exact source/example CSV bytes and recorded SHA-256 values while
+# retaining readable Git diffs. Some bundled CSVs use CRLF line endings.
+*.csv -text diff
 *.knwf binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.xlsx binary
 *.zip binary
+
+# Preserve every editable workflow byte as archived, including historical text assets.
+workflow/** -text

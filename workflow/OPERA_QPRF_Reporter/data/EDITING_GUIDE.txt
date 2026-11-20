@@ -1,0 +1,46 @@
+OPERA QPRF REPORTER 4.3.3 - KNIME ANALYTICS PLATFORM 5.4
+
+START AND OUTPUTS
+Import this archive as a fresh workflow. The preferred input component remains at the beginning of the main canvas, outside the17 metanodes. Configure the OPERA prediction CSV and existing offline/online, combined/separate and row options. The prediction CSV remains the only required user data. Model detection is automatic. Reports, raw-row audit and timing CSV default beside that file.
+
+The same14 QMRF-covered endpoints remain supported. Missing-QMRF endpoints such as FUB/CACO2 have not been added. No Python, R, JavaSnippet, JavaScript-script, external executable or runtime LLM node is introduced. All QMRFs and interpretation profiles remain bundled. The same KNIME5.4 extensions are used.
+
+WHAT THIS REVISION CHANGES
+* Figure1 uses a fixed native0-to-1 axis for bounded local-domain/confidence indices in every report. Figure2 uses a0-to-5 count axis for the five exported neighbor ranks. Numerical values and chart inputs are unchanged. Index values are not probabilities or measured accuracy.
+* The validation header is shortened to QMRF external. Nearby prose preserves the qualification that results are reproduced as reported in the historical QMRF, without establishing independence or correspondence to the executing OPERA version.
+* Internal subsection leads and the first following paragraph share one paragraph box in the long native prose views. This avoids relying on pagination CSS that the native Text View sanitizer removes. The original31 views, tables, charts, report component and completion barrier remain. No extra browser capture is added. Final PDF pagination still needs a KNIME run.
+* Sections2-8 identify the chemical and model(s) in both authored HTML and native reports. These are section identifiers, not every-page running headers.
+* Target experimental bounds/intervals receive explicit constraint-aware comparison with the exported prediction and response band. Raw observations stay intact. Bounds/intervals are not converted into midpoints, exact residuals or calibrated confidence intervals. Missing, malformed, nonfinite, reversed and physically invalid positive-response cases are distinguished.
+* Exported BP/MP predictions are carried as labeled context through the existing general-property mapping and join. A finite BP below MP is flagged in the applicable BP/MP report for source, pressure, phase, material-form and endpoint review. Values are retained; neither is automatically corrected.
+* Nonpositive CATMoS LD50 neighbor observations/references cannot enter local-error statistics. Original neighbor evidence remains visible. CATMoS class calls are checked independently for valid exported codes; missing fields do not become zero calls.
+
+PERFORMANCE PRESERVED
+The v4.2.0 correction remains:211 legacy String Manipulation nodes have no empty variable-binding blocks that force settings reload and clear compiled-expression caches. Real expression references and all nonempty bindings remain. Both complete online lookup components remain inactive offline, skipping their142 original processing nodes. Do not add empty variables configs when editing workflow XML. Standard node dialogs remain available.
+
+There is no architectural performance rewrite in4.2.1. Most additions are existing native Expression outputs, one field-map extension and narrow Rule Engine guards. The same report captures are used. Keep the recursive Timer Info block at root. Timings can contain workflow lock waits and overlap; do not sum every node as wall time. Compare like-for-like cold/reset and warm runs if measuring the new revision.
+
+INTERPRETATION COVERAGE
+Read data/INTERPRETATION_COVERAGE.csv and data/INTERPRETATION_COVERAGE_README.txt. This inventory records supported cases, conditional handling, evidence, tests and limits. It is a coverage inventory, not a runtime rule engine: adding a row does not implement a new interpretation. Endpoint prose/descriptor/source profiles are in data/assets/model_metadata.csv; conditional calculations are in the named KNIME nodes. Test cases and coverage statuses must not be described as covering every possible chemistry or malformed export.
+
+The workflow can interpret documented output fields and make explicit evidence-limited statements. It cannot prove a chemical mechanism from identifiers alone, recover absent descriptor values or neighbor distances, verify executed structures/units/model versions that are not exported, or manufacture independent validation. New models and changed export schemas require mapping and source review. Ambiguous external identity matches remain provisional; online data supplement rather than replace exported evidence.
+
+Numerical comparisons use the existing KNIME/Java floating-point representation; they do not provide arbitrary-precision arithmetic. The raw audit preserves original text. Display rounding does not change eligibility or exact-agreement tests. Detected nonfinite, overflow and nonzero-underflow values do not become exact measurements.
+
+PAGE NUMBERING LIMIT
+The pinned KNIME5.4 native Report Template Creator and Report PDF Writer expose no page-number or running-header/footer setting. No unsupported settings, fake page numbers or new rendering engine are added. Chemical/model labels are repeated at section boundaries. KNIME feature discussion: https://forum.knime.com/t/feature-request-knime-reporting-set-page-headers-and-footers/86313 (UIEXT-2286). True page numbering requires a reporting facility that supports it; it is not implemented by this archive.
+
+EDITING MAP
+01 raw fields;02 model mapping/typed query values;03 exported neighbors;04 online query;05 online neighbors;06 neighbor identity/context;07 exact-pair eligibility/diagnostics;08 descriptors and exported property/prediction context;09 shared evidence joins;10 scalar/display values;11 shared interpretation;12 integrated assessment/figures;13 chemical/response rationale;14 per-neighbor relevance;15 canonical sections and constraint interpretation;16 native views/writers;17 raw audit. The input component and timing block remain on the main canvas. All bundled file readers remain relative to Current workflow data area.
+
+COMMAND LINE - SAME INTERFACE
+"C:\KNIME\knime.exe" -nosplash -application org.knime.product.KNIME_BATCH_APPLICATION -workflowFile="C:\workflows\OPERA_QPRF_Reporter_KNIME54_v4.3.3.knwf" -reset -nosave -workflow.variable=opera_csv,"C:\data\example_OPERA2.9Pred.csv",String -workflow.variable=internet_mode,offline,String -workflow.variable=report_layout,combined,String
+Use internet_mode,online,String for live reference enrichment and report_layout,separate,String for per-model files. Use -workflowDir for an imported workflow directory.
+
+VALIDATION AND REVIEW STATUS
+See VALIDATION_SUMMARY.json for the actual checks and explicit limitations. Archive-derived tests and native XML/header/expression probes do not establish native AP execution, PDF pagination or elapsed time. The report remains a scientific review draft until its assessor, intended use, executed model/structure correspondence and review sign-off are supplied.
+
+
+4.3.3 OFFLINE STRUCTURE FIGURES
+Open metanode18 for the unique-SMILES cache. Metanode12 joins cached target/neighbor images and assembles one native vector figure per model. Metanode16 collects those image report pages in a terminating inner loop and appends them to the main report before both native writers. See STRUCTURE_FIGURE_README.txt and VALIDATION_SUMMARY.json. The original online gates and the main-canvas input component are retained.
+
+Native report order (4.3.3): component 460 Sections 1-4 -> existing model figure report loop -> component 13450 Sections 5-8. Final Report Concatenate 13451 feeds both native writers. Keep each report component layout complete when editing its views.

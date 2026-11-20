@@ -1,0 +1,21 @@
+{
+  "version": "4.3.8",
+  "scope": "Offline form-correspondence reference used by native report-display expressions.",
+  "case": {
+    "cas": "1121-53-5",
+    "dtxsid": "DTXSID30149911",
+    "reference_name": "Benzylsodium",
+    "reference_smiles": "[CH2-]C1=CC=CC=C1.[Na+]",
+    "neutral_display_smiles": [
+      "CC1=CC=CC=C1",
+      "Cc1ccccc1",
+      "c1ccccc1C"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/11789171",
+    "reference_checked": "2026-11-14",
+    "interpretation": "A reference/form correspondence for review. No inference about the executed QSAR-ready graph or erroneous prediction."
+  },
+  "runtime": "Native Expression helpers _qprf438_nn_form_1 through _5 in canonical content node6002 contain the cached rule; no reader or online lookup is added.",
+  "manual_editing": "Inspect/edit the named native Expression helpers in KNIME to change a runtime rule. This JSON records provenance; it is not silently re-read as a runtime rule table.",
+  "numerical_scope": "Original _qprf434_nn_target_i flags, identity keys, eligible pairs, exclusions and all metrics remain unchanged."
+}

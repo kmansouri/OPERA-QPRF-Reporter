@@ -1,0 +1,87 @@
+{
+  "result": "PASS",
+  "version": "4.3.16",
+  "baseline": "4.3.15",
+  "presentation_changes": [
+    {
+      "file": "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "output": "_canonical_descriptors_prefix",
+      "change": "Combined-only model-specific counts; preserve original per-model notes and separate-mode output."
+    },
+    {
+      "file": "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+      "outputs": [
+        "pdf_section_4",
+        "pdf_section_5",
+        "pdf_section_8"
+      ],
+      "change": "Neutral combined descriptor introduction and consistent styled-HTML model/rank headers."
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table prepare complete record (#242)/settings.xml",
+      "change": "Native model/rank column name and references.",
+      "replacements": 1
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table wrap full cells (#124)/settings.xml",
+      "change": "Native model/rank column name and references.",
+      "replacements": 2
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table column order (#125)/settings.xml",
+      "change": "Native model/rank column name and references.",
+      "replacements": 1
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table (#126)/settings.xml",
+      "change": "Native model/rank column name and references.",
+      "replacements": 2
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table prepare complete record (#246)/settings.xml",
+      "change": "Native model/rank column name and references.",
+      "replacements": 1
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table wrap full cells (#231)/settings.xml",
+      "change": "Native model/rank column name and references.",
+      "replacements": 2
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table column order (#232)/settings.xml",
+      "change": "Native model/rank column name and references.",
+      "replacements": 1
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table (#233)/settings.xml",
+      "change": "Native model/rank column name and references.",
+      "replacements": 2
+    },
+    {
+      "file": "15_Assemble_canonical_report_content (#10015)/PDF section 1 content (#379)/settings.xml",
+      "change": "Clarify bundled identity fields and empty states; leave PubChem retrieval and status untouched."
+    }
+  ],
+  "version_label_changes": [
+    {
+      "file": "workflow.knime",
+      "replacements": 1
+    },
+    {
+      "file": "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "replacements": 2
+    },
+    {
+      "file": "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+      "replacements": 2
+    }
+  ],
+  "new_nodes": 0,
+  "new_columns": 0,
+  "new_readers": 0,
+  "new_loops": 0,
+  "new_network_calls": 0,
+  "new_molecular_calculations": 0,
+  "new_report_captures": 0,
+  "native_KNIME_executed": false
+}

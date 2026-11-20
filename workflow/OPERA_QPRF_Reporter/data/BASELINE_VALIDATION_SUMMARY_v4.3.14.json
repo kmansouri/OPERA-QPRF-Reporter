@@ -1,0 +1,1379 @@
+{
+  "result": "PASS",
+  "package_version": "4.3.14",
+  "baseline": "4.3.13",
+  "checks": {
+    "domain_prose_patch_result.json": {
+      "result": "PASS",
+      "node": 314,
+      "changed_files": [
+        "12_Assessment_and_evidence_figures (#10012)/Joint output and reliability interpretation (#314)/settings.xml"
+      ],
+      "literal_replacements": {
+        "Historical QMRFs use broad descriptor-space leverage. Later implementations can reconcile the final flag using local scores and other checks; it is not always an untouched leverage result. Raw leverage/cutoff distance is unavailable.": 2,
+        "Local AD describes coverage around the query in the selected descriptor space, rather than whole-molecule similarity. ": 2,
+        "Confidence reflects nearby reference-prediction performance. The documented OPERA 2.9.6 profile combines neighbor error, local coverage and response dispersion, with endpoint-dependent error scaling. ": 2,
+        "CATMoS local AD combines neighborhood proximity and outcome/evidence coverage in the documented implementation. ": 2,
+        "This value meets the local-score condition of at least 0.6 in the OPERA 2.9.6 reference operating rule. ": 2,
+        "This value is below the 0.6 local-score condition in the OPERA 2.9.6 reference operating rule; that alone does not invalidate it. ": 2,
+        "The documented classification implementation combines neighboring class-prediction error and local proximity. ": 2,
+        "CATMoS confidence combines outcome/neighbor agreement, local support and implementation-specific adjustments. ": 2,
+        "Observed-versus-stored-prediction discrepancies describe exact exported records. The assessment below accounts for target matches, repeated records and unavailable exact observations.": 2,
+        "Read the categorical calls and continuous estimate as a coherent acute oral screening result only where the checks above support that reading. Stronger reliance requires the executed QSAR-ready structure, exact OPERA/model versions, original study behind any censored entry, endpoint-specific descriptors/distances and the intended decision criteria. This automated report does not assign a formal hazard statement.": 1
+      },
+      "numeric_or_branch_changes": false,
+      "new_expressions": 0,
+      "new_nodes": 0,
+      "native_KNIME_executed": false
+    },
+    "descriptor_patch_result.json": {
+      "result": "PASS",
+      "changed_files": [
+        "data/assets/model_metadata.csv"
+      ],
+      "changed_cells": [
+        {
+          "row_zero_based": 13,
+          "endpoint": "CATMoS",
+          "field": "descriptors_html"
+        }
+      ],
+      "descriptor": "nAtomLAC",
+      "old_text": "Longest aliphatic-chain atom count distinguishes aliphatic skeleton organization. For polycyclic alcohols, the actual algorithmic chain definition matters; no target value follows from the name.",
+      "new_text": "Longest aliphatic-chain atom count distinguishes aliphatic skeleton organization. Its algorithm-specific chain definition does not establish the target value, ring count or a causal LD50 contribution.",
+      "historical_definition_preserved": "Number of atoms in the longest aliphatic chain",
+      "normalized_source_file_unchanged": true,
+      "other_metadata_fields_and_rows_preserved": true,
+      "other_descriptor_rows_preserved": true,
+      "runtime_asset_old_phrase_matches": [],
+      "before_sha256": "272abb921137c8fbb1fa90df64101130697b005b72c65e5b286a3c372c10f3ed",
+      "after_sha256": "77a3378f69c7ab4444bd40af8fd0c4f05771d009ca4464104ca2c42e25516032",
+      "new_nodes": 0,
+      "new_calculations": 0,
+      "native_KNIME_executed": false
+    },
+    "descriptor_patch_test_result.json": {
+      "result": "PASS",
+      "actual_serialized_descriptor_cases": 28,
+      "covered_endpoints": [
+        "AOH",
+        "BCF",
+        "BioDeg",
+        "BP",
+        "HL",
+        "KM",
+        "KOA",
+        "Koc",
+        "LogP",
+        "MP",
+        "ReadyBiodeg",
+        "VP",
+        "WS",
+        "CATMoS"
+      ],
+      "fallback_reader_path_verified": "assets/model_metadata.csv",
+      "CATMoS_descriptor_rows": 23,
+      "runtime_preassembled_HTML_and_normalized_source_match": true,
+      "serialized_section5_and_canonical_native_table_rows_verified": true,
+      "cases": [
+        {
+          "endpoint": "AOH",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 14,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "AOH",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 14,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "BCF",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 11,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "BCF",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 11,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "BioDeg",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 7,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "BioDeg",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 7,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "BP",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 14,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "BP",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 14,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "HL",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 10,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "HL",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 10,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "KM",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 13,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "KM",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 13,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "KOA",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 3,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "KOA",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 3,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "Koc",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 13,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "Koc",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 13,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "LogP",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 10,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "LogP",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 10,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "MP",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 17,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "MP",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 17,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "ReadyBiodeg",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 11,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "ReadyBiodeg",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 11,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "VP",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 13,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "VP",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 13,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "WS",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 12,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "WS",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 12,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "CATMoS",
+          "target_descriptor_values_supplied": false,
+          "table_rows_including_header": 24,
+          "fallback_documentation_preserved": true
+        },
+        {
+          "endpoint": "CATMoS",
+          "target_descriptor_values_supplied": true,
+          "table_rows_including_header": 24,
+          "fallback_documentation_preserved": true
+        }
+      ],
+      "changed_cells": [
+        {
+          "endpoint": "CATMoS",
+          "row_zero_based": 13,
+          "field": "descriptors_html",
+          "descriptor": "nAtomLAC",
+          "subcell": "Relevance and source"
+        }
+      ],
+      "historical_definitions_model_validation_and_other_fields_preserved": true,
+      "native_KNIME_executed": false,
+      "scope": "CSV metadata reading and actual serialized native section5/canonical descriptor-table extraction, reference executed; not native KNIME or PDF rendering."
+    },
+    "content_patch_result.json": {
+      "result": "PASS",
+      "changed_native_file": "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "changed_outputs": [
+        "_qprf4311_use_conclusion_html",
+        "_qprf4311_overall_interpretation_html",
+        "_qprf4312_fig_response_context_html",
+        "_qprf4312_fig_discrepancy_context_html",
+        "_qprf4312_fig_structure_context_html",
+        "_qprf4312_fig_interpretation_html",
+        "pdf_section_4"
+      ],
+      "new_expressions": 0,
+      "expression_count": 162,
+      "new_molecular_calculations": 0,
+      "native_KNIME_executed": false
+    },
+    "content_test_result.json": {
+      "result": "PASS",
+      "serialized_reference_cases": 76,
+      "actual_cases": 5,
+      "actual_commentary_words": {
+        "actual_BP": 106,
+        "actual_MP": 126,
+        "actual_LogP": 129,
+        "actual_VP": 124,
+        "actual_CATMoS": 110
+      },
+      "old_actual_commentary_words": [
+        207,
+        241,
+        256,
+        239,
+        208
+      ],
+      "covered_models": [
+        "AOH",
+        "BCF",
+        "BioDeg",
+        "BP",
+        "HL",
+        "KM",
+        "KOA",
+        "Koc",
+        "LogP",
+        "MP",
+        "ReadyBiodeg",
+        "VP",
+        "WS",
+        "CATMoS"
+      ],
+      "canonical_expressions": 162,
+      "new_expressions": 0,
+      "preserved_constraint_expressions": 28,
+      "grammar_nodes": 54,
+      "whole_figure_keep_wrapper_survives_native247": true,
+      "actual_residual_table_path_437_cases": 5,
+      "combined_figure_blocks": 5,
+      "changed_outputs": [
+        "_qprf4311_overall_interpretation_html",
+        "_qprf4311_use_conclusion_html",
+        "_qprf4312_fig_discrepancy_context_html",
+        "_qprf4312_fig_interpretation_html",
+        "_qprf4312_fig_response_context_html",
+        "_qprf4312_fig_structure_context_html",
+        "pdf_section_4"
+      ],
+      "native_KNIME_executed": false,
+      "scope": "Actual serialized expression reference execution and unchanged native fragment extraction; no native pagination verification."
+    },
+    "layout_patch_result.json": {
+      "result": "PASS",
+      "version": "4.3.14",
+      "changed_files": [
+        "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+        "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/settings.xml"
+      ],
+      "changes": [
+        {
+          "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+          "existing_row_index": 10,
+          "view_nodes": [
+            "129",
+            "269"
+          ],
+          "scope": "Add two existing CSS break-avoid tokens to existing row and column containers only."
+        },
+        {
+          "file": "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/settings.xml",
+          "existing_row_index": 4,
+          "view_nodes": [
+            "195",
+            "211"
+          ],
+          "scope": "Add two existing CSS break-avoid tokens to existing row and column containers only."
+        }
+      ],
+      "new_native_nodes": 0,
+      "new_view_nodes": 0,
+      "new_layout_rows_or_columns": 0,
+      "report_tables_and_chart_unchanged": true,
+      "native_KNIME_executed": false,
+      "native_PDF_pagination_verified": false,
+      "limitation": "CSS avoid keeps a fitting group together; an oversized multi-page group can still split under browser pagination."
+    },
+    "layout_test_result.json": {
+      "result": "PASS",
+      "changed_component_layouts": [
+        {
+          "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+          "only_existing_row_column_keep_rules_changed": true,
+          "views": [
+            "129",
+            "269"
+          ]
+        },
+        {
+          "file": "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/settings.xml",
+          "only_existing_row_column_keep_rules_changed": true,
+          "views": [
+            "195",
+            "211"
+          ]
+        }
+      ],
+      "all_other_native_reporting_files_byte_identical_to_working4313": 190,
+      "native_view_order_nodes_widths_and_graph_preserved": true,
+      "all_TableView_TextView_fragment_and_chart_settings_unchanged": true,
+      "no_new_settings_keys_or_enum_values": true,
+      "writer_capture_variables_and_ports_unchanged": true,
+      "native_KNIME_executed": false,
+      "native_PDF_pagination_verified": false,
+      "scope": "Structural settings checks only. CSS browser pagination is not reproduced by these tests."
+    },
+    "independent_validation.json": {
+      "result": "PASS",
+      "version": "4.3.14",
+      "serialized_pipeline_cases": 87,
+      "semantic_cases": [
+        {
+          "case": "actual_BP",
+          "model": "BP",
+          "exact_pairs": 5,
+          "retained_pairs": 2,
+          "words": 106
+        },
+        {
+          "case": "actual_MP",
+          "model": "MP",
+          "exact_pairs": 5,
+          "retained_pairs": 4,
+          "words": 126
+        },
+        {
+          "case": "actual_LogP",
+          "model": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 4,
+          "words": 129
+        },
+        {
+          "case": "actual_VP",
+          "model": "VP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 124
+        },
+        {
+          "case": "actual_CATMoS",
+          "model": "CATMoS",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "words": 110
+        },
+        {
+          "case": "AOH_valid",
+          "model": "AOH",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 125
+        },
+        {
+          "case": "AOH_missing_target",
+          "model": "AOH",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 128
+        },
+        {
+          "case": "AOH_missing_neighbors",
+          "model": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 91
+        },
+        {
+          "case": "AOH_constraints",
+          "model": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 94
+        },
+        {
+          "case": "AOH_nonfinite",
+          "model": "AOH",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 94
+        },
+        {
+          "case": "BCF_valid",
+          "model": "BCF",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 130
+        },
+        {
+          "case": "BCF_missing_target",
+          "model": "BCF",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 133
+        },
+        {
+          "case": "BCF_missing_neighbors",
+          "model": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 96
+        },
+        {
+          "case": "BCF_constraints",
+          "model": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 99
+        },
+        {
+          "case": "BCF_nonfinite",
+          "model": "BCF",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 99
+        },
+        {
+          "case": "BioDeg_valid",
+          "model": "BioDeg",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 123
+        },
+        {
+          "case": "BioDeg_missing_target",
+          "model": "BioDeg",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 126
+        },
+        {
+          "case": "BioDeg_missing_neighbors",
+          "model": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 89
+        },
+        {
+          "case": "BioDeg_constraints",
+          "model": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 92
+        },
+        {
+          "case": "BioDeg_nonfinite",
+          "model": "BioDeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 92
+        },
+        {
+          "case": "BP_valid",
+          "model": "BP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 124
+        },
+        {
+          "case": "BP_missing_target",
+          "model": "BP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 127
+        },
+        {
+          "case": "BP_missing_neighbors",
+          "model": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 90
+        },
+        {
+          "case": "BP_constraints",
+          "model": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "BP_nonfinite",
+          "model": "BP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "HL_valid",
+          "model": "HL",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 125
+        },
+        {
+          "case": "HL_missing_target",
+          "model": "HL",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 128
+        },
+        {
+          "case": "HL_missing_neighbors",
+          "model": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 91
+        },
+        {
+          "case": "HL_constraints",
+          "model": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 94
+        },
+        {
+          "case": "HL_nonfinite",
+          "model": "HL",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 94
+        },
+        {
+          "case": "KM_valid",
+          "model": "KM",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 129
+        },
+        {
+          "case": "KM_missing_target",
+          "model": "KM",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 132
+        },
+        {
+          "case": "KM_missing_neighbors",
+          "model": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 95
+        },
+        {
+          "case": "KM_constraints",
+          "model": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 98
+        },
+        {
+          "case": "KM_nonfinite",
+          "model": "KM",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 98
+        },
+        {
+          "case": "KOA_valid",
+          "model": "KOA",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 127
+        },
+        {
+          "case": "KOA_missing_target",
+          "model": "KOA",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 130
+        },
+        {
+          "case": "KOA_missing_neighbors",
+          "model": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "KOA_constraints",
+          "model": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 96
+        },
+        {
+          "case": "KOA_nonfinite",
+          "model": "KOA",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 96
+        },
+        {
+          "case": "Koc_valid",
+          "model": "Koc",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 124
+        },
+        {
+          "case": "Koc_missing_target",
+          "model": "Koc",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 127
+        },
+        {
+          "case": "Koc_missing_neighbors",
+          "model": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 90
+        },
+        {
+          "case": "Koc_constraints",
+          "model": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "Koc_nonfinite",
+          "model": "Koc",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "LogP_valid",
+          "model": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 127
+        },
+        {
+          "case": "LogP_missing_target",
+          "model": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 130
+        },
+        {
+          "case": "LogP_missing_neighbors",
+          "model": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "LogP_constraints",
+          "model": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 96
+        },
+        {
+          "case": "LogP_nonfinite",
+          "model": "LogP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 96
+        },
+        {
+          "case": "MP_valid",
+          "model": "MP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 124
+        },
+        {
+          "case": "MP_missing_target",
+          "model": "MP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 127
+        },
+        {
+          "case": "MP_missing_neighbors",
+          "model": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 90
+        },
+        {
+          "case": "MP_constraints",
+          "model": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "MP_nonfinite",
+          "model": "MP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "ReadyBiodeg_valid",
+          "model": "ReadyBiodeg",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 95
+        },
+        {
+          "case": "ReadyBiodeg_missing_target",
+          "model": "ReadyBiodeg",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 94
+        },
+        {
+          "case": "ReadyBiodeg_missing_neighbors",
+          "model": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 79
+        },
+        {
+          "case": "ReadyBiodeg_constraints",
+          "model": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 82
+        },
+        {
+          "case": "ReadyBiodeg_nonfinite",
+          "model": "ReadyBiodeg",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 82
+        },
+        {
+          "case": "VP_valid",
+          "model": "VP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 124
+        },
+        {
+          "case": "VP_missing_target",
+          "model": "VP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 127
+        },
+        {
+          "case": "VP_missing_neighbors",
+          "model": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 90
+        },
+        {
+          "case": "VP_constraints",
+          "model": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "VP_nonfinite",
+          "model": "VP",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "WS_valid",
+          "model": "WS",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 124
+        },
+        {
+          "case": "WS_missing_target",
+          "model": "WS",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 127
+        },
+        {
+          "case": "WS_missing_neighbors",
+          "model": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 90
+        },
+        {
+          "case": "WS_constraints",
+          "model": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "WS_nonfinite",
+          "model": "WS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 93
+        },
+        {
+          "case": "CATMoS_valid",
+          "model": "CATMoS",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 119
+        },
+        {
+          "case": "CATMoS_missing_target",
+          "model": "CATMoS",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 122
+        },
+        {
+          "case": "CATMoS_missing_neighbors",
+          "model": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 85
+        },
+        {
+          "case": "CATMoS_constraints",
+          "model": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 88
+        },
+        {
+          "case": "CATMoS_nonfinite",
+          "model": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 88
+        },
+        {
+          "case": "signed_ties",
+          "model": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 127
+        },
+        {
+          "case": "zero_exact",
+          "model": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 111
+        },
+        {
+          "case": "delta_overflow",
+          "model": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "words": 111
+        },
+        {
+          "case": "CAT_nonpositive",
+          "model": "CATMoS",
+          "exact_pairs": 0,
+          "retained_pairs": 0,
+          "words": 94
+        },
+        {
+          "case": "Ready_nonbinary",
+          "model": "ReadyBiodeg",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "words": 94
+        },
+        {
+          "case": "no_SMILES",
+          "model": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 121
+        },
+        {
+          "case": "HTML_safety",
+          "model": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 0,
+          "words": 111
+        },
+        {
+          "case": "target_only",
+          "model": "LogP",
+          "exact_pairs": 1,
+          "retained_pairs": 0,
+          "words": 107
+        },
+        {
+          "case": "duplicate_records",
+          "model": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 1,
+          "words": 109
+        },
+        {
+          "case": "different_target_experiment",
+          "model": "LogP",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 136
+        },
+        {
+          "case": "different_target_class",
+          "model": "ReadyBiodeg",
+          "exact_pairs": 5,
+          "retained_pairs": 5,
+          "words": 102
+        },
+        {
+          "case": "CAT_target_bound",
+          "model": "CATMoS",
+          "exact_pairs": 1,
+          "retained_pairs": 1,
+          "words": 106
+        }
+      ],
+      "covered_endpoints": [
+        "AOH",
+        "BCF",
+        "BioDeg",
+        "BP",
+        "HL",
+        "KM",
+        "KOA",
+        "Koc",
+        "LogP",
+        "MP",
+        "ReadyBiodeg",
+        "VP",
+        "WS",
+        "CATMoS"
+      ],
+      "native_separate_models": [
+        "BP",
+        "MP",
+        "LogP",
+        "VP",
+        "CATMoS"
+      ],
+      "combined_model_commentaries": 6,
+      "combined_commentary_native_fragments": {
+        "BP": [
+          "qprf_shared_fragment_437"
+        ],
+        "MP": [
+          "qprf_shared_fragment_437"
+        ],
+        "LogP": [
+          "qprf_shared_fragment_437"
+        ],
+        "VP": [
+          "qprf_shared_fragment_437"
+        ],
+        "CATMoS": [
+          "qprf_shared_fragment_437"
+        ],
+        "ReadyBiodeg": [
+          "qprf_shared_fragment_128"
+        ]
+      },
+      "offline_online_commentary_parity": true,
+      "grammar": {
+        "native_expression_nodes_parsed": 54,
+        "expression_counts": {
+          "13_Chemical_and_response_rationale (#10013)/Shared chemical and response rationale calculations 1 (#6001)/settings.xml": 9,
+          "09_Join_shared_evidence_once (#10009)/Normalize absent neighbor values after left join (#4504)/settings.xml": 20,
+          "12_Assessment_and_evidence_figures (#10012)/Normalize optional structure keys (#13102)/settings.xml": 6,
+          "12_Assessment_and_evidence_figures (#10012)/Build target and nearest-neighbor structure-response figure (#337)/settings.xml": 104,
+          "12_Assessment_and_evidence_figures (#10012)/Summarize exported neighbor identities and exact evidence (#13470)/settings.xml": 99,
+          "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml": 162,
+          "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml": 15,
+          "06_Neighbor_identity_and_structural_context (#10006)/Retain raw observed and reference neighbor values (#4503)/settings.xml": 20,
+          "17_Original_source_row_audit (#10017)/Shared raw source audit calculations 6 (#6006)/settings.xml": 3,
+          "17_Original_source_row_audit (#10017)/Shared raw source audit calculations 5 (#6005)/settings.xml": 3,
+          "02_Detect_models_and_retain_typed_evidence (#10002)/Normalize absent query evidence to empty text (#4502)/settings.xml": 10,
+          "02_Detect_models_and_retain_typed_evidence (#10002)/Retain raw query evidence before formatting (#4501)/settings.xml": 10,
+          "16_Native_report_views_and_files (#10016)/Read the current report group vector figures (#13201)/settings.xml": 1,
+          "16_Native_report_views_and_files (#10016)/Shared native report and files calculations 4 (#6004)/settings.xml": 8,
+          "16_Native_report_views_and_files (#10016)/Name complete SVG figure text (#13205)/settings.xml": 1,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared pathway table prepare complete record (#244)/settings.xml": 3,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table shared preparation (#268)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table shared preparation (#267)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Prepare all report narrative fragments (#247)/settings.xml": 37,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared descriptors table shared preparation (#261)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared audit table prepare complete record (#246)/settings.xml": 3,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared adequacy table shared preparation (#265)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared adequacy table prepare complete record (#245)/settings.xml": 3,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared pathway table shared preparation (#264)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared adequacy table shared preparation (#266)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared descriptors table prepare complete record (#243)/settings.xml": 3,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared pathway table shared preparation (#263)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Shared descriptors table shared preparation (#262)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Cover table read five cells (#286)/settings.xml": 5,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Residual table prepare logical row (#264)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared fields table shared preparation (#252)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared identity table shared preparation (#250)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Prepare all report narrative fragments (#247)/settings.xml": 39,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared domain table shared preparation (#254)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared domain table shared preparation (#253)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared validation table prepare complete record (#241)/settings.xml": 5,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Cover table prepare row (#284)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table shared preparation (#257)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared validation table shared preparation (#255)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared validation table shared preparation (#256)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table shared preparation (#258)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Residual table read five cells (#266)/settings.xml": 5,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared neighbors table prepare complete record (#242)/settings.xml": 5,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Cover table read model summaries (#280)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared fields table shared preparation (#251)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared identity table prepare complete record (#238)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared fields table prepare complete record (#239)/settings.xml": 4,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Residual table read exact source rows (#260)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared identity table shared preparation (#249)/settings.xml": 2,
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared domain table prepare complete record (#240)/settings.xml": 3,
+          "18_Local_SMILES_structure_cache (#10018)/Share image strings across six figure roles (#13012)/settings.xml": 6,
+          "18_Local_SMILES_structure_cache (#10018)/Read supplied SMILES without changing chemical identity (#13001)/settings.xml": 3,
+          "18_Local_SMILES_structure_cache (#10018)/Keep text key while typing molecular input (#13007)/settings.xml": 1,
+          "18_Local_SMILES_structure_cache (#10018)/Name target structure join key (#13004)/settings.xml": 1
+        },
+        "new_helpers": [
+          "_qprf4312_fig_discrepancy_context_html",
+          "_qprf4312_fig_e_max",
+          "_qprf4312_fig_e_min",
+          "_qprf4312_fig_e_n",
+          "_qprf4312_fig_interpretation_html",
+          "_qprf4312_fig_p_max",
+          "_qprf4312_fig_p_min",
+          "_qprf4312_fig_p_n",
+          "_qprf4312_fig_response_context_html",
+          "_qprf4312_fig_structure_context_html"
+        ],
+        "new_helper_refs_resolved": true,
+        "new_forward_references": []
+      },
+      "structural": {
+        "graphs_preserved": 25,
+        "factory_multiset_preserved": true,
+        "byte_identical_protected_subtrees": [
+          "04_Optional_online_query_context (#10004)",
+          "05_Optional_online_neighbor_context (#10005)",
+          "18_Local_SMILES_structure_cache (#10018)",
+          "Choose OPERA file and options (#3)"
+        ],
+        "original_numeric_figure_and99expression_diagnostic_preserved": true,
+        "original_constraint_expressions_preserved": 28,
+        "QMRFs_preserved": 14,
+        "workflow_contains_no_runtime_scripts": true,
+        "writer_loop_and_destination_nodes_byte_identical": [
+          453,
+          454,
+          455,
+          456,
+          457,
+          458,
+          461,
+          462,
+          469,
+          470,
+          13301,
+          13302,
+          13303
+        ],
+        "XML_and_serialized_array_indices_valid": true
+      },
+      "upstream": {
+        "additional_external_columns": [],
+        "all_produced_in_existing_upstream_337_or13470": true,
+        "left_join_columns_retained_through_4002_4003": true
+      },
+      "render_route": {
+        "changed_reporting_files": [
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/settings.xml",
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml"
+        ],
+        "changes": [
+          {
+            "component": "Native QPRF Sections 5 to 8 (#13450)",
+            "changed_row": 4,
+            "view_order_preserved": true,
+            "change": "Existing row and column keep-together styles only"
+          },
+          {
+            "component": "Native PDF QPRF layout (#460)",
+            "changed_row": 10,
+            "view_order_preserved": true,
+            "change": "Existing row and column keep-together styles only"
+          }
+        ],
+        "all_native_fragment_preparation_files_byte_identical": [
+          "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/Prepare all report narrative fragments (#247)/settings.xml",
+          "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Prepare all report narrative fragments (#247)/settings.xml"
+        ],
+        "TableView66_retained": true,
+        "TextView50_prefix_route_retained": true,
+        "single_column_chart_and_caption_retained": true,
+        "no_new_views_or_capture_configuration": true
+      },
+      "descriptor_effective_HTML_cleanup_verified": true,
+      "descriptor_metadata_changed_cells": [
+        [
+          "CATMoS",
+          "descriptors_html"
+        ]
+      ],
+      "AD_regression": {
+        "result": "PASS",
+        "compiled_Java_case_count": 2083,
+        "valid_combinations": 1764,
+        "invalid_indices": 252,
+        "actual_model_cases": 5,
+        "models": [
+          "AOH",
+          "BCF",
+          "BioDeg",
+          "BP",
+          "HL",
+          "KM",
+          "KOA",
+          "Koc",
+          "LogP",
+          "MP",
+          "ReadyBiodeg",
+          "VP",
+          "WS",
+          "CATMoS"
+        ],
+        "scope": "Actual serialized Java for numeric parsing313/314 and independently checked axis meanings; no native KNIME execution."
+      },
+      "native_KNIME_executed": false,
+      "native_PDF_pagination_verified": false,
+      "runtime_benchmark_performed": false
+    },
+    "independent_ad_regression.json": {
+      "result": "PASS",
+      "compiled_Java_case_count": 2083,
+      "valid_combinations": 1764,
+      "invalid_indices": 252,
+      "actual_model_cases": 5,
+      "models": [
+        "AOH",
+        "BCF",
+        "BioDeg",
+        "BP",
+        "HL",
+        "KM",
+        "KOA",
+        "Koc",
+        "LogP",
+        "MP",
+        "ReadyBiodeg",
+        "VP",
+        "WS",
+        "CATMoS"
+      ],
+      "scope": "Actual serialized Java for numeric parsing313/314 and independently checked axis meanings; no native KNIME execution."
+    },
+    "visual_review.json": {
+      "result": "PASS_WITH_NATIVE_RENDER_LIMIT",
+      "scope": "Internal A4 approximation of actual serialized text in native-like fonts and equal native table column widths. No native KNIME execution or Chromium pagination.",
+      "native_KNIME_executed": false,
+      "native_PDF_pagination_verified": false,
+      "matrix_fixture_scope": "Readability fixture with actual model indices and all-exact-pair counts (BP5/MP5/LogP5/VP5/CATMoS1); not a complete OPERA report or validation of omitted aggregate inputs.",
+      "matrix_all_exact_pairs": {
+        "BP": 5,
+        "MP": 5,
+        "LogP": 5,
+        "VP": 5,
+        "CATMoS": 1
+      },
+      "cases": [
+        {
+          "model": "BP",
+          "old_commentary_words": 207,
+          "new_commentary_words": 106,
+          "old_commentary_height_points": 241.0,
+          "new_commentary_height_points": 155.8,
+          "saved_height_points": 85.2,
+          "equal_column_matrix_height_points": 447.5,
+          "out_of_margin_words": []
+        },
+        {
+          "model": "MP",
+          "old_commentary_words": 241,
+          "new_commentary_words": 126,
+          "old_commentary_height_points": 283.6,
+          "new_commentary_height_points": 170.0,
+          "saved_height_points": 113.6,
+          "equal_column_matrix_height_points": 447.5,
+          "out_of_margin_words": []
+        },
+        {
+          "model": "LogP",
+          "old_commentary_words": 256,
+          "new_commentary_words": 129,
+          "old_commentary_height_points": 297.8,
+          "new_commentary_height_points": 170.0,
+          "saved_height_points": 127.8,
+          "equal_column_matrix_height_points": 447.5,
+          "out_of_margin_words": []
+        },
+        {
+          "model": "VP",
+          "old_commentary_words": 239,
+          "new_commentary_words": 124,
+          "old_commentary_height_points": 269.4,
+          "new_commentary_height_points": 170.0,
+          "saved_height_points": 99.4,
+          "equal_column_matrix_height_points": 447.5,
+          "out_of_margin_words": []
+        },
+        {
+          "model": "CATMoS",
+          "old_commentary_words": 208,
+          "new_commentary_words": 110,
+          "old_commentary_height_points": 241.0,
+          "new_commentary_height_points": 155.8,
+          "saved_height_points": 85.2,
+          "equal_column_matrix_height_points": 422.5,
+          "out_of_margin_words": []
+        }
+      ],
+      "semantic_checks": [
+        "Target predictions, ranges, target experiments or constraints and neighbor spans are preserved.",
+        "Units are stated once at the start of each numerical block, keeping subsequent values unambiguous.",
+        "Dominant signed differences and target-match flags are preserved; opposing errors are not hidden by bias.",
+        "Representation counts are distinguished from material identity, quantitative similarity and mechanism."
+      ],
+      "limits": [
+        "Height estimates do not prove a given full-report native page break.",
+        "Oversized native groups may still split under browser pagination fallback.",
+        "Roboto native table font is approximated by Liberation Sans; native Arial body has a metric-compatible approximation."
+      ],
+      "logp_preceding_policy_context": {
+        "old_words": 231,
+        "new_words": 121,
+        "old_height_points": 241.2,
+        "new_height_points": 141.8,
+        "saved_height_points": 99.4,
+        "previous_native_commentary_available_height_approx_points": 170,
+        "interpretation": "The compact figure block is about170pt, while policy compression frees an estimated additional space before it. This substantially reduces the previous split/blank-page risk but is not a native pagination guarantee."
+      }
+    }
+  },
+  "graphs": 25,
+  "connections": 696,
+  "native_nodes": 551,
+  "changed_native_files": [
+    "12_Assessment_and_evidence_figures (#10012)/Joint output and reliability interpretation (#314)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+    "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+    "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/settings.xml",
+    "workflow.knime"
+  ],
+  "new_nodes": 0,
+  "new_scalar_outputs": 0,
+  "canonical_expressions": 162,
+  "compact_diagnostic_expressions": 99,
+  "native_expression_nodes": 54,
+  "new_molecular_calculations": 0,
+  "new_online_requests": 0,
+  "new_readers_joins_loops_report_captures": 0,
+  "input_network_depiction_subtrees_preserved": {
+    "04_Optional_online_query_context (#10004)": 87,
+    "05_Optional_online_neighbor_context (#10005)": 87,
+    "18_Local_SMILES_structure_cache (#10018)": 14,
+    "Choose OPERA file and options (#3)": 14
+  },
+  "unchanged_native_reporting_files": 190,
+  "native_table66_and_original_chart_capture_retained": true,
+  "both_native_figure_commentary_paths_checked": [
+    "128(no residualtable)",
+    "437(with residualtable)"
+  ],
+  "model_numeric_branches_constraints_and_membership_preserved": true,
+  "effective_precompiled_descriptor_HTML_synchronized": true,
+  "native_KNIME_executed": false,
+  "native_PDF_pagination_verified": false,
+  "native_runtime_benchmark_performed": false,
+  "limitations": [
+    "Exact native pagination and timing need a KNIME run.",
+    "Keep-together preferences can be overridden for oversized combined groups.",
+    "Native table widths stay fixed; interpretation prose is shorter.",
+    "No new chemical-specific mechanism is inferred from depictions."
+  ]
+}

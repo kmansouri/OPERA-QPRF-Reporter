@@ -1,0 +1,1367 @@
+{
+  "package_version": "4.3.12",
+  "main_canvas_items": 40,
+  "top_level_metanodes": 18,
+  "nested_metanodes": 0,
+  "input_component_root": true,
+  "input_component_bytes_unchanged": true,
+  "timing_nodes_at_root": [
+    9001,
+    9002,
+    9003,
+    9004
+  ],
+  "groups": [
+    {
+      "meta_id": 10001,
+      "name": "01 Original exported fields",
+      "folder": "01_Original_exported_fields (#10001)",
+      "node_ids": [
+        19,
+        20,
+        21,
+        22
+      ],
+      "node_directories": [
+        "Unpivot original fields (#19)",
+        "Keep raw empty values (#20)",
+        "Normalize source keys (#21)",
+        "Escape raw HTML values (#22)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 18,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Identity lookup key:1"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 22,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Escape raw HTML values:1"
+        }
+      ],
+      "position": [
+        3050,
+        650
+      ],
+      "color": "evidence",
+      "canvas": {
+        "nodes": 4,
+        "width": 1550,
+        "height": 700,
+        "levels": 4
+      }
+    },
+    {
+      "meta_id": 10002,
+      "name": "02 Detect models and retain typed evidence",
+      "folder": "02_Detect_models_and_retain_typed_evidence (#10002)",
+      "node_ids": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        4501,
+        4502
+      ],
+      "node_directories": [
+        "Read QMRF metadata (#23)",
+        "Read query field map (#24)",
+        "Map query fields (#25)",
+        "Select endpoints (#26)",
+        "Query numeric value (#27)",
+        "Identify populated model predictions (#28)",
+        "Keep detected model outcomes (#29)",
+        "One detected model per chemical (#30)",
+        "Automatically select predicted models (#31)",
+        "Interpret AD and output fields (#32)",
+        "Format query facts (#33)",
+        "Assemble query facts (#34)",
+        "Attach documented model (#35)",
+        "Retain raw query evidence before formatting (#4501)",
+        "Normalize absent query evidence to empty text (#4502)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10001,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 35,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Attach documented model:1"
+        }
+      ],
+      "position": [
+        3550,
+        650
+      ],
+      "color": "evidence",
+      "canvas": {
+        "nodes": 15,
+        "width": 2150,
+        "height": 1530,
+        "levels": 14
+      }
+    },
+    {
+      "meta_id": 10003,
+      "name": "03 Original neighbor records",
+      "folder": "03_Original_neighbor_records (#10003)",
+      "node_ids": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "node_directories": [
+        "Read neighbor field map (#36)",
+        "Neighbor field prefix (#37)",
+        "Map dynamic neighbor fields (#38)",
+        "Select neighbor endpoints (#39)",
+        "Extract exported neighbor rank (#40)",
+        "Neighbor identity lookup key (#41)",
+        "Flag exported self identifiers (#42)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10001,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 42,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Flag exported self identifiers:1"
+        }
+      ],
+      "position": [
+        3550,
+        1300
+      ],
+      "color": "evidence",
+      "canvas": {
+        "nodes": 7,
+        "width": 2150,
+        "height": 910,
+        "levels": 6
+      }
+    },
+    {
+      "meta_id": 10004,
+      "name": "04 Optional online query context",
+      "folder": "04_Optional_online_query_context (#10004)",
+      "node_ids": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        68,
+        140,
+        3001,
+        3002,
+        7101
+      ],
+      "node_directories": [
+        "pc_select lookup identifiers (#43)",
+        "pc_deduplicate lookup identifiers (#44)",
+        "pc_normalize lookup identifier (#45)",
+        "pc_construct property request (#46)",
+        "pc_select network mode (#47)",
+        "pc_gate online property retrieval (#48)",
+        "pc_offline lookup result (#68)",
+        "pc_merge online and offline chemical context (#140)",
+        "pc_Offline fixed result schema (#3001)",
+        "pc_Attach offline result fields (#3002)",
+        "Online query lookup (#7101)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 13,
+          "source_port": 1,
+          "type": "org.knime.core.node.port.flowvariable.FlowVariablePortObject",
+          "name": "Prefix reports with input filename:1"
+        },
+        {
+          "index": 1,
+          "source_id": 18,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Identity lookup key:1"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 140,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "pc_merge online and offline chemical context:1"
+        }
+      ],
+      "position": [
+        4050,
+        0
+      ],
+      "color": "online",
+      "canvas": {
+        "nodes": 11,
+        "width": 2300,
+        "height": 1000,
+        "levels": 6
+      },
+      "logical_node_ids_before_wrapping": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        3001,
+        3002
+      ],
+      "online_component_id": 7101
+    },
+    {
+      "meta_id": 10005,
+      "name": "05 Optional online neighbor context",
+      "folder": "05_Optional_online_neighbor_context (#10005)",
+      "node_ids": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        166,
+        238,
+        3003,
+        3004,
+        7102
+      ],
+      "node_directories": [
+        "npc_select lookup identifiers (#141)",
+        "npc_deduplicate lookup identifiers (#142)",
+        "npc_normalize lookup identifier (#143)",
+        "npc_construct property request (#144)",
+        "npc_select network mode (#145)",
+        "npc_gate online property retrieval (#146)",
+        "npc_offline lookup result (#166)",
+        "npc_merge online and offline chemical context (#238)",
+        "npc_Offline fixed result schema (#3003)",
+        "npc_Attach offline result fields (#3004)",
+        "Online neighbor lookup (#7102)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 13,
+          "source_port": 1,
+          "type": "org.knime.core.node.port.flowvariable.FlowVariablePortObject",
+          "name": "Prefix reports with input filename:1"
+        },
+        {
+          "index": 1,
+          "source_id": 10003,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 238,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "npc_merge online and offline chemical context:1"
+        }
+      ],
+      "position": [
+        4050,
+        1300
+      ],
+      "color": "online",
+      "canvas": {
+        "nodes": 11,
+        "width": 2300,
+        "height": 1000,
+        "levels": 6
+      },
+      "logical_node_ids_before_wrapping": [
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        3003,
+        3004
+      ],
+      "online_component_id": 7102
+    },
+    {
+      "meta_id": 10006,
+      "name": "06 Neighbor identity and structural context",
+      "folder": "06_Neighbor_identity_and_structural_context (#10006)",
+      "node_ids": [
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        4503
+      ],
+      "node_directories": [
+        "Select exported neighbor structure keys (#239)",
+        "Retain exported neighbor structure key (#240)",
+        "Collect exported neighbor structure keys (#241)",
+        "Read curated identity context (#242)",
+        "Attach verified neighbor context (#243)",
+        "Attach retrieved neighbor reference (#244)",
+        "Attach query reference for neighbor comparison (#245)",
+        "Check retrieved versus exported neighbor structure (#246)",
+        "Interpret external neighbor property differences (#247)",
+        "Format all neighbor evidence (#248)",
+        "Assemble complete neighbor table (#249)",
+        "Retain raw observed and reference neighbor values (#4503)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10003,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 1,
+          "source_id": 10004,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 2,
+          "source_id": 10005,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 242,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Read curated identity context:1"
+        },
+        {
+          "index": 1,
+          "source_id": 249,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Assemble complete neighbor table:1"
+        }
+      ],
+      "position": [
+        4550,
+        1300
+      ],
+      "color": "evidence",
+      "canvas": {
+        "nodes": 12,
+        "width": 2150,
+        "height": 1220,
+        "levels": 9
+      }
+    },
+    {
+      "meta_id": 10007,
+      "name": "07 Local exact-pair diagnostics",
+      "folder": "07_Local_exact_pair_diagnostics (#10007)",
+      "node_ids": [
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        291,
+        292
+      ],
+      "node_directories": [
+        "Neighbor observed entries (#250)",
+        "Name raw observed value (#251)",
+        "Neighbor predicted entries (#252)",
+        "Name raw predicted value (#253)",
+        "Pair by chemical endpoint rank (#254)",
+        "Exclude missing and censored pairs (#255)",
+        "Keep exact numeric pairs (#256)",
+        "Observed numeric value (#257)",
+        "Predicted numeric value (#258)",
+        "Finite and valid class pairs (#259)",
+        "Keep finite supported pairs (#260)",
+        "Signed neighbor error (#261)",
+        "Absolute neighbor error (#262)",
+        "Squared neighbor error (#263)",
+        "Exclude arithmetic overflow (#264)",
+        "Keep finite diagnostics (#265)",
+        "Class equality (#266)",
+        "Aggregate exact neighbor errors (#267)",
+        "Local MAE (#268)",
+        "Local RMSE (#269)",
+        "Local bias (#270)",
+        "Local class agreement (#271)",
+        "Check aggregate numerical limits (#272)",
+        "Keep usable aggregate diagnostics (#273)",
+        "Format available diagnostics (#274)",
+        "Format per-neighbor residuals (#291)",
+        "Assemble per-neighbor residuals (#292)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10003,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 274,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Format available diagnostics:1"
+        },
+        {
+          "index": 1,
+          "source_id": 292,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Assemble per-neighbor residuals:1"
+        }
+      ],
+      "position": [
+        4550,
+        1950
+      ],
+      "color": "evidence",
+      "canvas": {
+        "nodes": 27,
+        "width": 2150,
+        "height": 2050,
+        "levels": 23
+      }
+    },
+    {
+      "meta_id": 10008,
+      "name": "08 Exported descriptors and properties",
+      "folder": "08_Exported_descriptors_and_properties (#10008)",
+      "node_ids": [
+        275,
+        276,
+        277,
+        278,
+        279,
+        284,
+        285,
+        286,
+        287
+      ],
+      "node_directories": [
+        "Read selected descriptor map (#275)",
+        "Find exported selected descriptors (#276)",
+        "Select descriptor endpoints (#277)",
+        "Format actual descriptor values (#278)",
+        "Assemble exported descriptors (#279)",
+        "Read general property map (#284)",
+        "Map exported molecular properties (#285)",
+        "Format exported properties (#286)",
+        "Assemble molecular properties (#287)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10001,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 279,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Assemble exported descriptors:1"
+        },
+        {
+          "index": 1,
+          "source_id": 287,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Assemble molecular properties:1"
+        }
+      ],
+      "position": [
+        3550,
+        1950
+      ],
+      "color": "evidence",
+      "canvas": {
+        "nodes": 9,
+        "width": 1850,
+        "height": 910,
+        "levels": 5
+      }
+    },
+    {
+      "meta_id": 10009,
+      "name": "09 Join shared evidence once",
+      "folder": "09_Join_shared_evidence_once (#10009)",
+      "node_ids": [
+        280,
+        281,
+        282,
+        283,
+        288,
+        289,
+        290,
+        293,
+        4504
+      ],
+      "node_directories": [
+        "Attach all neighbor records (#280)",
+        "Attach local diagnostics (#281)",
+        "Attach actual descriptor values (#282)",
+        "Attach target context (#283)",
+        "Attach molecular properties (#288)",
+        "Attach online query reference and provenance (#289)",
+        "Use selected chemical context mode (#290)",
+        "Attach individual residual evidence (#293)",
+        "Normalize absent neighbor values after left join (#4504)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10002,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 1,
+          "source_id": 10004,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 2,
+          "source_id": 10006,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 3,
+          "source_id": 10006,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:1"
+        },
+        {
+          "index": 4,
+          "source_id": 10007,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 5,
+          "source_id": 10007,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:1"
+        },
+        {
+          "index": 6,
+          "source_id": 10008,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 7,
+          "source_id": 10008,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:1"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 293,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Attach individual residual evidence:1"
+        }
+      ],
+      "position": [
+        5050,
+        1100
+      ],
+      "color": "evidence",
+      "canvas": {
+        "nodes": 9,
+        "width": 2150,
+        "height": 1010,
+        "levels": 9
+      }
+    },
+    {
+      "meta_id": 10010,
+      "name": "10 Shared query values and display",
+      "folder": "10_Shared_query_values_and_display (#10010)",
+      "node_ids": [
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        363,
+        364,
+        365,
+        366,
+        367
+      ],
+      "node_directories": [
+        "Numeric pred (#304)",
+        "Numeric global_ad (#305)",
+        "Numeric local_ad (#306)",
+        "Numeric confidence (#307)",
+        "Reported range lower bound (#308)",
+        "Reported range upper bound (#309)",
+        "Display prediction to two decimals (#363)",
+        "Display experiment to two decimals (#364)",
+        "Display range to two decimals (#365)",
+        "Display local_ad to two decimals (#366)",
+        "Display confidence to two decimals (#367)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10002,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 367,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Display confidence to two decimals:1"
+        }
+      ],
+      "position": [
+        4050,
+        650
+      ],
+      "color": "interpretation",
+      "canvas": {
+        "nodes": 11,
+        "width": 2150,
+        "height": 1010,
+        "levels": 11
+      }
+    },
+    {
+      "meta_id": 10011,
+      "name": "11 Shared query and neighbor interpretation",
+      "folder": "11_Shared_query_and_neighbor_interpretation (#10011)",
+      "node_ids": [
+        310,
+        311,
+        320,
+        321,
+        322,
+        323,
+        329,
+        335,
+        4001
+      ],
+      "node_directories": [
+        "Count exact exported neighbor pairs (#310)",
+        "Identify same CAS neighbor evidence (#311)",
+        "Count usable stored response entries (#320)",
+        "Stored response min (#321)",
+        "Stored response max (#322)",
+        "Compare final and stored reference responses (#323)",
+        "Figure observed count (#329)",
+        "Figure reference count (#335)",
+        "Share query values once (#4001)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10009,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 1,
+          "source_id": 10010,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 335,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Figure reference count:1"
+        }
+      ],
+      "position": [
+        5550,
+        1100
+      ],
+      "color": "interpretation",
+      "canvas": {
+        "nodes": 9,
+        "width": 2150,
+        "height": 1010,
+        "levels": 9
+      }
+    },
+    {
+      "meta_id": 10012,
+      "name": "12 Assessment and evidence figures",
+      "folder": "12_Assessment_and_evidence_figures (#10012)",
+      "node_ids": [
+        313,
+        314,
+        336,
+        337
+      ],
+      "node_directories": [
+        "Integrated prediction assessment summary (#313)",
+        "Joint output and reliability interpretation (#314)",
+        "Build shared evidence figure 1 (#336)",
+        "Build shared evidence figure 2 (#337)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10011,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 337,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Build shared evidence figure 2:1"
+        }
+      ],
+      "position": [
+        6050,
+        500
+      ],
+      "color": "interpretation",
+      "canvas": {
+        "nodes": 4,
+        "width": 1550,
+        "height": 700,
+        "levels": 4
+      }
+    },
+    {
+      "meta_id": 10013,
+      "name": "13 Chemical and response rationale",
+      "folder": "13_Chemical_and_response_rationale (#10013)",
+      "node_ids": [
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362,
+        6001
+      ],
+      "node_directories": [
+        "Dynamic exported descriptor value 1 (#347)",
+        "Dynamic priority descriptor 2 (#348)",
+        "Dynamic exported descriptor value 2 (#349)",
+        "Dynamic priority descriptor 3 (#350)",
+        "Dynamic exported descriptor value 3 (#351)",
+        "Dynamic physical response backtransformation (#352)",
+        "Dynamic accepted online record gate (#353)",
+        "Dynamic eligible observed count (#354)",
+        "Dynamic observed min (#355)",
+        "Dynamic observed max (#356)",
+        "Dynamic eligible reference count (#357)",
+        "Dynamic reference min (#358)",
+        "Dynamic reference max (#359)",
+        "Dynamic selected descriptor interpretation (#360)",
+        "Dynamic neighbor response synthesis (#361)",
+        "Dynamic query chemical mechanism interpretation (#362)",
+        "Shared chemical and response rationale calculations 1 (#6001)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10011,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 362,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Dynamic query chemical mechanism interpretation:1"
+        }
+      ],
+      "position": [
+        6050,
+        1100
+      ],
+      "color": "interpretation",
+      "canvas": {
+        "nodes": 17,
+        "width": 2150,
+        "height": 1320,
+        "levels": 17
+      }
+    },
+    {
+      "meta_id": 10014,
+      "name": "14 Per-neighbor relevance",
+      "folder": "14_Per_neighbor_relevance (#10014)",
+      "node_ids": [
+        368,
+        369,
+        370,
+        371,
+        372,
+        373,
+        374
+      ],
+      "node_directories": [
+        "Display compact neighbor values (#368)",
+        "Interpret neighbor relevance 1 (#369)",
+        "Interpret neighbor relevance 2 (#370)",
+        "Interpret neighbor relevance 3 (#371)",
+        "Interpret neighbor relevance 4 (#372)",
+        "Interpret neighbor relevance 5 (#373)",
+        "Assemble populated neighbor relevance (#374)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10011,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 374,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Assemble populated neighbor relevance:1"
+        }
+      ],
+      "position": [
+        6050,
+        1750
+      ],
+      "color": "interpretation",
+      "canvas": {
+        "nodes": 7,
+        "width": 2150,
+        "height": 1010,
+        "levels": 7
+      }
+    },
+    {
+      "meta_id": 10015,
+      "name": "15 Assemble canonical report content",
+      "folder": "15_Assemble_canonical_report_content (#10015)",
+      "node_ids": [
+        379,
+        438,
+        4002,
+        4003,
+        4004,
+        6002,
+        6003
+      ],
+      "node_directories": [
+        "PDF section 1 content (#379)",
+        "Collect shared section-first model evidence (#438)",
+        "Attach chemical rationale (#4002)",
+        "Attach neighbor interpretation (#4003)",
+        "Normalize optional Property records (#4004)",
+        "Shared canonical report content calculations 2 (#6002)",
+        "Shared canonical report content calculations 3 (#6003)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10012,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 1,
+          "source_id": 10013,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        },
+        {
+          "index": 2,
+          "source_id": 10014,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 6003,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared canonical report content calculations 3:1"
+        }
+      ],
+      "position": [
+        6550,
+        1100
+      ],
+      "color": "report",
+      "canvas": {
+        "nodes": 7,
+        "width": 2150,
+        "height": 1010,
+        "levels": 7
+      }
+    },
+    {
+      "meta_id": 10016,
+      "name": "16 Native report views and files",
+      "folder": "16_Native_report_views_and_files (#10016)",
+      "node_ids": [
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459,
+        460,
+        461,
+        462,
+        469,
+        470,
+        6004
+      ],
+      "node_directories": [
+        "QPRF loop input columns (#453)",
+        "QPRF one row per file (#454)",
+        "QPRF one row seed (#455)",
+        "QPRF text from loop variable (#456)",
+        "Styled HTML destination (#457)",
+        "QPRF write styled HTML (#458)",
+        "Create A4 PDF report template (#459)",
+        "Native PDF QPRF layout (#460)",
+        "Write matching native HTML QPRF (#461)",
+        "Write detailed PDF QPRF (#462)",
+        "QPRF written report index (#469)",
+        "QPRF collect written files (#470)",
+        "Shared native report and files calculations 4 (#6004)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10015,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 470,
+          "source_port": 0,
+          "type": "org.knime.core.node.port.flowvariable.FlowVariablePortObject",
+          "name": "QPRF collect written files:0"
+        },
+        {
+          "index": 1,
+          "source_id": 470,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Written file index",
+          "terminal": true
+        }
+      ],
+      "position": [
+        7050,
+        1100
+      ],
+      "color": "report",
+      "canvas": {
+        "nodes": 13,
+        "width": 2150,
+        "height": 1430,
+        "levels": 9
+      }
+    },
+    {
+      "meta_id": 10017,
+      "name": "17 Original source-row audit",
+      "folder": "17_Original_source_row_audit (#10017)",
+      "node_ids": [
+        471,
+        472,
+        476,
+        477,
+        478,
+        479,
+        480,
+        484,
+        485,
+        6005,
+        6006
+      ],
+      "node_directories": [
+        "Format full raw row audit (#471)",
+        "Collect every exported field (#472)",
+        "Audit loop input columns (#476)",
+        "Audit one row per file (#477)",
+        "Audit one row seed (#478)",
+        "Audit text from loop variable (#479)",
+        "Audit write UTF8 HTML (#480)",
+        "Audit written report index (#484)",
+        "Audit collect written files (#485)",
+        "Shared raw source audit calculations 5 (#6005)",
+        "Shared raw source audit calculations 6 (#6006)"
+      ],
+      "incoming": [
+        {
+          "index": 0,
+          "source_id": 10001,
+          "source_port": 0,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Shared evidence:0"
+        }
+      ],
+      "outgoing": [
+        {
+          "index": 0,
+          "source_id": 485,
+          "source_port": 0,
+          "type": "org.knime.core.node.port.flowvariable.FlowVariablePortObject",
+          "name": "Audit collect written files:0"
+        },
+        {
+          "index": 1,
+          "source_id": 485,
+          "source_port": 1,
+          "type": "org.knime.core.node.BufferedDataTable",
+          "name": "Written file index",
+          "terminal": true
+        }
+      ],
+      "position": [
+        3050,
+        2600
+      ],
+      "color": "audit",
+      "canvas": {
+        "nodes": 11,
+        "width": 2150,
+        "height": 1220,
+        "levels": 10
+      }
+    }
+  ],
+  "original_logical_nodes": 346,
+  "original_logical_connections": 378,
+  "main_canvas_connections": 58,
+  "visual_only_organization": false,
+  "whole_online_components": [
+    7101,
+    7102
+  ],
+  "based_on": "4.3.10",
+  "structure_figure_manifest": "STRUCTURE_FIGURE_BUILD.json",
+  "export_path_fix": "EXPORT_PATH_FIX_v4.3.1.json",
+  "report_capture_fix": "REPORT_CAPTURE_FIX_v4.3.2.json",
+  "section_4_figure_placement": "SECTION4_FIGURE_PLACEMENT_v4.3.3.json",
+  "lightweight_offline_update": "LIGHTWEIGHT_OFFLINE_UPDATE_v4.3.4.json",
+  "current_native_graphs": 25,
+  "target_structure_dependency_fix": "TARGET_STRUCTURE_DEPENDENCY_FIX_v4.3.5.json",
+  "capture_serialization": "CAPTURE_SERIALIZATION_v4.3.6.json",
+  "presentation_update": "PRESENTATION_UPDATE_v4.3.7.json",
+  "current_hierarchy_connections": 696,
+  "combined_report_update": "COMBINED_REPORT_UPDATE_v4.3.8.json",
+  "layout_scope": "Existing views, tables, charts, figures, node positions and capture sequencing retained. Source-qualified definitions and case-specific prose replace generic AD/confidence wording; native pagination pending.",
+  "compact_processing_update": "COMPACT_PROCESSING_UPDATE_v4.3.10.json",
+  "AD_confidence_interpretation": "AD_CONFIDENCE_INTERPRETATION_v4.3.11.json",
+  "report_engine_version": "4.3.12",
+  "presentation_revision": "4.3.12",
+  "baseline_version": "4.3.11",
+  "domain_table_widths_percent": [
+    24,
+    14,
+    62
+  ],
+  "native_render_verified": false,
+  "report_capture_sequence_preserved": true,
+  "true_page_numbers": false
+}

@@ -1,0 +1,56 @@
+{
+  "package_version": "4.3.8",
+  "baseline_version": "4.3.7",
+  "scientific_reference_library_version": "4.3.4",
+  "scope": "Report presentation and provenance refinements after five combined baseline reports were audited.",
+  "changes": {
+    "target_correspondence": "Neighbor narratives and status cells reuse the existing primary-identifier/exact supplied-SMILES target flags. Exact secondary identifiers are additionally disclosed without silently changing exclusions.",
+    "form_correspondence": "Generic shared-graph/different-identifier notes and a cached source-qualified benzylsodium/reference-form note. The supplied depiction is never replaced or declared to be the executed QSAR-ready graph.",
+    "combined_consolidation": "Shared identity/run/property context, selected common historical caveats, interpretation basis and software snapshot appear once. Endpoint-specific predictions, QMRFs, tables, rationales and sources remain.",
+    "cover_navigation": "Endpoint summary with prediction/range/experiment, response scale, domain/confidence labels and pair counts. Eight-section guide, with anchors in styled HTML and plain contents text in native reports.",
+    "units": "The residual model/rank cell explicitly includes its response unit or scale; the four numeric cells remain unchanged.",
+    "audit_access": "Native report views show the exact same-folder audit filename with opening instructions instead of a temporary KNIME print-server URL. Styled HTML retains its relative clickable audit link."
+  },
+  "preserved": [
+    "Root parallel scientific preparation and accessible input component",
+    "GUI and all command-line variables",
+    "Offline network gating",
+    "Writer destinations and automatic grouping",
+    "The existing report-capture sequence",
+    "Predictions, numeric parsing, eligibility, errors, sensitivity calculations, units and figure helpers",
+    "RDKit structure cache and supplied SMILES",
+    "Historical QMRFs and reference library assets"
+  ],
+  "cost": {
+    "new_native_nodes": 11,
+    "new_report_captures": 0,
+    "new_readers": 0,
+    "new_joins": 0,
+    "new_loops": 0,
+    "new_network_calls": 0,
+    "new_RDKit_calculations": 0,
+    "description": "One small cover-summary table pipeline inside the existing prefix capture, plus native display expressions and aggregation of strings."
+  },
+  "validation": {
+    "native_KNIME_executed": false,
+    "baseline_native_evidence": "Five v4.3.7 combined PDFs (25 model results,369 pages) were reviewed; this does not mean v4.3.8 was executed.",
+    "identity_form_reference_cases": 21,
+    "cover_actual_baseline_model_cases": 25,
+    "covered_family_summary_cases": 14,
+    "separate_mode_content_identity_cases": 28,
+    "combined_content_cases": 4,
+    "graphs": 25,
+    "connections": 696,
+    "scientific_input_cache_asset_files_unchanged": 418,
+    "geometry": "Local A4 cover fixtures for the five input records fit one page. These are development fixtures, not native KNIME reports.",
+    "runtime_benchmark": "Not performed."
+  },
+  "limits": [
+    "Final native KNIME5.4 loading/rendering and new pagination require a user run.",
+    "Physical PDF page numbers and PDF bookmarks are not implemented; no supported native5.4 setting was verified.",
+    "Native PDF audit access is portable filename text, not a clickable relative PDF annotation. Keep the HTML audit in the same folder.",
+    "Styled HTML anchors work in the HTML document; the PDF contents list does not claim page destinations.",
+    "Full-report page reduction is unmeasured; fixture word-count reductions are not native page-count results.",
+    "Historical QMRF/model correspondence and source-form provenance remain qualified."
+  ]
+}

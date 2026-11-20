@@ -1,0 +1,1629 @@
+{
+  "package_version": "4.1.0",
+  "source": "/workspace/scratch/ca5d85f110cf/output/OPERA_QPRF_Reporter_NoPython_KNIME54_v3.8.0.knwf",
+  "reference": "/workspace/scratch/ca5d85f110cf/output/OPERA_QPRF_Reporter_NoPython_KNIME54_v4.0.1.knwf",
+  "offline": {
+    "removed": [
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "added": [
+      3001,
+      3002,
+      3003,
+      3004
+    ],
+    "net_nodes_saved": 34,
+    "changes": [
+      {
+        "prefix": "pc_",
+        "removed": [
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67
+        ],
+        "added": [
+          3001,
+          3002
+        ],
+        "columns": [
+          "pc_branch_seed_3",
+          "pc_cid",
+          "pc_title",
+          "pc_smiles",
+          "pc_inchikey",
+          "pc_formula",
+          "pc_mw",
+          "pc_xlogp",
+          "pc_tpsa",
+          "pc_hbd",
+          "pc_hba",
+          "pc_rotb",
+          "pc_charge",
+          "pc_url",
+          "pc_retrieved",
+          "pc_match_basis",
+          "pc_http_status",
+          "pc_status",
+          "pc_html"
+        ],
+        "values": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "offline",
+          "<p><strong>Offline chemical context:</strong> No PubChem request was executed. The report uses exported evidence and bundled model/chemical knowledge. External live properties are not inferred.</p>"
+        ],
+        "gate": 48,
+        "projection": 68,
+        "old_nodes": 19,
+        "new_nodes": 2,
+        "net_nodes_saved": 17,
+        "gating": "Existing Manual IF bottom data port remains sole left input; HTTP/top path unchanged",
+        "rowkeys": "CrossJoiner combines source RowKey with one constant-row suffix; downstream identity keys/data and order remain unchanged"
+      },
+      {
+        "prefix": "npc_",
+        "removed": [
+          147,
+          148,
+          149,
+          150,
+          151,
+          152,
+          153,
+          154,
+          155,
+          156,
+          157,
+          158,
+          159,
+          160,
+          161,
+          162,
+          163,
+          164,
+          165
+        ],
+        "added": [
+          3003,
+          3004
+        ],
+        "columns": [
+          "npc_branch_seed_3",
+          "npc_cid",
+          "npc_title",
+          "npc_smiles",
+          "npc_inchikey",
+          "npc_formula",
+          "npc_mw",
+          "npc_xlogp",
+          "npc_tpsa",
+          "npc_hbd",
+          "npc_hba",
+          "npc_rotb",
+          "npc_charge",
+          "npc_url",
+          "npc_retrieved",
+          "npc_match_basis",
+          "npc_http_status",
+          "npc_status",
+          "npc_html"
+        ],
+        "values": [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "offline",
+          "<span><strong>Offline chemical context:</strong> No PubChem request was executed. The report uses exported evidence and bundled model/chemical knowledge. External live properties are not inferred.</span><br>"
+        ],
+        "gate": 146,
+        "projection": 166,
+        "old_nodes": 19,
+        "new_nodes": 2,
+        "net_nodes_saved": 17,
+        "gating": "Existing Manual IF bottom data port remains sole left input; HTTP/top path unchanged",
+        "rowkeys": "CrossJoiner combines source RowKey with one constant-row suffix; downstream identity keys/data and order remain unchanged"
+      }
+    ]
+  },
+  "typed": {
+    "new_nodes": [
+      4501,
+      4502,
+      4503,
+      4504
+    ],
+    "new_query_sparse": 4501,
+    "new_query_fill": 4502,
+    "new_neighbor_sparse": 4503,
+    "new_neighbor_fill": 4504,
+    "query_output": 35,
+    "neighbor_output": 4504,
+    "removed_nodes": [
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      324,
+      325,
+      326,
+      327,
+      328,
+      330,
+      331,
+      332,
+      333,
+      334,
+      315,
+      316,
+      317,
+      318,
+      319
+    ],
+    "new_join_nodes": 0,
+    "query_columns": [
+      "q_pred_raw",
+      "q_exp_raw",
+      "q_range_raw",
+      "q_global_ad_raw",
+      "q_local_ad_raw",
+      "q_confidence_raw",
+      "q_vt_raw",
+      "q_nt_raw",
+      "q_epa_raw",
+      "q_ghs_raw"
+    ],
+    "neighbor_columns": [
+      "figure_observed_1",
+      "figure_observed_2",
+      "figure_observed_3",
+      "figure_observed_4",
+      "figure_observed_5",
+      "figure_reference_1",
+      "figure_reference_2",
+      "figure_reference_3",
+      "figure_reference_4",
+      "figure_reference_5"
+    ],
+    "group_first_method": "First",
+    "skip_missing_aggregates": true,
+    "native_expression_nodes": 4,
+    "raw_evidence_not_recovered_from_html": true
+  },
+  "groups": {
+    "Query values and display": [
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      363,
+      364,
+      365,
+      366,
+      367
+    ],
+    "Shared interpretation": [
+      4001,
+      310,
+      311,
+      320,
+      321,
+      322,
+      323,
+      329,
+      335
+    ],
+    "Assessment and figures": [
+      313,
+      314,
+      336,
+      337
+    ],
+    "Chemical and response rationale": [
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353,
+      354,
+      355,
+      356,
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      6001
+    ],
+    "Neighbor relevance": [
+      368,
+      369,
+      370,
+      371,
+      372,
+      373,
+      374
+    ],
+    "Canonical report content": [
+      4002,
+      4003,
+      379,
+      4004,
+      438,
+      6002,
+      6003
+    ],
+    "Raw fields": [
+      19,
+      20,
+      21,
+      22
+    ],
+    "Model and field dictionary": [
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      4501,
+      4502
+    ],
+    "Exported neighbor fields": [
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+    ],
+    "Optional query online context": [
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      3001,
+      3002
+    ],
+    "Optional neighbor online context": [
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      206,
+      207,
+      208,
+      209,
+      210,
+      211,
+      212,
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232,
+      233,
+      234,
+      235,
+      236,
+      237,
+      238,
+      3003,
+      3004
+    ],
+    "Neighbor identity and structural context": [
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      4503
+    ],
+    "Local accuracy diagnostics": [
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      291,
+      292
+    ],
+    "Exported descriptors and properties": [
+      275,
+      276,
+      277,
+      278,
+      279,
+      284,
+      285,
+      286,
+      287
+    ],
+    "Gather exported evidence": [
+      280,
+      281,
+      282,
+      283,
+      288,
+      289,
+      290,
+      293,
+      4504
+    ],
+    "Native report and files": [
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      459,
+      460,
+      461,
+      462,
+      469,
+      470,
+      6004
+    ],
+    "Raw source audit": [
+      471,
+      472,
+      476,
+      477,
+      478,
+      479,
+      480,
+      484,
+      485,
+      6005,
+      6006
+    ]
+  },
+  "main_folds": [
+    {
+      "id": 6001,
+      "old_ids": [
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346
+      ],
+      "outputs": [
+        "d_prop_MolWeight",
+        "d_prop_nbHeavyAtoms",
+        "d_prop_nbRing",
+        "d_prop_nbAromAtom",
+        "d_prop_nbRotBd",
+        "d_prop_nbHBdAcc",
+        "d_prop_ndHBdDon",
+        "d_prop_TopoPolSurfAir",
+        "d_feature_1"
+      ],
+      "stage": "Chemical and response rationale"
+    },
+    {
+      "id": 6002,
+      "old_ids": [
+        380,
+        381,
+        382,
+        4005,
+        383,
+        4006,
+        384,
+        385,
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436,
+        437
+      ],
+      "outputs": [
+        "pdf_section_2",
+        "pdf_section_3",
+        "pdf_section_4",
+        "pdf_section_4",
+        "pdf_section_5",
+        "pdf_section_5",
+        "pdf_section_6",
+        "pdf_section_7",
+        "pdf_section_8",
+        "report_group",
+        "model_names",
+        "native_facts_html",
+        "native_neighbors_html",
+        "native_descriptor_values_html",
+        "pdf_section_2",
+        "pdf_section_4",
+        "_canonical_identity_prefix",
+        "_canonical_identity_table",
+        "_canonical_identity_after",
+        "_canonical_identity_rows",
+        "_canonical_section_1_suffix",
+        "_canonical_fields_prefix",
+        "_canonical_fields_table",
+        "_canonical_fields_after",
+        "_canonical_fields_rows",
+        "_canonical_domain_prefix",
+        "_canonical_domain_table",
+        "_canonical_domain_after",
+        "_canonical_domain_rows",
+        "_canonical_section_2_suffix",
+        "_canonical_validation_prefix",
+        "_canonical_validation_table",
+        "_canonical_validation_after",
+        "_canonical_validation_rows",
+        "_canonical_section_3_suffix",
+        "_canonical_neighbors_prefix",
+        "_canonical_neighbors_table",
+        "_canonical_neighbors_after",
+        "_canonical_neighbors_rows",
+        "_canonical_section_4_suffix",
+        "_canonical_descriptors_prefix",
+        "_canonical_descriptors_table",
+        "_canonical_descriptors_after",
+        "_canonical_descriptors_rows",
+        "_canonical_section_5_suffix",
+        "_canonical_pathway_prefix",
+        "_canonical_pathway_table",
+        "_canonical_pathway_after",
+        "_canonical_pathway_rows",
+        "_canonical_section_6_suffix",
+        "_canonical_adequacy_prefix",
+        "_canonical_adequacy_table",
+        "_canonical_adequacy_after",
+        "_canonical_adequacy_rows",
+        "_canonical_section_7_suffix",
+        "_canonical_audit_prefix",
+        "_canonical_audit_table",
+        "_canonical_audit_after",
+        "_canonical_audit_rows",
+        "_canonical_section_8_suffix"
+      ],
+      "stage": "Canonical report content"
+    },
+    {
+      "id": 6003,
+      "old_ids": [
+        439,
+        440,
+        441,
+        442,
+        443,
+        444,
+        445,
+        446,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452
+      ],
+      "outputs": [
+        "pdf_section_1",
+        "pdf_section_2",
+        "pdf_section_3",
+        "pdf_section_4",
+        "pdf_section_5",
+        "pdf_section_6",
+        "pdf_section_7",
+        "pdf_section_8",
+        "endpoint",
+        "model_names",
+        "pdf_report_title",
+        "html_body",
+        "report_path",
+        "pdf_path"
+      ],
+      "stage": "Canonical report content"
+    },
+    {
+      "id": 6004,
+      "old_ids": [
+        463,
+        464,
+        465,
+        466,
+        467,
+        468
+      ],
+      "outputs": [
+        "report_path",
+        "source_row",
+        "endpoint",
+        "pdf_path",
+        "model_names",
+        "styled_html_path"
+      ],
+      "stage": "Native report and files"
+    },
+    {
+      "id": 6005,
+      "old_ids": [
+        473,
+        474,
+        475
+      ],
+      "outputs": [
+        "report_path",
+        "html_body",
+        "endpoint"
+      ],
+      "stage": "Raw source audit"
+    },
+    {
+      "id": 6006,
+      "old_ids": [
+        481,
+        482,
+        483
+      ],
+      "outputs": [
+        "report_path",
+        "source_row",
+        "endpoint"
+      ],
+      "stage": "Raw source audit"
+    }
+  ],
+  "main_nodes": 342,
+  "main_edges": 372,
+  "main_joiners": 23,
+  "legacy_string_nodes": 198,
+  "native_expression_nodes": 10,
+  "report_seed": {
+    "component": "/workspace/scratch/ca5d85f110cf/knime_qprf_v410/workflow/OPERA_QPRF_Reporter_NoPython/Native PDF QPRF layout (#460)",
+    "nodes_before": 235,
+    "nodes_after": 214,
+    "nodes_removed": 21,
+    "removed_ids": [
+      10,
+      11,
+      31,
+      32,
+      51,
+      52,
+      85,
+      86,
+      109,
+      110,
+      152,
+      153,
+      174,
+      175,
+      196,
+      197,
+      218,
+      219,
+      130,
+      131,
+      132
+    ],
+    "table_seed_context_pairs": [
+      {
+        "seed": 10,
+        "context": 11,
+        "rows": 12,
+        "control": [
+          9,
+          0
+        ]
+      },
+      {
+        "seed": 31,
+        "context": 32,
+        "rows": 33,
+        "control": [
+          30,
+          0
+        ]
+      },
+      {
+        "seed": 51,
+        "context": 52,
+        "rows": 53,
+        "control": [
+          50,
+          0
+        ]
+      },
+      {
+        "seed": 85,
+        "context": 86,
+        "rows": 87,
+        "control": [
+          84,
+          0
+        ]
+      },
+      {
+        "seed": 109,
+        "context": 110,
+        "rows": 111,
+        "control": [
+          108,
+          0
+        ]
+      },
+      {
+        "seed": 152,
+        "context": 153,
+        "rows": 154,
+        "control": [
+          151,
+          0
+        ]
+      },
+      {
+        "seed": 174,
+        "context": 175,
+        "rows": 176,
+        "control": [
+          173,
+          0
+        ]
+      },
+      {
+        "seed": 196,
+        "context": 197,
+        "rows": 198,
+        "control": [
+          195,
+          0
+        ]
+      },
+      {
+        "seed": 218,
+        "context": 219,
+        "rows": 220,
+        "control": [
+          217,
+          0
+        ]
+      }
+    ],
+    "chart_model_order": [
+      "AOH",
+      "BCF",
+      "BioDeg",
+      "BP",
+      "HL",
+      "KM",
+      "KOA",
+      "Koc",
+      "LogP",
+      "MP",
+      "ReadyBiodeg",
+      "VP",
+      "WS",
+      "CATMoS"
+    ],
+    "shared_chart_seed": 70,
+    "shared_chart_selection": [
+      71,
+      72
+    ],
+    "view_settings_preserved": 31,
+    "layout_settings_unchanged": true,
+    "all_views_precede_capture": true,
+    "seed_csv_readers_before": 11,
+    "seed_csv_readers_after": 0,
+    "scope": "Serialized native DAG and exact original view/layout settings comparison; no native AP rendering/timing claim"
+  },
+  "report_expression": {
+    "nodes_before": 214,
+    "nodes_after": 157,
+    "removed_nodes": [
+      20,
+      21,
+      41,
+      42,
+      43,
+      44,
+      61,
+      62,
+      63,
+      95,
+      96,
+      97,
+      98,
+      99,
+      119,
+      120,
+      121,
+      122,
+      123,
+      162,
+      163,
+      164,
+      184,
+      185,
+      186,
+      206,
+      207,
+      208,
+      228,
+      229,
+      230,
+      5,
+      7,
+      8,
+      25,
+      26,
+      28,
+      29,
+      48,
+      49,
+      67,
+      68,
+      80,
+      82,
+      83,
+      103,
+      104,
+      106,
+      107,
+      127,
+      128,
+      147,
+      149,
+      150,
+      168,
+      169,
+      171,
+      172,
+      190,
+      191,
+      193,
+      194,
+      212,
+      213,
+      215,
+      216,
+      234,
+      235
+    ],
+    "new_nodes": [
+      238,
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248
+    ],
+    "cell_expression_groups": [
+      {
+        "old_nodes": [
+          20,
+          21
+        ],
+        "new_node": 238,
+        "columns": [
+          "Record",
+          "Evidence"
+        ]
+      },
+      {
+        "old_nodes": [
+          41,
+          42,
+          43,
+          44
+        ],
+        "new_node": 239,
+        "columns": [
+          "Field",
+          "OPERA column",
+          "Displayed value",
+          "Meaning"
+        ]
+      },
+      {
+        "old_nodes": [
+          61,
+          62,
+          63
+        ],
+        "new_node": 240,
+        "columns": [
+          "Evidence axis",
+          "Exported finding",
+          "Interpretation"
+        ]
+      },
+      {
+        "old_nodes": [
+          95,
+          96,
+          97,
+          98,
+          99
+        ],
+        "new_node": 241,
+        "columns": [
+          "Metric",
+          "Training",
+          "CV",
+          "External",
+          "Consensus"
+        ]
+      },
+      {
+        "old_nodes": [
+          119,
+          120,
+          121,
+          122,
+          123
+        ],
+        "new_node": 242,
+        "columns": [
+          "Rank / model",
+          "CAS RN",
+          "Observation",
+          "Reference",
+          "Status"
+        ]
+      },
+      {
+        "old_nodes": [
+          162,
+          163,
+          164
+        ],
+        "new_node": 243,
+        "columns": [
+          "Descriptor",
+          "Definition",
+          "Relevance and source"
+        ]
+      },
+      {
+        "old_nodes": [
+          184,
+          185,
+          186
+        ],
+        "new_node": 244,
+        "columns": [
+          "Structure / descriptor evidence",
+          "Mechanistic context",
+          "Endpoint interpretation"
+        ]
+      },
+      {
+        "old_nodes": [
+          206,
+          207,
+          208
+        ],
+        "new_node": 245,
+        "columns": [
+          "Question",
+          "Supported reading",
+          "Further evidence"
+        ]
+      },
+      {
+        "old_nodes": [
+          228,
+          229,
+          230
+        ],
+        "new_node": 246,
+        "columns": [
+          "Rank / model",
+          "Field",
+          "Raw value"
+        ]
+      }
+    ],
+    "narrative_expression_node": 247,
+    "publish_variables_node": 248,
+    "narrative_scripts": 37,
+    "published_fragment_names": [
+      "qprf_shared_fragment_5",
+      "qprf_shared_fragment_8",
+      "qprf_shared_fragment_26",
+      "qprf_shared_fragment_29",
+      "qprf_shared_fragment_49",
+      "qprf_shared_fragment_68",
+      "qprf_shared_fragment_80",
+      "qprf_shared_fragment_83",
+      "qprf_shared_fragment_104",
+      "qprf_shared_fragment_107",
+      "qprf_shared_fragment_128",
+      "qprf_shared_fragment_147",
+      "qprf_shared_fragment_150",
+      "qprf_shared_fragment_169",
+      "qprf_shared_fragment_172",
+      "qprf_shared_fragment_191",
+      "qprf_shared_fragment_194",
+      "qprf_shared_fragment_213",
+      "qprf_shared_fragment_216",
+      "qprf_shared_fragment_235"
+    ],
+    "completion_barrier": 237,
+    "completion_barrier_inputs": 31,
+    "all_original_views_unchanged": true,
+    "all_views_precede_capture": true,
+    "layout_unchanged": true,
+    "factory": "org.knime.base.expressions.node.row.mapper.ExpressionRowMapperNodeFactory",
+    "scope": "Version-pinned native settings plus serialized DAG/view preservation; actual native expression evaluation tested separately; no AP render timing claim"
+  },
+  "report_extra": {
+    "nodes_before": 157,
+    "nodes_after": 131,
+    "chains": [
+      {
+        "old_nodes": [
+          12,
+          13
+        ],
+        "new_node": 249,
+        "columns": [
+          "_table_rows",
+          "_has_rows"
+        ]
+      },
+      {
+        "old_nodes": [
+          17,
+          18
+        ],
+        "new_node": 250,
+        "columns": [
+          "_table_row",
+          "_row_present"
+        ]
+      },
+      {
+        "old_nodes": [
+          33,
+          34
+        ],
+        "new_node": 251,
+        "columns": [
+          "_table_rows",
+          "_has_rows"
+        ]
+      },
+      {
+        "old_nodes": [
+          38,
+          39
+        ],
+        "new_node": 252,
+        "columns": [
+          "_table_row",
+          "_row_present"
+        ]
+      },
+      {
+        "old_nodes": [
+          53,
+          54
+        ],
+        "new_node": 253,
+        "columns": [
+          "_table_rows",
+          "_has_rows"
+        ]
+      },
+      {
+        "old_nodes": [
+          58,
+          59
+        ],
+        "new_node": 254,
+        "columns": [
+          "_table_row",
+          "_row_present"
+        ]
+      },
+      {
+        "old_nodes": [
+          87,
+          88
+        ],
+        "new_node": 255,
+        "columns": [
+          "_table_rows",
+          "_has_rows"
+        ]
+      },
+      {
+        "old_nodes": [
+          92,
+          93
+        ],
+        "new_node": 256,
+        "columns": [
+          "_table_row",
+          "_row_present"
+        ]
+      },
+      {
+        "old_nodes": [
+          111,
+          112
+        ],
+        "new_node": 257,
+        "columns": [
+          "_table_rows",
+          "_has_rows"
+        ]
+      },
+      {
+        "old_nodes": [
+          116,
+          117
+        ],
+        "new_node": 258,
+        "columns": [
+          "_table_row",
+          "_row_present"
+        ]
+      },
+      {
+        "old_nodes": [
+          134,
+          135,
+          136,
+          137,
+          138
+        ],
+        "new_node": 259,
+        "columns": [
+          "figure_observed_1",
+          "figure_observed_2",
+          "figure_observed_3",
+          "figure_observed_4",
+          "figure_observed_5"
+        ]
+      },
+      {
+        "old_nodes": [
+          140,
+          141,
+          142,
+          143,
+          144
+        ],
+        "new_node": 260,
+        "columns": [
+          "figure_reference_1",
+          "figure_reference_2",
+          "figure_reference_3",
+          "figure_reference_4",
+          "figure_reference_5"
+        ]
+      },
+      {
+        "old_nodes": [
+          154,
+          155
+        ],
+        "new_node": 261,
+        "columns": [
+          "_table_rows",
+          "_has_rows"
+        ]
+      },
+      {
+        "old_nodes": [
+          159,
+          160
+        ],
+        "new_node": 262,
+        "columns": [
+          "_table_row",
+          "_row_present"
+        ]
+      },
+      {
+        "old_nodes": [
+          176,
+          177
+        ],
+        "new_node": 263,
+        "columns": [
+          "_table_rows",
+          "_has_rows"
+        ]
+      },
+      {
+        "old_nodes": [
+          181,
+          182
+        ],
+        "new_node": 264,
+        "columns": [
+          "_table_row",
+          "_row_present"
+        ]
+      },
+      {
+        "old_nodes": [
+          198,
+          199
+        ],
+        "new_node": 265,
+        "columns": [
+          "_table_rows",
+          "_has_rows"
+        ]
+      },
+      {
+        "old_nodes": [
+          203,
+          204
+        ],
+        "new_node": 266,
+        "columns": [
+          "_table_row",
+          "_row_present"
+        ]
+      },
+      {
+        "old_nodes": [
+          220,
+          221
+        ],
+        "new_node": 267,
+        "columns": [
+          "_table_rows",
+          "_has_rows"
+        ]
+      },
+      {
+        "old_nodes": [
+          225,
+          226
+        ],
+        "new_node": 268,
+        "columns": [
+          "_table_row",
+          "_row_present"
+        ]
+      }
+    ],
+    "all_views_unchanged": true,
+    "all_views_precede_capture": true,
+    "scope": "Native pure-string expressions grouped only across a single table/control chain; emitted expressions and view inputs tested separately"
+  },
+  "timing": {
+    "added": [
+      9001,
+      9002,
+      9003,
+      9004
+    ],
+    "root_required_ids": [
+      9001,
+      9002,
+      9003,
+      9004
+    ],
+    "nodes": [
+      {
+        "id": 9001,
+        "label": "Wait for report and audit completion",
+        "factory": "org.knime.base.node.util.mergevariables.MergeVariables2NodeFactory",
+        "directory": "Wait for report and audit completion (#9001)",
+        "position": [
+          400,
+          300
+        ]
+      },
+      {
+        "id": 9002,
+        "label": "Resolve timing CSV beside the OPERA file",
+        "factory": "org.knime.base.node.preproc.stringmanipulation.variable.StringManipulationVariableNodeFactory",
+        "directory": "Resolve timing CSV beside the OPERA file (#9002)",
+        "position": [
+          400,
+          600
+        ]
+      },
+      {
+        "id": 9003,
+        "label": "Collect recursive native execution timings",
+        "factory": "org.knime.base.node.util.timerinfo.TimerinfoNodeFactory",
+        "directory": "Collect recursive native execution timings (#9003)",
+        "position": [
+          750,
+          300
+        ]
+      },
+      {
+        "id": 9004,
+        "label": "Write QPRF execution timings CSV",
+        "factory": "org.knime.base.node.io.csvwriter.CSVWriterNodeFactory",
+        "directory": "Write QPRF execution timings CSV (#9004)",
+        "position": [
+          1100,
+          300
+        ]
+      }
+    ],
+    "new_edges": [
+      [
+        470,
+        0,
+        9001,
+        1
+      ],
+      [
+        485,
+        0,
+        9001,
+        2
+      ],
+      [
+        9001,
+        1,
+        9003,
+        1
+      ],
+      [
+        13,
+        1,
+        9002,
+        1
+      ],
+      [
+        9003,
+        1,
+        9004,
+        1
+      ],
+      [
+        9002,
+        1,
+        9004,
+        0
+      ]
+    ],
+    "native_timer_factory": "org.knime.base.node.util.timerinfo.TimerinfoNodeFactory",
+    "model": {
+      "recursionPolicy": "COMPONENTS_AND_METANODES",
+      "MaxDepth": 5,
+      "includeComponentIO": true,
+      "includeNodeComments": true
+    },
+    "columns": [
+      "Name",
+      "Execution Time",
+      "Execution Time since last Reset",
+      "Execution Time since Start",
+      "Nr of Executions since last Reset",
+      "Nr of Executions since Start",
+      "NodeID",
+      "Classname",
+      "Node Comment"
+    ],
+    "filename_variable": "qprf_timing_csv",
+    "filename_expression": "join($${Sqprf_output_dir}$$, \"/\", $${Sqprf_input_stem}$$, \"_QPRF_timings.csv\")",
+    "scope": "Actual native execution timing after outputs, not configuration or wall-clock measurement",
+    "timer_must_remain_at_root": true
+  },
+  "included_in_package": "4.2.1",
+  "scope": "Historical lean baseline plan; release additions are recorded in build_manifest.json and CACHE_FIX_SUMMARY.json."
+}
