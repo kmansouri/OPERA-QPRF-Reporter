@@ -1,0 +1,29 @@
+{
+  "result": "PASS",
+  "version": "4.4.0-dev.3",
+  "baseline": "4.4.0-dev.2",
+  "reported_cause": "GET can emit JSON cells, while cached CSV bodies are Strings; A27 Expression cannot consume a JSON cell.",
+  "new_node": "04_Optional_online_query_context (#10004)/Online query lookup (#7101)/Cached HTTP retrieval (#71)/Normalize live HTTP response body to String (#33)/settings.xml",
+  "normalization_expression": "toEmpty($pc_response_body$)",
+  "output_column": "pc_response_body",
+  "declared_output_type": "java.lang.String",
+  "live_GET_to_selector_path_must_cross_normalizer": true,
+  "empty_branch_already_produces_String": true,
+  "cache_reader_forces_String": true,
+  "downstream_raw_body_Expression_sites_protected": [
+    "A27 response selection",
+    "B9 accepted-body guard",
+    "B12 persistent body projection"
+  ],
+  "String_payload_reference_cases": 6,
+  "cache_reference_and_serialized_tests": 17,
+  "previous_empty_pattern_fix_retained": true,
+  "all_other_native_nodes_and_graphs_identical_before_version_labels": true,
+  "native_KNIME_executed": false,
+  "installed_JSONValue_to_String_Manipulation_binding_verified": false,
+  "limits": [
+    "This candidate uses the existing native String Manipulation factory and declared String output; its acceptance/conversion of the installed KNIME JSON cell must be checked in KNIME.",
+    "No new native report rendering, network or timing validation is claimed."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

@@ -1,5 +1,5 @@
 {
-  "workflow": "/workspace/scratch/ca5d85f110cf/analysis/v430/workflow/OPERA_QPRF_Reporter",
+  "workflow": "<build-workspace>/analysis/v430/workflow/OPERA_QPRF_Reporter",
   "exact_factories": [
     "org.knime.base.node.preproc.stringmanipulation.StringManipulationNodeFactory",
     "org.knime.base.node.preproc.stringmanipulation.variable.StringManipulationVariableNodeFactory"

@@ -1351,5 +1351,6 @@
   "current_hierarchy_connections": 696,
   "combined_report_update": "COMBINED_REPORT_UPDATE_v4.3.8.json",
   "salt_aware_update": "SALT_AWARE_UPDATE_v4.3.9.json",
-  "layout_scope": "Existing node positions, input controls, report captures and figures preserved; compact salt-policy/evidence paragraphs added within existing Section 6 content."
+  "layout_scope": "Existing node positions, input controls, report captures and figures preserved; compact salt-policy/evidence paragraphs added within existing Section 6 content.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter4.3.15 — staged neighbor diagnostics and targeted pagination
 Target: KNIME Analytics Platform5.4. Baseline4.3.14.
 

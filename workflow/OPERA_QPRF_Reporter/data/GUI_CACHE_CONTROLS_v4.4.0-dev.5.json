@@ -1,0 +1,55 @@
+{
+  "result": "BUILT_FOR_NATIVE_GUI_TEST",
+  "new_GUI_controls": [
+    "online_cache_policy",
+    "online_cache_max_age_days",
+    "online_cache_file"
+  ],
+  "age_presets": [
+    30,
+    0,
+    1,
+    7,
+    14,
+    60,
+    90,
+    180,
+    365
+  ],
+  "cache_policy_default": "reuse",
+  "age_default": 30,
+  "new_nodes": 5,
+  "custom_cache_file_GUI_field": "Native String Input QuickForm; defaultValue.string is inferred, not source-verified.",
+  "CLI_root_variables_unchanged": true,
+  "offline_ignored_by_existing_online_gate": true,
+  "original_seven_output_names_retained": [
+    "qprf_opera_csv",
+    "qprf_output_dir",
+    "qprf_endpoints",
+    "qprf_internet_mode",
+    "qprf_row_start",
+    "qprf_row_end",
+    "qprf_report_layout"
+  ],
+  "new_native_factories": [
+    "org.knime.js.base.node.quickform.input.string.StringInputQuickFormNodeFactory"
+  ],
+  "native_KNIME_executed": false,
+  "changed_files": [
+    "Choose OPERA file and options (#3)/Read optional cache control choices (#12)/settings.xml",
+    "Choose OPERA file and options (#3)/Advanced online - cache policy (#13)/settings.xml",
+    "Choose OPERA file and options (#3)/Advanced online - cache maximum age (days) (#14)/settings.xml",
+    "Choose OPERA file and options (#3)/Convert cache maximum age to integer (#15)/settings.xml",
+    "Choose OPERA file and options (#3)/workflow.knime",
+    "Choose OPERA file and options (#3)/Component Output (#10)/settings.xml",
+    "data/cache_UI_options.csv",
+    "Choose OPERA file and options (#3)/Optional custom cache filename (#16)/settings.xml",
+    "Choose OPERA file and options (#3)/settings.xml",
+    "Choose OPERA file and options (#3)/component-metadata.xml"
+  ],
+  "String_Input_defaultValue_key_verified": false,
+  "new_string_field_native_import_verified": false,
+  "conditional_visibility_implemented": false,
+  "grouping": "Visible labels prefixed Advanced online; fields ignored in offline mode.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

@@ -23,5 +23,6 @@
     "Section 4 figure placement and writer destinations"
   ],
   "native_knime_execution": false,
-  "validation_limit": "Column provenance, source equivalence, archive and expression checks are performed. Full KNIME/CEF execution is unavailable in the build environment."
+  "validation_limit": "Column provenance, source equivalence, archive and expression checks are performed. Full KNIME/CEF execution is unavailable in the build environment.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

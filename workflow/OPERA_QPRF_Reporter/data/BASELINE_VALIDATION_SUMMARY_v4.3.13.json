@@ -185,5 +185,6 @@
     "Supplied console lines do not include the inner report-capture exception.",
     "Recovery restores known-working native reporting configuration; native execution of this exact package still requires confirmation.",
     "Native table-width/chart presentation changes of4.3.12 are reverted, while styledHTML and content improvements remain."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

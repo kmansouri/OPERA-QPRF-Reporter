@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter 4.3.7 - KNIME Analytics Platform 5.4
 
 Import this .knwf as a separate workflow and use the existing input configuration

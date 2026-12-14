@@ -120,5 +120,6 @@
     "Rule Engine predicates were checked by an explicit reference model of their serialized rules, not native Rule Engine execution.",
     "Native PDF pagination, CEF rendering and performance need user validation on KNIME5.4.",
     "Online comparison fixtures are synthetic enrichment records, not live HTTP verification."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

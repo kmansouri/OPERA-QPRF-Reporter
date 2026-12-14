@@ -754,5 +754,6 @@
   "structure_figure_manifest": "STRUCTURE_FIGURE_BUILD.json",
   "export_path_fix": "EXPORT_PATH_FIX_v4.3.1.json",
   "report_capture_fix": "REPORT_CAPTURE_FIX_v4.3.2.json",
-  "section_4_figure_placement": "SECTION4_FIGURE_PLACEMENT_v4.3.3.json"
+  "section_4_figure_placement": "SECTION4_FIGURE_PLACEMENT_v4.3.3.json",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

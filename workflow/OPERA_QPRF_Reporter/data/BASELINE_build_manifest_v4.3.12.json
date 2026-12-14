@@ -799,5 +799,6 @@
   "report_layout_preservation_scope": "Report graph, capture sequence, data tables and structures retained. Existing Text View now renders the canonical domain table; chart presentation and heading pagination refined. Native render pending.",
   "AD_confidence_interpretation": "AD_CONFIDENCE_INTERPRETATION_v4.3.11.json",
   "AD_confidence_profiles": "assets/ad_confidence_profiles_v4.3.11.csv",
-  "figure_interpretation": "FIGURE_INTERPRETATION_AND_PRESENTATION_v4.3.12.json"
+  "figure_interpretation": "FIGURE_INTERPRETATION_AND_PRESENTATION_v4.3.12.json",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

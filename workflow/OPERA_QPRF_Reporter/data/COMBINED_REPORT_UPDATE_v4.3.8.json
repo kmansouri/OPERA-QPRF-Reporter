@@ -52,5 +52,6 @@
     "Styled HTML anchors work in the HTML document; the PDF contents list does not claim page destinations.",
     "Full-report page reduction is unmeasured; fixture word-count reductions are not native page-count results.",
     "Historical QMRF/model correspondence and source-form provenance remain qualified."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

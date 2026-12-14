@@ -49,5 +49,6 @@
     "Parallel workflow connections, offline gates and capture/writer sequencing"
   ],
   "normalization": "Guarded numeric parsing accepts surrounding whitespace consistently while retaining raw exported strings. Invalid/nonfinite/out-of-range indices never become favorable defaults.",
-  "review_status": "Prepared for native report evaluation. No KNIME 5.4 run, PDF pagination or quantitative runtime claim for this exact build."
+  "review_status": "Prepared for native report evaluation. No KNIME 5.4 run, PDF pagination or quantitative runtime claim for this exact build.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

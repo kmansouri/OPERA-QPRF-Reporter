@@ -46,5 +46,6 @@
     "Native KNIME5.4/CEF execution and final pagination require a run in KNIME.",
     "Historical QMRFs/model correspondence remain as documented; this update does not change model validation evidence.",
     "Long raw identifiers have visible PDF display line breaks. Use linked source audit for uninterrupted strings."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

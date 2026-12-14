@@ -17,5 +17,6 @@
   },
   "runtime": "Native Expression helpers _qprf438_nn_form_1 through _5 in canonical content node6002 contain the cached rule; no reader or online lookup is added.",
   "manual_editing": "Inspect/edit the named native Expression helpers in KNIME to change a runtime rule. This JSON records provenance; it is not silently re-read as a runtime rule table.",
-  "numerical_scope": "Original _qprf434_nn_target_i flags, identity keys, eligible pairs, exclusions and all metrics remain unchanged."
+  "numerical_scope": "Original _qprf434_nn_target_i flags, identity keys, eligible pairs, exclusions and all metrics remain unchanged.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

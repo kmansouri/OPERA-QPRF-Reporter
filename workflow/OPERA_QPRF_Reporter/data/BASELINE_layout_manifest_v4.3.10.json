@@ -1351,5 +1351,6 @@
   "current_hierarchy_connections": 696,
   "combined_report_update": "COMBINED_REPORT_UPDATE_v4.3.8.json",
   "layout_scope": "Existing node positions, GUI controls, report components, capture sequencing and figures retained. Salt evidence paragraphs replaced by a short static implementation note.",
-  "compact_processing_update": "COMPACT_PROCESSING_UPDATE_v4.3.10.json"
+  "compact_processing_update": "COMPACT_PROCESSING_UPDATE_v4.3.10.json",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

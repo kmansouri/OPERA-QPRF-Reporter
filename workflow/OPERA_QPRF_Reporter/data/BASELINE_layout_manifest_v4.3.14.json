@@ -1372,5 +1372,6 @@
     "Figure commentary HTML block",
     "Existing residual heading/table row and column",
     "Existing Section7 heading/table row and column"
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

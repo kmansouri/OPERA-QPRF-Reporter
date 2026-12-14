@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter4.3.13 — native report-capture recovery
 Target: KNIME Analytics Platform5.4
 Scientific content library:4.3.12

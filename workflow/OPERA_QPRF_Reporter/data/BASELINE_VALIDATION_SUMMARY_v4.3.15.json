@@ -6367,5 +6367,6 @@
     "Staged architecture is an optimization target, not a measured speedup in this environment.",
     "Do not interpret the metanode aggregate0/n.a.as proofof zero cost; inspect its child timings and full elapsedrun.",
     "Native import/execution and final PDF pagination require confirmation."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

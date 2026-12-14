@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter 4.3.10 — compact neighbor checks
 
 Target: KNIME Analytics Platform 5.4 with the existing native/community

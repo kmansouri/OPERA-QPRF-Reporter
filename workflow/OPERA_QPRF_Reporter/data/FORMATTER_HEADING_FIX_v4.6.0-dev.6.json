@@ -1,0 +1,35 @@
+{
+  "result": "PATCHED_SINGLE_NATIVE_GROUPBY_REQUEST_HEADING_CARRY",
+  "changed_paths": [
+    "<build-workspace>/analysis/v460d6/fixed/OPERA_QPRF_Reporter/13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Deduplicate exact annotation and source identity (#7)/settings.xml"
+  ],
+  "changed_node": 7,
+  "added_aggregation": {
+    "column": "pv_request_heading",
+    "method": "First",
+    "type": "org.knime.core.data.def.StringCell",
+    "include_missing": false
+  },
+  "aggregation_count_before": 37,
+  "aggregation_count_after": 38,
+  "group_keys_unchanged": 16,
+  "retain_order_unchanged": true,
+  "all_existing_aggregation_settings_preserved": true,
+  "upstream_presence_verified": "Observation53input→Joiner4explicitrightselection→String5→Filter6→Group7input",
+  "old_error_reproduced": [
+    {
+      "node": 10,
+      "kind": "String Manipulation expression",
+      "missing_columns": [
+        "pv_request_heading"
+      ]
+    }
+  ],
+  "new_all_graph_expression_column_errors": [],
+  "before_sha256": "5be1a38b278ae5e32b41d4276e74cca114f46d38f95aff71c7d04e8a518a888d",
+  "after_sha256": "a87870511201e5743cc33dbeee9a0e50232563f9869751ee2d3c42f678a7a349",
+  "public_schema_changed": false,
+  "new_nodes": 0,
+  "native_execution": false,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

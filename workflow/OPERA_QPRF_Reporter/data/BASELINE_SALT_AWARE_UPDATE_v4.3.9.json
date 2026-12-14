@@ -20,5 +20,6 @@
     "Optional LLM and new input settings"
   ],
   "native_KNIME_5_4_execution": false,
-  "manual_editing": "Use the existing native Expression nodes for operative salt-policy and correspondence rules. The versioned policy CSV/JSON records their provenance; it is not an additional runtime reader."
+  "manual_editing": "Use the existing native Expression nodes for operative salt-policy and correspondence rules. The versioned policy CSV/JSON records their provenance; it is not an additional runtime reader.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

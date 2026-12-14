@@ -1,7 +1,7 @@
 {
   "package_version": "4.1.0",
-  "source": "/workspace/scratch/ca5d85f110cf/output/OPERA_QPRF_Reporter_NoPython_KNIME54_v3.8.0.knwf",
-  "reference": "/workspace/scratch/ca5d85f110cf/output/OPERA_QPRF_Reporter_NoPython_KNIME54_v4.0.1.knwf",
+  "source": "<build-workspace>/output/OPERA_QPRF_Reporter_NoPython_KNIME54_v3.8.0.knwf",
+  "reference": "<build-workspace>/output/OPERA_QPRF_Reporter_NoPython_KNIME54_v4.0.1.knwf",
   "offline": {
     "removed": [
       49,
@@ -883,7 +883,7 @@
   "legacy_string_nodes": 198,
   "native_expression_nodes": 10,
   "report_seed": {
-    "component": "/workspace/scratch/ca5d85f110cf/knime_qprf_v410/workflow/OPERA_QPRF_Reporter_NoPython/Native PDF QPRF layout (#460)",
+    "component": "<build-workspace>/knime_qprf_v410/workflow/OPERA_QPRF_Reporter_NoPython/Native PDF QPRF layout (#460)",
     "nodes_before": 235,
     "nodes_after": 214,
     "nodes_removed": 21,
@@ -1625,5 +1625,6 @@
     "timer_must_remain_at_root": true
   },
   "included_in_package": "4.2.1",
-  "scope": "Historical lean baseline plan; release additions are recorded in build_manifest.json and CACHE_FIX_SUMMARY.json."
+  "scope": "Historical lean baseline plan; release additions are recorded in build_manifest.json and CACHE_FIX_SUMMARY.json.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

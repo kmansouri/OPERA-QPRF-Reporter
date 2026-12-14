@@ -798,5 +798,6 @@
   "target_structure_dependency_fix": "TARGET_STRUCTURE_DEPENDENCY_FIX_v4.3.5.json",
   "capture_serialization": "CAPTURE_SERIALIZATION_v4.3.6.json",
   "presentation_update": "PRESENTATION_UPDATE_v4.3.7.json",
-  "combined_report_update": "COMBINED_REPORT_UPDATE_v4.3.8.json"
+  "combined_report_update": "COMBINED_REPORT_UPDATE_v4.3.8.json",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

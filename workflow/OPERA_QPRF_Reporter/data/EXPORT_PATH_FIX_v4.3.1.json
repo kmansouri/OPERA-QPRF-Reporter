@@ -18,5 +18,6 @@
   },
   "script_nodes_added": 0,
   "scope_inference": "Nested report collection/merge made inherited destinations unavailable. Each writer now receives newly published variables from the preserved table row.",
-  "validation_limit": "No complete KNIME installation is available here; no full native end-to-end execution is claimed."
+  "validation_limit": "No complete KNIME installation is available here; no full native end-to-end execution is claimed.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

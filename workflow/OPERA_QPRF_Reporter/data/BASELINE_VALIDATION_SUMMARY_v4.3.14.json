@@ -1375,5 +1375,6 @@
     "Keep-together preferences can be overridden for oversized combined groups.",
     "Native table widths stay fixed; interpretation prose is shorter.",
     "No new chemical-specific mechanism is inferred from depictions."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

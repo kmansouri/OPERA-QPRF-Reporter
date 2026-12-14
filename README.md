@@ -1,79 +1,69 @@
 # OPERA QPRF Reporter
 
-Generate detailed **QSAR Prediction Reporting Format (QPRF)** reports from OPERA prediction CSV files in **KNIME Analytics Platform 5.4**.
+Generate QSAR Prediction Reporting Format (QPRF) reports from existing OPERA prediction CSV files in **KNIME Analytics Platform 5.4**.
 
-The workflow assembles predictions, applicability-domain and confidence information, nearest-neighbor evidence, model documentation and endpoint-specific interpretation into PDF and HTML reports. Offline generation is automated and complete without a runtime LLM or a separate Python/R environment. Native KNIME and community extension nodes remain accessible for inspection, editing and sharing.
+**Version 4.6.0** combines imported predictions, applicability-domain and confidence fields, exported neighbors, bundled QMRFs and endpoint interpretation in PDF and HTML reports. Complete deterministic reporting works offline. Optional online mode adds source-qualified PubChem identity, property and annotation evidence without an individual API key.
 
-**Current version: v4.3.16.** This cumulative release follows public v4.2.1. Intermediate 4.3.x builds are development history; no intermediate public releases or tags are required. See the [changelog](CHANGELOG.md), [release notes](docs/RELEASE_NOTES_v4.3.16.md) and [validation scope](docs/VALIDATION.md).
+The workflow uses native KNIME and community-extension nodes. Routine reporting needs no separate Python or R environment, custom script nodes or runtime LLM service. It does not rerun the OPERA models.
 
 ## Get started
 
-1. Download `OPERA_QPRF_Reporter_KNIME54_v4.3.16.knwf` from the repository's **Releases** page.
-2. Install KNIME **5.4** and the [compatible extensions](docs/INSTALLATION.md), including Reporting, RDKit and Vernalis flow control.
-3. Import the archive as a new workflow. Open **Choose OPERA file and options** on the main canvas.
-4. Select a completed OPERA prediction CSV, choose offline/online and combined/separate reports, then execute.
-5. Find the reports **beside the input CSV** by default.
+1. Download `OPERA_QPRF_Reporter_KNIME54_v4.6.0.knwf` from this repository's Releases page.
+2. Install KNIME 5.4 and the [required compatible extensions](docs/INSTALLATION.md).
+3. Import the `.knwf` as a new workflow and open **Input and options** on its main canvas.
+4. Select the completed OPERA prediction CSV, report layout and offline/online mode.
+5. Execute the workflow. Reports are written beside the input CSV unless an output folder is supplied.
 
-The prediction CSV is the only mandatory external data input. QMRFs, endpoint/descriptor documentation and interpretation tables are bundled. See [Usage](docs/USAGE.md) for GUI settings and command-line examples, and [OPERA integration](docs/OPERA_INTEGRATION.md) for the caller contract. This release provides that interface; it does not install OPERA v3 GUI/CLI controls.
+Defaults are **all chemicals, combined reports and offline mode**. The prediction CSV is the only required data input; QMRFs and reference tables are bundled. Assessor metadata is optional. See [Usage](docs/USAGE.md) for source-row selection, cache settings, outputs and command-line parameters.
 
-## Example output
+## What is included
 
-![CATMoS target and nearest-neighbor structure-response figure](examples/figures/CATMoS_structure_response.png)
-
-This is a rendering of a native v4.3.16 report page. Supplied target and neighbor SMILES are depicted locally beside the prediction, exported range and available experimental/stored modeled responses. CATMoS LD50 uses **linear mg/kg**. Experimental intervals are not invented exact points, and the exported range is not automatically a calibrated 95% interval.
-
-The [example collection](examples/README.md) includes five current offline PDFs, a clearly labeled earlier online example, a reconstructed one-row demonstration CSV and provenance. Public example copies remove local input directories; scientific values and source basenames are preserved. The demonstration CSV is not the original byte-for-byte source of the current PDFs.
-
-## What the reports contain
-
-| Content | Behavior |
+| Report content | Behavior |
 | --- | --- |
-| Opening summaries | Predictions, units, ranges, available target experiments, AD/confidence indicators and neighbor-pair counts. |
-| Substance and software provenance | Supplied identifiers, reporter/library version, inferred OPERA filename labels, historical QMRF references and optional execution declarations are distinguished. |
-| Applicability and confidence | Global AD, local AD and confidence are explained independently and interpreted together with retained neighbor evidence. |
-| Model documentation | Historical QMRF identity, reported performance, descriptor definitions, endpoint relevance and source/version limitations. |
-| Neighbor evidence | Exact, missing, zero, negative and interval/bounded entries remain distinct; observations are separated from stored modeled responses. |
-| Evidence sensitivity | Recognized target matches and identical repeated records are identified; retained-pair diagnostics qualify sparse evidence. |
-| Structures and figures | Supplied SMILES are drawn locally, with target/range and neighbor observations/stored predictions on the endpoint scale in Section 4. |
-| Mechanistic interpretation | Stored model/descriptor rationale is adapted to exported query and neighbor evidence, without inventing feature values or causal contributions. |
-| Audit and sources | Source-qualified documentation and parsed-row audit references support inspection of original exported cell values. |
+| Predictions and experimental entries | Preserves imported endpoint scales, intervals, bounds and missing values; predictions are not recalculated. |
+| Domain and confidence | Keeps global AD, local-domain and confidence fields distinct, with endpoint-specific interpretation. |
+| Neighbor evidence | Separates stored modeled responses from experiments, identifies target/repeated-record matches and reports eligible local diagnostics. |
+| Structures and figures | Draws supplied target/neighbor SMILES locally and presents structure-response figures on the documented endpoint scales. |
+| Model rationale | Supplies versioned historical QMRFs, descriptor definitions and bundled scientific interpretation. |
+| Optional PubChem evidence | Retains source wording, values, units, conditions, identifiers, references and request outcomes, with conservative qualification. |
+| Provenance | Supplies parsed input-row audits, a 53-field observation export and a 13-field request export in Online mode. |
 
-Separate mode produces a report per source row/model; combined mode groups selected models per source row. Automatic model detection uses recognized populated prediction fields. HTML/PDF share scientific content, while browser presentation and pagination can differ.
+New in this release are structured observations, stronger source-origin and publication safeguards, targeted environmental-fate sections and corrections to CSV quoting, source ordering and request-heading metadata flow. EPA API retrieval/configuration has been removed. See [CHANGELOG](CHANGELOG.md).
 
-## Covered models and execution evidence
+## Coverage and validation
 
-Detailed bundled QMRF-based content covers **14 families**: AOH, BCF, BioDeg, BP, HL, KM, KOA, Koc, LogP, MP, ReadyBiodeg, VP, WS and CATMoS. This is documentation coverage, distinct from native execution of every endpoint.
+Bundled QMRF-based content covers **AOH, BCF, BioDeg, BP, HL, KM, KOA, Koc, LogP, MP, ReadyBiodeg, VP, WS and CATMoS**. Automatic selection follows populated, recognized prediction fields in the input; it does not invent missing endpoint results.
 
-The current native v4.3.16 evidence consists of **two offline separate-report runs**, each containing BP, CATMoS, LogP, MP and VP for one input record: **10 PDFs, 188 pages and 10 main figures** across the two runs. Corrected labels, reported evidence and figures remained intact. The preceding v4.3.15 acceptance set includes online separate and eight-row offline combined reports, totaling **625 distinct pages and 45 figures**. Those earlier reports retain their actual version labels.
+Current native acceptance covers 11 populated models for one chemical: AOH, BCF, BP, BioDeg, CATMoS, KM, Koc, LogP, MP, ReadyBiodeg and VP. The accepted dev.6 evidence includes a 164-page combined report, 93 observations with 53 fields, live positive responses for all three new environmental headings and separate reports for the additional models. The public 4.6.0 package is prepared from that accepted build; package equivalence and native execution are distinct checks. Read the [validation scope](docs/VALIDATION.md) for exact evidence and limits.
 
-Staged native neighbor checks retain the 99-field diagnostic contract. On the supplied v4.3.16 repeat, diagnostics recorded **1.560 s**, canonical content **9.395 s**, native captures **35.019 s** and PDF writing **8.509 s**. These are selected stage durations, not full workflow wall-clock times or a controlled cross-version benchmark. The initial approximately 40-second content-stage delay did not persist; its cause remains uncertain. See [Validation](docs/VALIDATION.md).
+## Offline and online reporting
 
-The final v4.3.16 patch clarifies the combined descriptor introduction with model-specific counts, aligns **Model / rank** headings and separates **Bundled identity name/mapping** from optional online candidates. It preserves calculations, graph connections and report capture/writer ordering.
+**Offline** uses the input CSV and bundled reference library, with no HTTP, source-cache I/O or runtime LLM call. Local structure drawing uses supplied SMILES.
 
-## Offline and online modes
+**Online** enables eligible PubChem identity/property lookup and PUG-View annotation retrieval. Source records supplement the report; they do not replace OPERA values or establish independent validation. Missing, rejected or failed retrieval leaves the deterministic report available with the recorded outcome. Results depend on chemical/source coverage.
 
-**Offline:** reports use the OPERA export, bundled documentation and local supplied-SMILES depictions. No runtime LLM or internet connection is required after compatible extensions are installed. The workflow does not recompute OPERA predictions or reconstruct missing executed descriptor values. No new RDKit descriptor, fingerprint, similarity or salt-code calculations are introduced.
+Online cache policies are **reuse**, **refresh** and **bypass**. The default is reuse with a 30-day maximum age. Ordinary reporting does not require EPA credentials, an LLM account or a model-service key.
 
-**Online:** gated PubChem retrieval adds source-qualified query/neighbor identity candidates, computed properties and qualified comparisons with retrieval provenance. External properties do not replace OPERA results, become OPERA descriptor values or establish experimental validation. Runtime LLM synthesis, broad literature search and endpoint-study retrieval are future work.
+Source qualification does not establish compatible experimental conditions, a causal mechanism, independent studies or absence of training overlap. AD/confidence indices are not probabilities of correctness; local neighbor errors are not target-specific validation. An exported range is not automatically a calibrated 95% prediction interval.
 
-## Editing and reproducibility
+## Input structures and versions
 
-The exact editable workflow is under [`workflow/OPERA_QPRF_Reporter`](workflow/OPERA_QPRF_Reporter). The release `.knwf` is the unchanged archive used for the reviewed runs. Source bytes match the archive; later review evidence is recorded in repository documentation rather than rewriting historical build metadata. Keep the workflow data area intact. The base offline reference catalogue remains v4.3.4; QMRF/model documents retain their historical versions.
+Supply a target `SMILES` column and recognized neighbor SMILES fields for offline depictions. For example, `LogP_SMILES_neighbor_1` and `LogVP_SMILES_neighbor_1` are recognized aliases. InChIKeys and CAS numbers alone do not encode drawable structures. The [field maps](workflow/QPRF/data/assets/neighbor_field_map.csv) define accepted neighbor aliases.
 
-Use the annotated metanodes and accessible root input component to edit the workflow in KNIME. No programming environment is needed for routine editing. Report generation does not require an interactive expert review step. See [Contributing](CONTRIBUTING.md), [selected development history](docs/DEVELOPMENT_HISTORY.md) and [Roadmap](docs/ROADMAP.md).
+An input-supplied structure is not automatically the QSAR-ready graph executed by OPERA. Reporter/content versions, historical QMRF versions, user-supplied execution declarations and version labels inferred from filenames remain separate provenance fields.
 
-## Known limits
+## Source, integration and future work
 
-Native v4.3.16 combined output, the revised combined introduction, CLI/headless execution, current companion HTML review and online failure/no-hit paths remain unverified. Earlier native online/combined evidence is v4.3.15. Some continuation pages remain sparse; physical page numbers and PDF bookmarks are absent. Exact executed model/structure correspondence and missing query feature values remain evidence limitations. The current reports retain an unresolved displayed-source-basename versus report-filename difference; see example provenance.
+The editable workflow is under [`workflow/QPRF`](workflow/QPRF); release assets include the importable `.knwf`, matching source ZIP and `SHA256SUMS`. Keep the complete workflow data area when importing or editing it.
 
-AD/confidence indices are not probabilities of correctness, and neighbor errors are not target-specific validation. Historical documentation and automatic report assembly do not establish QAF certification or regulatory acceptance. The reporter supports scientific assessment of available evidence.
+The reporter exposes a documented [KNIME batch invocation contract](docs/OPERA_INTEGRATION.md). A built-in OPERA GUI/CLI adapter and deployed reporting service are future integration work. Current native acceptance does not certify unattended CLI/headless execution or every operating system.
 
-## Citation and related software
+The [full roadmap](docs/ROADMAP.md) retains three modes: offline deterministic, online evidence, and online evidence plus optional runtime LLM synthesis. The LLM transport, response validator, synthesis cache and gateway are planned. Bundled prose authored with LLM assistance is not a live LLM call.
 
-Use [CITATION.cff](CITATION.cff) and identify the actual release used. No software DOI or publication date is invented. Preserve the repository's established license and contributor attributions when applying this update; see [third-party notices](THIRD_PARTY_NOTICES.md).
+## Attribution and contributions
 
-- [OPERA source, models and releases](https://github.com/NIEHS/OPERA)
-- [OPERA publication](https://doi.org/10.1186/s13321-018-0263-1)
-- [QSAR-ready workflow publication](https://doi.org/10.1186/s13321-024-00814-3)
+This update preserves the repository's established license and attribution. Bundled documents, source-provider data and software extensions retain their respective notices and terms; retrieved records keep source/license information where available. This release does not relicense third-party material.
 
-The QPRF Reporter manuscript, OPERA v3 integration and optional deployed MoVIZ/LLM service remain work in progress.
+For an issue report, include reporter and KNIME versions, selected settings, the first failing node/error and a small shareable input. Native node settings and bundled tables remain editable in KNIME. Cite the exact reporter version and release URL in methods descriptions, separately from the OPERA model version.
+
+Related work: [OPERA](https://github.com/NIEHS/OPERA), [OPERA model publication](https://doi.org/10.1186/s13321-018-0263-1), and [QSAR-ready publication](https://doi.org/10.1186/s13321-024-00814-3).

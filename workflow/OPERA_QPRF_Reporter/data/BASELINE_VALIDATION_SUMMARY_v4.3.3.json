@@ -199,5 +199,6 @@
     "GUI configuration and CLI inputs"
   ],
   "full_knime_gui_batch_rdkit_cef_pdf_execution": false,
-  "validation_limit": "No complete KNIME installation is available here. Archive structure, view coverage, report order and preserved content are checked; native end-to-end rendering is not claimed."
+  "validation_limit": "No complete KNIME installation is available here. Archive structure, view coverage, report order and preserved content are checked; native end-to-end rendering is not claimed.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

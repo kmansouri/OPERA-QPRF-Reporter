@@ -792,5 +792,6 @@
   "compact_processing_update": "COMPACT_PROCESSING_UPDATE_v4.3.10.json",
   "report_layout_preservation_scope": "View/figure configuration and capture sequence retained; richer text can change final pagination.",
   "AD_confidence_interpretation": "AD_CONFIDENCE_INTERPRETATION_v4.3.11.json",
-  "AD_confidence_profiles": "assets/ad_confidence_profiles_v4.3.11.csv"
+  "AD_confidence_profiles": "assets/ad_confidence_profiles_v4.3.11.csv",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

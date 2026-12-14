@@ -151,7 +151,7 @@
     "after_ungroup": "Filter empty strings, then String to SVG on each complete SVG string"
   },
   "image_component": {
-    "component_dir": "/workspace/scratch/ca5d85f110cf/analysis/v430/workflow/OPERA_QPRF_Reporter/16_Native_report_views_and_files (#10016)/Offline target and neighbor figure report (#13250)",
+    "component_dir": "<build-workspace>/analysis/v430/workflow/OPERA_QPRF_Reporter/16_Native_report_views_and_files (#10016)/Offline target and neighbor figure report (#13250)",
     "table_input_index": 1,
     "report_template_input_index": 2,
     "report_output_index": 1,

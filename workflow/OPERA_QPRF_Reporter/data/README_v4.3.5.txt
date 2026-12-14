@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter 4.3.5: target-structure dependency hotfix
 
 Import as a new workflow and use the same input settings as before.

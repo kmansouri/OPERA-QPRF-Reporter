@@ -940,5 +940,6 @@
   "limits": [
     "Reference and static validation do not establish native import/execution or final pagination.",
     "Actual speed improvement must be measured on the same input in KNIME 5.4."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

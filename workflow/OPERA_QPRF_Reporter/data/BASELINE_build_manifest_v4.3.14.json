@@ -813,5 +813,6 @@
   "figure_interpretation": "FIGURE_INTERPRETATION_AND_PRESENTATION_v4.3.12.json",
   "native_rendering_baseline": "4.3.13",
   "capture_recovery": "NATIVE_CAPTURE_RECOVERY_v4.3.13.json",
-  "presentation_refinement": "PAGINATION_AND_DESCRIPTOR_SYNC_v4.3.14.json"
+  "presentation_refinement": "PAGINATION_AND_DESCRIPTOR_SYNC_v4.3.14.json",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

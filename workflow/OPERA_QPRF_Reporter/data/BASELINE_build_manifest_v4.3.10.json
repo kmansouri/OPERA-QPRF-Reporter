@@ -782,5 +782,6 @@
   "runtime_salt_analysis": false,
   "static_salt_implementation_reference": "STATIC_SALT_REFERENCE_v4.3.10.json",
   "compact_processing_update": "COMPACT_PROCESSING_UPDATE_v4.3.10.json",
-  "report_layout_preservation_scope": "Existing views, figure inputs, node positions and capture sequence retained; shorter source narrative can change pagination."
+  "report_layout_preservation_scope": "Existing views, figure inputs, node positions and capture sequence retained; shorter source narrative can change pagination.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

@@ -149,7 +149,7 @@
         "pdf_section_2 missing-entry wording",
         "pdf_section_4"
       ],
-      "changed_path": "/workspace/scratch/ca5d85f110cf/analysis/v4312/fixed/OPERA_QPRF_Reporter/15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "changed_path": "<build-workspace>/analysis/v4312/fixed/OPERA_QPRF_Reporter/15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
       "runtime_new_nodes": 0,
       "runtime_new_molecular_calculations": 0,
       "runtime_new_network_requests": 0,
@@ -357,7 +357,7 @@
       "version": "4.3.12",
       "reference_pipeline_cases": 87,
       "actual_input": {
-        "workspace_path": "/workspace/scratch/ca5d85f110cf/analysis/release4310/staging/repository/examples/input/test_txt-smi_OPERA2.9Pred_with_SMILES.csv",
+        "workspace_path": "<build-workspace>/analysis/release4310/staging/repository/examples/input/test_txt-smi_OPERA2.9Pred_with_SMILES.csv",
         "sha256": "c540edd9186cc0edd9b80e33242e1ab9691e7cfcbf8f4834af4e55a7b7deb453",
         "models_checked_against_latestPDF_values": [
           "BP",
@@ -1473,5 +1473,6 @@
     "Global PDF page numbering and native PDF contents links are not introduced.",
     "Depiction is not a new similarity or mechanistic calculation.",
     "Synthetic edge-case fixtures and serialized reference execution are not model validation data."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

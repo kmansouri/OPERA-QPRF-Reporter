@@ -32,5 +32,6 @@
     "Native table widths remain the verified fixed layout; no unsupported width enum or HTML-table capture replacement is introduced.",
     "No global PDF page numbering or native cross-component contents links are added.",
     "No new chemical-specific mechanism or molecular similarity calculation is inferred from depictions."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

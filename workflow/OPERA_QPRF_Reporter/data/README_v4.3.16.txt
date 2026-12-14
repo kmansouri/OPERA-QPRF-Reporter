@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter v4.3.16 - report wording maintenance
 KNIME Analytics Platform 5.4; based on v4.3.15.
 

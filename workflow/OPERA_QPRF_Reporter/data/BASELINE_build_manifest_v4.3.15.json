@@ -836,5 +836,6 @@
   "native_rendering_baseline": "4.3.14",
   "capture_recovery": "NATIVE_CAPTURE_RECOVERY_v4.3.13.json",
   "presentation_refinement": "PAGINATION_AND_DESCRIPTOR_SYNC_v4.3.14.json",
-  "performance_refactor": "STAGED_DIAGNOSTICS_AND_LAYOUT_v4.3.15.json"
+  "performance_refactor": "STAGED_DIAGNOSTICS_AND_LAYOUT_v4.3.15.json",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

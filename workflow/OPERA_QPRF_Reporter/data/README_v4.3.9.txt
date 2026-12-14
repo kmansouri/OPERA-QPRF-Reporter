@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter 4.3.9 — first incremental salt-aware update
 
 Target: KNIME Analytics Platform 5.4, native and existing community nodes.

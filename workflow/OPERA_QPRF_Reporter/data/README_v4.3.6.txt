@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter 4.3.6: native report-capture scheduling workaround
 
 Observed error: TableViewInitialDataImpl dataTypes serialization raised a ConcurrentModificationException while generating the native report.

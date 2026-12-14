@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter4.3.14 — text, descriptor and pagination refinement
 KNIME Analytics Platform5.4; based on working4.3.13.
 

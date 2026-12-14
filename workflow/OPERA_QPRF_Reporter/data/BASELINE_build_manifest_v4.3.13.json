@@ -807,5 +807,6 @@
   "AD_confidence_profiles": "assets/ad_confidence_profiles_v4.3.11.csv",
   "figure_interpretation": "FIGURE_INTERPRETATION_AND_PRESENTATION_v4.3.12.json",
   "native_rendering_baseline": "4.3.11",
-  "capture_recovery": "NATIVE_CAPTURE_RECOVERY_v4.3.13.json"
+  "capture_recovery": "NATIVE_CAPTURE_RECOVERY_v4.3.13.json",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

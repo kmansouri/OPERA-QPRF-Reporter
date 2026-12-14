@@ -1,3 +1,5 @@
+Historical development record. This is not the current setup or acceptance status; see README.md and VALIDATION.md.
+
 OPERA QPRF Reporter 4.3.12 — KNIME Analytics Platform 5.4
 
 Development/test build based on 4.3.11. GitHub publication remains pending satisfactory report review.

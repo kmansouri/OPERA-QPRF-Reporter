@@ -1,0 +1,267 @@
+{
+  "result": "PASS_BOUNDED_FORMATTER_HEADING_SCHEMA_FIX",
+  "version": "4.6.0-dev.6",
+  "based_on": "4.6.0-dev.5",
+  "tests": {
+    "formatter/TEST_RESULT.json": {
+      "result": "PASS_GRAPH_SCHEMA_AND_ACTUAL_SOURCE_INVARIANCE",
+      "runtime_changed_file_count": 1,
+      "changed_path": "<build-workspace>/analysis/v460d6/fixed/OPERA_QPRF_Reporter/13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Deduplicate exact annotation and source identity (#7)/settings.xml",
+      "before_graph_error": [
+        {
+          "node": 10,
+          "kind": "String Manipulation expression",
+          "missing_columns": [
+            "pv_request_heading"
+          ]
+        }
+      ],
+      "after_graph_errors": [],
+      "graph_nodes_checked": 37,
+      "saved_expression_programs_checked": 20,
+      "actual_source_fixture_rows": 86,
+      "actual_source_rows_joined_to_five_models": 430,
+      "deduplicated_entry_rows": 62,
+      "old_group_cells_and_order_unchanged": true,
+      "entry_ids_and_source_ids_unchanged": true,
+      "selected_wrapper_membership_and_order_unchanged": true,
+      "per_model_selection": {
+        "BP": {
+          "eligible_entries": 5,
+          "selected_ids": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "selected_count": 5
+        },
+        "MP": {
+          "eligible_entries": 6,
+          "selected_ids": [
+            "5",
+            "6",
+            "7",
+            "8",
+            "9",
+            "10"
+          ],
+          "selected_count": 6
+        },
+        "VP": {
+          "eligible_entries": 12,
+          "selected_ids": [
+            "20",
+            "21",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "selected_count": 10
+        },
+        "LogP": {
+          "eligible_entries": 9,
+          "selected_ids": [
+            "23",
+            "24",
+            "25",
+            "26",
+            "27",
+            "28",
+            "29",
+            "30",
+            "31"
+          ],
+          "selected_count": 9
+        },
+        "CATMoS": {
+          "eligible_entries": 30,
+          "selected_ids": [
+            "50",
+            "54",
+            "51",
+            "52",
+            "55",
+            "56",
+            "32",
+            "33",
+            "53",
+            "57"
+          ],
+          "selected_count": 10
+        }
+      },
+      "new_fate_caption_schema_boundary_pass": true,
+      "GroupBy21_distinct_only_warning_assessment": {
+        "node": 21,
+        "keys": [
+          "pc_cid",
+          "pva_ref_id",
+          "pva_entry_id",
+          "pc_request_url",
+          "pv_request_group",
+          "pc_evidence_reference_number",
+          "pc_evidence_source_name",
+          "pc_evidence_source_id",
+          "pc_evidence_citation",
+          "pc_evidence_citations_raw",
+          "pc_evidence_extended_references_raw",
+          "pc_evidence_source_url",
+          "pc_evidence_license_url",
+          "pc_evidence_license_note",
+          "pc_retrieved",
+          "pc_cache_source"
+        ],
+        "all_input_columns_grouped": false,
+        "output_schema": [
+          "pc_cid",
+          "pva_ref_id",
+          "pva_entry_id",
+          "pc_request_url",
+          "pv_request_group",
+          "pc_evidence_reference_number",
+          "pc_evidence_source_name",
+          "pc_evidence_source_id",
+          "pc_evidence_citation",
+          "pc_evidence_citations_raw",
+          "pc_evidence_extended_references_raw",
+          "pc_evidence_source_url",
+          "pc_evidence_license_url",
+          "pc_evidence_license_note",
+          "pc_retrieved",
+          "pc_cache_source"
+        ],
+        "purpose": "Distinct rows over explicit grouping keys; warning alone does not establish execution failure.",
+        "dropped_columns": [
+          "obs_basis_status",
+          "obs_condition_correspondence",
+          "obs_condition_medium_mention_raw",
+          "obs_condition_method_mention_raw",
+          "obs_condition_ph_mention_raw",
+          "obs_condition_pressure_mention_raw",
+          "obs_condition_route_mention_raw",
+          "obs_condition_species_mention_raw",
+          "obs_condition_temperature_mention_raw",
+          "obs_doi",
+          "obs_endpoint",
+          "obs_identifier_status",
+          "obs_independence",
+          "obs_lineage_status",
+          "obs_pmid",
+          "obs_provider",
+          "obs_provider_unit_raw",
+          "obs_provider_value_raw",
+          "obs_shared_publication_record_count",
+          "obs_shared_publication_status",
+          "obs_study_key",
+          "obs_training_overlap",
+          "obs_unit_raw",
+          "obs_value_raw",
+          "obs_value_representation",
+          "obs_value_shape"
+        ],
+        "needed_downstream_columns_dropped": []
+      },
+      "public_output_schema_unchanged": true,
+      "public_observation_schema_unchanged": true,
+      "scope_limit": "Source-rowvalue/selection reference replay and actual saved Java expressions, with graph-derived schemas enforced. No native KNIME or current native report execution. Prepatch#10 correctly fails columncontract; it is not represented as executable.",
+      "native_execution": false,
+      "HTTP_requests": 0
+    },
+    "review/RESULT.json": {
+      "result": "PASS_INDEPENDENT_MINIMAL_DEV6_FORMATTER_SCHEMA_REPAIR",
+      "scope": "Single saved formatter GroupBy7 metadata carry fix; no scientific content, selection, source identity, public CSV schema or warning-policy changes.",
+      "root_cause": "Releaseddev5 GroupBy7 projects out pv_request_heading, while unchanged renderer10 binds it. The input join already supplies that field.",
+      "failure_before": {
+        "GroupBy7_output_fields": 53,
+        "missing_renderer10_ordinary_inputs": [
+          "pv_request_heading"
+        ],
+        "all_other_saved_renderer10_references_supplied": true,
+        "reserved_ROW_INDEX_not_an_input_column": true,
+        "native_failure_evidence": "User screenshot reported throughparent; reviewer reproduced exact missing reference by strict saved-schema tracing."
+      },
+      "passing_after_saved_schema": {
+        "GroupBy7_output_fields": 54,
+        "new_field": "pv_request_heading",
+        "aggregation": "First",
+        "cell_type": "org.knime.core.data.def.StringCell",
+        "include_missing": false,
+        "all_renderer10_inputs_supplied": true,
+        "path": [
+          7,
+          15,
+          8,
+          9,
+          10
+        ],
+        "GroupBy11_only_drops_heading_after_render": true,
+        "request32_heading_supply_separate_via30_31": true
+      },
+      "minimality": {
+        "grouping_keys_unchanged": 16,
+        "old_aggregation_columns_methods_types_missing_flags_unchanged": 37,
+        "only_four_aggregation_arrays_append_entry37": true,
+        "other_formatter_files_byte_identical": 37,
+        "source_and_annotation_grouping_identity_unchanged": true,
+        "public_observation_fields_unchanged": 53,
+        "public_request_fields_unchanged": 13,
+        "nativefactories_dependencies_and_graphs_unchanged": true
+      },
+      "independent_schema_proofs": [
+        "<build-workspace>/analysis/v460d6/review/SCHEMA_REFERENCE.json",
+        "<build-workspace>/analysis/v460d6/review/child/SCHEMA_REVIEW.json"
+      ],
+      "owner_parity": {
+        "status": "PASS_SAVED_OWNER_TEST_RESULT",
+        "actual_attached_native_source_records": 86,
+        "source_entries_citations_identifiers_and_selection_unchanged": true,
+        "test_result_path": "<build-workspace>/analysis/v460d6/formatter/TEST_RESULT.json",
+        "all37_node_schema_reference_check_after": "PASS; intentional source-reference GroupBy21 projection excludes unused fields and preserves every downstream reference.",
+        "saved_test_result": "PASS_GRAPH_SCHEMA_AND_ACTUAL_SOURCE_INVARIANCE"
+      },
+      "unchanged_warning_behavior": {
+        "GroupBy21": "Distinct-only source-reference grouping with16 source identity keys; zero aggregation is intentional and unrelated to the missing renderer field. No downstream expression requires its dropped observation fields.",
+        "CSVwriters": "Configured Overwrite behavior retained, no validation suppression or overwrite-policy change."
+      },
+      "saved_GroupBy7_sha256": "a87870511201e5743cc33dbeee9a0e50232563f9869751ee2d3c42f678a7a349",
+      "concrete_defects_remaining": [],
+      "runtime_edited_by_reviewer": false,
+      "native_KNIME_execution": false,
+      "live_API_execution": false,
+      "Windows_project_path_written": false,
+      "limits": [
+        "Afterpass means the saved schema resolves the native-reported missing field. A successful native dev6 report rerun is not claimed.",
+        "Parity uses attached actualnative source records with saved-expression/reference processing, not a new KNIME execution.",
+        "The user Windows project folder is not mounted here; this review only reads/writes the isolated conversation workspace.",
+        "Strict final archive/scope/hash audit runs separately afterbuild."
+      ]
+    }
+  },
+  "graphs": 34,
+  "native_nodes": 762,
+  "connections": 980,
+  "runtime_changed_files": [
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Deduplicate exact annotation and source identity (#7)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+    "workflow.knime"
+  ],
+  "new_nodes": 0,
+  "new_HTTP_nodes": 0,
+  "native_execution_current_version": false,
+  "remaining_limits": [
+    "Native dev.6 execution remains pending; saved-setting/schema tests are not installed KNIME execution.",
+    "Live new-fate PUG JSON and native fate/mode/pagination acceptance remain pending.",
+    "Existing distinct-only GroupBy and configured overwrite warnings are unchanged, not suppressed.",
+    "No runtime LLM or gateway has been implemented; its broader roadmap is retained.",
+    "The Windows project directory is not mounted here; the new workflow must be downloaded there."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

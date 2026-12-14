@@ -1,0 +1,1016 @@
+{
+  "result": "PASS_BOUNDED_CSV_IDENTIFIER_PRESSURE_REFERENCE_CHECKS",
+  "version": "4.6.0-dev.3",
+  "based_on": "4.6.0-dev.2",
+  "tests": {
+    "identifiers/TEST_RESULT.json": {
+      "result": "PASS_BOUNDED_DEV3_IDENTIFIERS_AND_LITERAL_REFERENCE",
+      "fixture_count": 76,
+      "real_pubchem_rows_preserved": 57,
+      "native_nodes": 32,
+      "official_historical_EPA_adapter_rows_preserved": 74,
+      "official_EPA_OPERA_experimental_records_not_called_predicted": 3,
+      "official_EPA_original_log_scale_provider_molar_unit_separation": true,
+      "official_original_condition_field_fragments_retained": 13,
+      "escaped_original_condition_discrepancies_unreconciled": true,
+      "blank_first_source_String_does_not_label_provider_midpoint_original": true,
+      "legacy_columns_unchanged": 27,
+      "appended_string_fields": 26,
+      "saved_Java_expression_nodes_compiled": [
+        3,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        36,
+        38,
+        39
+      ],
+      "native_Expression_nodes_reference_evaluated": [
+        7,
+        12,
+        30,
+        34
+      ],
+      "native_nonempty_identifier_filter_group_count_left_join_present": true,
+      "estimated_basis_separate_from_explicit_model_origin": true,
+      "actual_VP_extrapolated_source_not_called_model_derived": true,
+      "value_level_model_origin_negations_tested": true,
+      "matched_first_join_17row_fixture_restores_incoming_order": true,
+      "original_first_ten_selection_order_preserved": true,
+      "counter_20digit_lexical_order_equals_nonnegative_Long_ROWINDEX_order": true,
+      "native_sorter_legacy_settings_source_verified": true,
+      "distinct_observations_retained": true,
+      "OPERA_experimental_not_mislabeled_predicted": true,
+      "EPA_structured_and_original_condition_conflicts_retained": true,
+      "empty_table_supported": true,
+      "training_overlap_unknown_without_version_matched_data": true,
+      "native_KNIME_execution": false,
+      "scope": "Actual serialized Java expressions compiled; native Expression/JSON Path/filter/group/join semantics reference-evaluated. No installed KNIME runtime execution.",
+      "identifier_edge_cases": 24,
+      "actual_recovered_input_records": 86,
+      "actual_source_rows_32_37_50_identifiers_resolved": true,
+      "actual86_legacy_fields_unchanged": 27,
+      "actual86_order_preserved": true,
+      "actual86_changed_fields_bounded_to_identifiers_groups_and_pressure_literals": true,
+      "actual86_accepted_identifier_records": 11,
+      "actual86_explicit_publication_keys": 9,
+      "all_distinct_structured_anchors_preserved_as_conflicts": true,
+      "terminal_anchor_dots_and_balanced_parentheses_preserved": true,
+      "URL_queries_trimmed_only_for_recognized_DOI_URL_routes": true,
+      "bare_DOI_question_marks_not_blindly_trimmed": true,
+      "all_actual_pressure_scientific_literals_preserved_without_conversion": true,
+      "original_and_quote_only_repaired_user_CSV_derived_cells_unchanged": true,
+      "latest_saved_pressure_boundary_cases": 5,
+      "unsupported_bare_caret_has_no_partial_suffix": true
+    },
+    "review/vp_source_check/IDENTIFIER_BOUNDARY_REVIEW.json": {
+      "result": "PASS_IDENTIFIER_AND_PRESSURE_BOUNDARIES",
+      "actual_saved_Java_expression_nodes_compiled": [
+        38,
+        39,
+        8,
+        9,
+        10,
+        11,
+        22
+      ],
+      "fixture_count": 19,
+      "actual_native_record_indices_tested": [
+        32,
+        37,
+        50
+      ],
+      "errors": [],
+      "cases": [
+        {
+          "case": "structured_doi_plus_sentence_dot",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "repeated_identical_doi_anchors",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "multiple_distinct_doi_anchors",
+          "expected": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "distinct_explicit_terminal_dot",
+          "expected": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "explicit_terminal_dot_preserved",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work.",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work.",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "bare_terminal_dot_not_trimmed",
+          "expected": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "balanced_bare_parentheses",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work(2008)",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work(2008)",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "unbalanced_bare_parenthesis",
+          "expected": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "balanced_anchor_wrapped_citation",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work(2008)",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work(2008)",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "bare_question_mark_preserved",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work?part=1",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work?part=1",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "ACS_URL_query_removed",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "resolver_URL_fragment_removed",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1234/work",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "bare_and_URL_query_are_distinct",
+          "expected": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "PMID_same_anchor_repeated",
+          "expected": {
+            "status": "single_explicit_pmid",
+            "doi": "",
+            "pmid": "19256501"
+          },
+          "actual": {
+            "status": "single_explicit_pmid",
+            "doi": "",
+            "pmid": "19256501"
+          }
+        },
+        {
+          "case": "PMID_distinct_anchors",
+          "expected": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "DOI_anchor_and_conflicting_free_DOI",
+          "expected": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "multiple_or_ambiguous",
+            "doi": "",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "native_recovered_row32",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1016/j.jct.2008.07.002",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1016/j.jct.2008.07.002",
+            "pmid": ""
+          }
+        },
+        {
+          "case": "native_recovered_row37",
+          "expected": {
+            "status": "single_explicit_doi_and_pmid",
+            "doi": "10.1021/jm801441s",
+            "pmid": "19256501"
+          },
+          "actual": {
+            "status": "single_explicit_doi_and_pmid",
+            "doi": "10.1021/jm801441s",
+            "pmid": "19256501"
+          }
+        },
+        {
+          "case": "native_recovered_row50",
+          "expected": {
+            "status": "single_explicit_doi",
+            "doi": "10.1021/ci049884m",
+            "pmid": ""
+          },
+          "actual": {
+            "status": "single_explicit_doi",
+            "doi": "10.1021/ci049884m",
+            "pmid": ""
+          }
+        }
+      ],
+      "pressure_literal_cases": [
+        {
+          "source": "9.0X10-7 mm Hg at25°C",
+          "expected": "Source text mentions: 9.0X10-7 mm Hg",
+          "actual": "Source text mentions: 9.0X10-7 mm Hg"
+        },
+        {
+          "source": "9.0 × 10^-7 mmHg",
+          "expected": "Source text mentions: 9.0 × 10^-7 mmHg",
+          "actual": "Source text mentions: 9.0 × 10^-7 mmHg"
+        },
+        {
+          "source": "1e-7 mm Hg",
+          "expected": "Source text mentions: 1e-7 mm Hg",
+          "actual": "Source text mentions: 1e-7 mm Hg"
+        },
+        {
+          "source": "10^-7 mm Hg",
+          "expected": "",
+          "actual": ""
+        },
+        {
+          "source": "9.0×10−7 mm Hg",
+          "expected": "Source text mentions: 9.0×10−7 mm Hg",
+          "actual": "Source text mentions: 9.0×10−7 mm Hg"
+        }
+      ],
+      "pressure_errors": [],
+      "typed_anchor_configuration_checked": true,
+      "runtime_settings_sha256": {
+        "5": "ac4749d5f436a4e4c3599ae360e8e23ea12026277da278a236893833d1e4910f",
+        "6": "0434763588eeb8bcba2e4b9d94b4fc116e31cff2bc4f9b4ed5919620c48a23d6",
+        "8": "340d1962e3a0ea780ba8364ff5cfc5d1b9c0e74430c318c41a20b7ba68b984b0",
+        "9": "fe0c4aaab27a46347136dc154ee7b6f4f89b12806e89a00707c369a836572225",
+        "10": "d4b0ee13e1a4173d90f11a71c281543b0e168d6ea9bd848e162fa95586ce120e",
+        "11": "269090783ecf985c28a67c6ac88128c1984fb9133699ace2f980bc971adb5d3d",
+        "12": "b88feccbeef7b9645abf1922a7042df281cf688a58c72a31479e9a95dfd0bc07",
+        "22": "b0fdb3169edd75be1e22442272dc0c5607bd31f41142e5bea7b83f923645ed3b",
+        "38": "220ce89504dee6c0a48cc81822d413fe79c2b539356b98a89a24f58c3b700512",
+        "39": "5c18e406136513e203f0dd833f58ae19f2c3618ac15e13e0d389efbade443470"
+      },
+      "snapshot_unchanged_during_review": true,
+      "native_KNIME_or_JSONPath_execution": false,
+      "live_API_execution": false
+    },
+    "identifiers/PRESSURE_BOUNDARY_TEST_RESULT.json": {
+      "result": "PASS_CURRENT_SAVED_PRESSURE_LITERAL",
+      "outputs": {
+        "bare_caret": {
+          "pressure": ""
+        },
+        "unicode_minus": {
+          "pressure": "Source text mentions: 9.0×10−7 mm Hg"
+        },
+        "spaced": {
+          "pressure": "Source text mentions: 9.0 ×10^-7 mmHg"
+        },
+        "actual": {
+          "pressure": "Source text mentions: 9.0X10-7 mm Hg"
+        },
+        "ordinary": {
+          "pressure": "Source text mentions: 760 mmHg"
+        }
+      },
+      "bare_caret_no_partial_suffix": true,
+      "numeric_conversion": false,
+      "native_KNIME_execution": false
+    },
+    "research/CSV_WRITER_REFERENCE_TEST_RESULT.json": {
+      "status": "PASS",
+      "source_url": "https://raw.githubusercontent.com/knime-oss/knime-base/releases/STS/org.knime.base/src-deprecated/org/knime/base/node/io/csvwriter/CSVWriter.java",
+      "source_ref": "turn504254290view0",
+      "source_sha256_reconstructed_lf": "dcb3729ad41c7585c4183683ef5c2329bd3cce9a57085282b476bb366eae65ab",
+      "reference_methods_zero_based_lines": [
+        [
+          305,
+          351
+        ],
+        [
+          361,
+          392
+        ],
+        [
+          400,
+          435
+        ],
+        [
+          457,
+          460
+        ]
+      ],
+      "cases": 56,
+      "ALWAYS_exact_roundtrips": 28,
+      "ALWAYS_cases": 28,
+      "IF_NEEDED_multiline_no_comma_splits": 14,
+      "limits": [
+        "Extracted exact methods from current official releases/STS source with a minimal matching settings stub.",
+        "Not an installed KNIME 5.4 native writer execution; exact installed source revision not retrieved.",
+        "Tests nonmissing String cells only; native writer deliberately bypasses quoting for missing cells.",
+        "Source text reconstructed from all numbered web lines; not claimed byte-identical HTTP response."
+      ],
+      "results": [
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "plain",
+          "input_base64": "c29saWQ=",
+          "output_base64": "c29saWQK",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "lf_no_comma",
+          "input_base64": "YWxwaGEKYmV0YQ==",
+          "output_base64": "YWxwaGEKYmV0YQo=",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "crlf_no_comma",
+          "input_base64": "YWxwaGENCmJldGE=",
+          "output_base64": "YWxwaGENCmJldGEK",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "cr_no_comma",
+          "input_base64": "YWxwaGENYmV0YQ==",
+          "output_base64": "YWxwaGENYmV0YQo=",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "literal_quote_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQ==",
+          "output_base64": "YWxwaGEiYmV0YQo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "literal_quote_lf_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQpnYW1tYQ==",
+          "output_base64": "YWxwaGEiYmV0YQpnYW1tYQo=",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "literal_quote_crlf_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQ0KZ2FtbWE=",
+          "output_base64": "YWxwaGEiYmV0YQ0KZ2FtbWEK",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "json_lf_no_comma",
+          "input_base64": "ewogICJTdHJpbmdXaXRoTWFya3VwIiA6IFsgewogICAgIlN0cmluZyIgOiAiU29saWQiCiAgfSBdCn0=",
+          "output_base64": "ewogICJTdHJpbmdXaXRoTWFya3VwIiA6IFsgewogICAgIlN0cmluZyIgOiAiU29saWQiCiAgfSBdCn0K",
+          "roundtrip_exact": false,
+          "parsed_records": 5
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "json_crlf_no_comma",
+          "input_base64": "ew0KICAiU3RyaW5nV2l0aE1hcmt1cCIgOiBbIHsNCiAgICAiU3RyaW5nIiA6ICJTb2xpZCINCiAgfSBdDQp9",
+          "output_base64": "ew0KICAiU3RyaW5nV2l0aE1hcmt1cCIgOiBbIHsNCiAgICAiU3RyaW5nIiA6ICJTb2xpZCINCiAgfSBdDQp9Cg==",
+          "roundtrip_exact": false,
+          "parsed_records": 5
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "comma",
+          "input_base64": "YWxwaGEsYmV0YQ==",
+          "output_base64": "ImFscGhhLGJldGEiCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "comma_quote_lf",
+          "input_base64": "YWxwaGEsImJldGEiCmdhbW1h",
+          "output_base64": "ImFscGhhLCIiYmV0YSIiCmdhbW1hIgo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "empty",
+          "input_base64": "",
+          "output_base64": "IiIK",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "unicode_tab",
+          "input_base64": "zrEJzrI=",
+          "output_base64": "zrEJzrIK",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "LF",
+          "case": "leading_literal_quote_no_comma",
+          "input_base64": "ImFscGhhImJldGE=",
+          "output_base64": "ImFscGhhImJldGEK",
+          "roundtrip_exact": false,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "plain",
+          "input_base64": "c29saWQ=",
+          "output_base64": "c29saWQNCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "lf_no_comma",
+          "input_base64": "YWxwaGEKYmV0YQ==",
+          "output_base64": "YWxwaGEKYmV0YQ0K",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "crlf_no_comma",
+          "input_base64": "YWxwaGENCmJldGE=",
+          "output_base64": "YWxwaGENCmJldGENCg==",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "cr_no_comma",
+          "input_base64": "YWxwaGENYmV0YQ==",
+          "output_base64": "YWxwaGENYmV0YQ0K",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "literal_quote_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQ==",
+          "output_base64": "YWxwaGEiYmV0YQ0K",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "literal_quote_lf_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQpnYW1tYQ==",
+          "output_base64": "YWxwaGEiYmV0YQpnYW1tYQ0K",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "literal_quote_crlf_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQ0KZ2FtbWE=",
+          "output_base64": "YWxwaGEiYmV0YQ0KZ2FtbWENCg==",
+          "roundtrip_exact": false,
+          "parsed_records": 2
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "json_lf_no_comma",
+          "input_base64": "ewogICJTdHJpbmdXaXRoTWFya3VwIiA6IFsgewogICAgIlN0cmluZyIgOiAiU29saWQiCiAgfSBdCn0=",
+          "output_base64": "ewogICJTdHJpbmdXaXRoTWFya3VwIiA6IFsgewogICAgIlN0cmluZyIgOiAiU29saWQiCiAgfSBdCn0NCg==",
+          "roundtrip_exact": false,
+          "parsed_records": 5
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "json_crlf_no_comma",
+          "input_base64": "ew0KICAiU3RyaW5nV2l0aE1hcmt1cCIgOiBbIHsNCiAgICAiU3RyaW5nIiA6ICJTb2xpZCINCiAgfSBdDQp9",
+          "output_base64": "ew0KICAiU3RyaW5nV2l0aE1hcmt1cCIgOiBbIHsNCiAgICAiU3RyaW5nIiA6ICJTb2xpZCINCiAgfSBdDQp9DQo=",
+          "roundtrip_exact": false,
+          "parsed_records": 5
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "comma",
+          "input_base64": "YWxwaGEsYmV0YQ==",
+          "output_base64": "ImFscGhhLGJldGEiDQo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "comma_quote_lf",
+          "input_base64": "YWxwaGEsImJldGEiCmdhbW1h",
+          "output_base64": "ImFscGhhLCIiYmV0YSIiCmdhbW1hIg0K",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "empty",
+          "input_base64": "",
+          "output_base64": "IiINCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "unicode_tab",
+          "input_base64": "zrEJzrI=",
+          "output_base64": "zrEJzrINCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "IF_NEEDED",
+          "record_ending": "CRLF",
+          "case": "leading_literal_quote_no_comma",
+          "input_base64": "ImFscGhhImJldGE=",
+          "output_base64": "ImFscGhhImJldGENCg==",
+          "roundtrip_exact": false,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "plain",
+          "input_base64": "c29saWQ=",
+          "output_base64": "InNvbGlkIgo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "lf_no_comma",
+          "input_base64": "YWxwaGEKYmV0YQ==",
+          "output_base64": "ImFscGhhCmJldGEiCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "crlf_no_comma",
+          "input_base64": "YWxwaGENCmJldGE=",
+          "output_base64": "ImFscGhhDQpiZXRhIgo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "cr_no_comma",
+          "input_base64": "YWxwaGENYmV0YQ==",
+          "output_base64": "ImFscGhhDWJldGEiCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "literal_quote_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQ==",
+          "output_base64": "ImFscGhhIiJiZXRhIgo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "literal_quote_lf_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQpnYW1tYQ==",
+          "output_base64": "ImFscGhhIiJiZXRhCmdhbW1hIgo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "literal_quote_crlf_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQ0KZ2FtbWE=",
+          "output_base64": "ImFscGhhIiJiZXRhDQpnYW1tYSIK",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "json_lf_no_comma",
+          "input_base64": "ewogICJTdHJpbmdXaXRoTWFya3VwIiA6IFsgewogICAgIlN0cmluZyIgOiAiU29saWQiCiAgfSBdCn0=",
+          "output_base64": "InsKICAiIlN0cmluZ1dpdGhNYXJrdXAiIiA6IFsgewogICAgIiJTdHJpbmciIiA6ICIiU29saWQiIgogIH0gXQp9Igo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "json_crlf_no_comma",
+          "input_base64": "ew0KICAiU3RyaW5nV2l0aE1hcmt1cCIgOiBbIHsNCiAgICAiU3RyaW5nIiA6ICJTb2xpZCINCiAgfSBdDQp9",
+          "output_base64": "InsNCiAgIiJTdHJpbmdXaXRoTWFya3VwIiIgOiBbIHsNCiAgICAiIlN0cmluZyIiIDogIiJTb2xpZCIiDQogIH0gXQ0KfSIK",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "comma",
+          "input_base64": "YWxwaGEsYmV0YQ==",
+          "output_base64": "ImFscGhhLGJldGEiCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "comma_quote_lf",
+          "input_base64": "YWxwaGEsImJldGEiCmdhbW1h",
+          "output_base64": "ImFscGhhLCIiYmV0YSIiCmdhbW1hIgo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "empty",
+          "input_base64": "",
+          "output_base64": "IiIK",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "unicode_tab",
+          "input_base64": "zrEJzrI=",
+          "output_base64": "Is6xCc6yIgo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "LF",
+          "case": "leading_literal_quote_no_comma",
+          "input_base64": "ImFscGhhImJldGE=",
+          "output_base64": "IiIiYWxwaGEiImJldGEiCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "plain",
+          "input_base64": "c29saWQ=",
+          "output_base64": "InNvbGlkIg0K",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "lf_no_comma",
+          "input_base64": "YWxwaGEKYmV0YQ==",
+          "output_base64": "ImFscGhhCmJldGEiDQo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "crlf_no_comma",
+          "input_base64": "YWxwaGENCmJldGE=",
+          "output_base64": "ImFscGhhDQpiZXRhIg0K",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "cr_no_comma",
+          "input_base64": "YWxwaGENYmV0YQ==",
+          "output_base64": "ImFscGhhDWJldGEiDQo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "literal_quote_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQ==",
+          "output_base64": "ImFscGhhIiJiZXRhIg0K",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "literal_quote_lf_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQpnYW1tYQ==",
+          "output_base64": "ImFscGhhIiJiZXRhCmdhbW1hIg0K",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "literal_quote_crlf_no_comma",
+          "input_base64": "YWxwaGEiYmV0YQ0KZ2FtbWE=",
+          "output_base64": "ImFscGhhIiJiZXRhDQpnYW1tYSINCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "json_lf_no_comma",
+          "input_base64": "ewogICJTdHJpbmdXaXRoTWFya3VwIiA6IFsgewogICAgIlN0cmluZyIgOiAiU29saWQiCiAgfSBdCn0=",
+          "output_base64": "InsKICAiIlN0cmluZ1dpdGhNYXJrdXAiIiA6IFsgewogICAgIiJTdHJpbmciIiA6ICIiU29saWQiIgogIH0gXQp9Ig0K",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "json_crlf_no_comma",
+          "input_base64": "ew0KICAiU3RyaW5nV2l0aE1hcmt1cCIgOiBbIHsNCiAgICAiU3RyaW5nIiA6ICJTb2xpZCINCiAgfSBdDQp9",
+          "output_base64": "InsNCiAgIiJTdHJpbmdXaXRoTWFya3VwIiIgOiBbIHsNCiAgICAiIlN0cmluZyIiIDogIiJTb2xpZCIiDQogIH0gXQ0KfSINCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "comma",
+          "input_base64": "YWxwaGEsYmV0YQ==",
+          "output_base64": "ImFscGhhLGJldGEiDQo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "comma_quote_lf",
+          "input_base64": "YWxwaGEsImJldGEiCmdhbW1h",
+          "output_base64": "ImFscGhhLCIiYmV0YSIiCmdhbW1hIg0K",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "empty",
+          "input_base64": "",
+          "output_base64": "IiINCg==",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "unicode_tab",
+          "input_base64": "zrEJzrI=",
+          "output_base64": "Is6xCc6yIg0K",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        },
+        {
+          "mode": "ALWAYS",
+          "record_ending": "CRLF",
+          "case": "leading_literal_quote_no_comma",
+          "input_base64": "ImFscGhhImJldGE=",
+          "output_base64": "IiIiYWxwaGEiImJldGEiDQo=",
+          "roundtrip_exact": true,
+          "parsed_records": 1
+        }
+      ]
+    },
+    "audit/ACTUAL_RECOVERED_CSV_JAVA_ROUNDTRIP.json": {
+      "result": "PASS_ACTUAL_RECOVERED_86_RECORDS_THROUGH_OFFICIAL_ALWAYS_REFERENCE",
+      "logical_records_excluding_header": 86,
+      "fields_each": 53,
+      "cells_excluding_header": 4558,
+      "cells_including_header": 4611,
+      "all_cells_exact_roundtrip": true,
+      "original_native_header_order_preserved": true,
+      "public_53_header_names_verified": true,
+      "reference_CSV_bytes_equal_quote_repaired_deliverable": true,
+      "reference_csv_sha256": "7eb9fcfff5e6fd9d71fac2d98f78139e06b78e074728d23e61b48df6f577459a",
+      "original_source_sha256_reverified": "7b65dd3a0b5d9a2b87413a223d5a3533ef5529b8b1bdb655d72ada2ac49818cd",
+      "original_source_bytes_unchanged": true,
+      "embedded_CR_or_LF_cell_count": 238,
+      "embedded_CRLF_cell_count": 233,
+      "semantic_reclassification": false,
+      "derived_identifier_metadata_recomputed": false,
+      "native_dev3_reprocessing": false,
+      "official_source_sha256_reconstructed_lf": "dcb3729ad41c7585c4183683ef5c2329bd3cce9a57085282b476bb366eae65ab",
+      "reference_java_source_sha256": "0cef57799a70a919e0578233e6561f3f47d8dffc603d4ddc4a244a19433362ef",
+      "limits": [
+        "Replays exactofficial-sourcequote/newLinemethods withminimalmatchingSettingsstub,notinstalledKNIME5.4writerexecution.",
+        "RecoveredCSVcellsarestrings;emptycellsdo not preserveunknown nativeMissingCellvsEmptyStringtyping. Nativewriterbypassesquotingmissingcells.",
+        "Alloriginalfalseambiguity/otherderivedmetadataremain unchanged;newidentifierlogicmustbeverifiedbynewnativeworkflowrun."
+      ],
+      "native_header_order_matches_configured_inclusion_list": false,
+      "header_order_interpretation": "Recovered native CSV header is authoritative for column order; the configured inclusion list defines the53names but is not a physical-order promise."
+    }
+  },
+  "graphs": 35,
+  "native_nodes": 813,
+  "connections": 1042,
+  "new_factory_classes": [],
+  "additional_extensions": [],
+  "runtime_changed_files": [
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Collect literal citation identifier candidates (#8)/settings.xml",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Keep only primitive retained evidence and supplied scalar helpers (#6)/settings.xml",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Read exact PubChem names and EPA structured source fields (#5)/settings.xml",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Read first explicit DOI token without punctuation rewriting (#9)/settings.xml",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Read first explicitly labelled PMID (#10)/settings.xml",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Require one unambiguous explicit source-work identifier (#11)/settings.xml",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Retain exact pressure mentions without association inference (#22)/settings.xml",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/workflow.knime",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Write complete structured source observations (#14703)/settings.xml",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Write provider request outcomes without credentials (#14704)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+    "workflow.knime"
+  ],
+  "runtime_added_files": [
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Serialize every explicit DOI anchor as primitive JSON text (#38)/settings.xml",
+    "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Serialize every explicit PMID anchor as primitive JSON text (#39)/settings.xml"
+  ],
+  "native_execution_current_version": false,
+  "live_authenticated_CTX_test": false,
+  "remaining_limits": [
+    "Native KNIME dev.3 CSV export, new identifier-anchor helpers and pressure-fragment behavior require confirmation.",
+    "Authenticated EPA retrieval and native credential handling remain untested; supplied native run had EPA disabled.",
+    "Quote-only recovered CSV preserves all original derived metadata and is not dev.3 reprocessing.",
+    "Source-work grouping is not independent-experiment counting; training overlap remains unknown.",
+    "Minor PDF reference/paragraph continuations remain; no presentation change is included.",
+    "The exact recurring output-path message producer remains unconfirmed; validation is not disabled."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

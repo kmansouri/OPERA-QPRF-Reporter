@@ -1,0 +1,108 @@
+{
+  "result": "PASS_PRESENTATION_AND_REFERENCE_CHECKS",
+  "version": "4.4.0-dev.9",
+  "baseline": "4.4.0-dev.8",
+  "pagination_patch": {
+    "result": "PASS_PATCH_APPLIED",
+    "changed_files": [
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml"
+    ],
+    "neighbor_presentation": "One canonical regex after all scientific notice/form updates merges fixed neighbor titles with their first identity paragraph.",
+    "actual_production_expression_key": "86",
+    "production_characters_before": 6204,
+    "production_characters_after": 6346,
+    "pattern": "(?is)<h3\\b[^>]*>(Neighbor [1-5] \\| structural and evidential context)</h3>\\s*<p\\b([^>]*)>",
+    "replacement": "<p$2><strong>$1</strong>: ",
+    "domain_view": "66",
+    "domain_style_changes": {
+      "break-inside:auto": "break-inside:avoid",
+      "page-break-inside:auto": "page-break-inside:avoid"
+    },
+    "new_nodes": 0,
+    "new_views": 0,
+    "new_captures": 0,
+    "numeric_or_scientific_logic_changed": false,
+    "native_KNIME_executed": false,
+    "native_pagination_verified": false,
+    "tradeoff": "Keeping a table together can leave more whitespace before it. Combined tables longer than a page require normal renderer fallback and native checks."
+  },
+  "pagination_reference_tests": {
+    "result": "PASS",
+    "actual_saved_production_expression_reference_executed": true,
+    "prior_scientific_identity_notice_expression_reference_executed": true,
+    "all_14_models_online_offline_and_5_variants": 140,
+    "actual_VP_styled_HTML_neighbor_leads": 5,
+    "actual_five_PDF_identity_lead_fixtures": 25,
+    "total_reference_and_Java_regex_fixtures": 166,
+    "all_words_numbers_identifiers_notices_and_HTML_unchanged_except_lead_markup_and_separator": true,
+    "zero_neighbor_case_preserved": true,
+    "all_other_6002_entries_and_scripts_identical": true,
+    "native_layout_only_view66_two_style_values_changed": true,
+    "new_nodes_views_captures": 0,
+    "native_KNIME_executed": false,
+    "native_pdf_pagination_verified": false,
+    "scope": "Reference-executes actual saved notice and modified section expressions; independently verifies actual regex/replacement with Java. Native report pagination still requires the user run."
+  },
+  "cache_reference_checks": {
+    "result": "PASS_REFERENCE_AND_SERIALIZED_CONTRACT_CHECKS",
+    "workflow_read_only": "<build-workspace>/analysis/v440dev8/fixed/OPERA_QPRF_Reporter",
+    "existing_file_based_reference_tests": 14,
+    "actual_saved_decision_expression_fixtures": 84,
+    "actual_saved_empty_cache_url_fixtures": 84,
+    "native_KNIME_execution": false,
+    "HTTP_requests_made": 0,
+    "workflow_files_changed": 0,
+    "contract": {
+      "offline": "Entire lookup/cache components inactive; no cached online enrichment is read.",
+      "reuse": "Read eligible accepted cache records; fetch missing,expired or >5min-future records.",
+      "refresh": "Prior cache may be read for preservation, but every supported requested URL is fetched live.",
+      "bypass": "No cache read/write; supported requested URLs are fetched live.",
+      "source_date": "Original retrieval date; file modification time is not freshness evidence.",
+      "failed_refresh": "No silent stale response in current report; prior accepted disk entries retained by merge.",
+      "age_zero_negative": "Negative days clamp to0. Age0 normally expires prior records; same-instant or tolerated future timestamps may still match.",
+      "future_tolerance_ms": 300000,
+      "reuse_mtime": "May change because persistence rewrites the merged cache even with no newly accepted live rows."
+    },
+    "source_settings": {
+      "decision": "if(missing_to_empty($[\"qprf_cache_url\"]) = \"\", \"fetch\", if((missing_to_empty($[\"qprf_cache_url\"]) != \"\" and $$[\"qprf440_pc_cache_policy\"] = \"reuse\" and parse_float($[\"qprf_cache_epoch_ms\"]) <= parse_float($$[\"qprf440_pc_cache_now_ms\"]) + 300000 and parse_float($[\"qprf_cache_epoch_ms\"]) >= parse_float($$[\"qprf440_pc_cache_now_ms\"]) - max(0, $$[\"online_cache_max_age_days\"]) * 86400000), \"cache\", \"fetch\"))",
+      "offline_rules": [
+        "$${Sqprf_internet_mode}$$ = \"online\" => \"top\"",
+        "TRUE => \"bottom\""
+      ],
+      "read_gate": "(($${Sqprf440_pc_cache_policy}$$.equals(\"reuse\") || $${Sqprf440_pc_cache_policy}$$.equals(\"refresh\")) && new java.io.File($${Sqprf440_pc_cache_file}$$).isFile() && new java.io.File($${Sqprf440_pc_cache_file}$$).canRead() ? \"top\" : \"bottom\")",
+      "write_gate": "($${Sqprf440_pc_cache_policy}$$.equals(\"bypass\") ? \"bottom\" : \"top\")",
+      "response_selection": "if($[\"_qprf440_cache_use\"] = \"cache\", $[\"qprf_cache_body\"], missing_to_empty($[\"pc_response_body\"]))"
+    },
+    "limits": [
+      "Reference tests do not validate native Try/Catch I/O, native GUI overrides or HTTP/failure behavior.",
+      "A malformed ISO date can cause conservative whole-cache read fallback.",
+      "A cached payload rejected after JSON/identity checks is not automatically retried live; refresh/bypass/delete repairs it.",
+      "Native failure/expiry/refresh/bypass and custom-root/GUI cases remain to be executed."
+    ]
+  },
+  "cache_age_control_description_only_clarified": true,
+  "SMILES_copying_caption": "Copy SMILES/InChI from the linked source audit; identifiers in this table are wrapped for display.",
+  "SMILES_display_only_wrapping_complete": false,
+  "SMILES_remaining_dependency": "Native KNIME 5.4 String Format Manager export with wrapping Anywhere; exact serialized enum is unverified.",
+  "existing_formatter_and_raw_value_data_unchanged": true,
+  "input_contract_and_native_String_Input_restoration_preserved": true,
+  "protected_cache_and_scientific_asset_files_identical": 188,
+  "all_graphs_nodes_edges_root_variables_unchanged": true,
+  "graphs": 27,
+  "native_nodes": 553,
+  "connections": 714,
+  "new_views_nodes_captures": 0,
+  "current_native_KNIME_execution": false,
+  "native_pagination_confirmed": false,
+  "native_cache_mode_cases_confirmed_by_reference_checks": false,
+  "runtime_scope": "One142-character presentation wrapper added per model row; no new I/O, network requests, chemistry calculations or capture passes.",
+  "limits": [
+    "Native PDF reflow requires a run.",
+    "Keeping the domain table together can increase preceding whitespace.",
+    "Combined tables taller than a page require native renderer fallback.",
+    "Reference tests are not native GUI, HTTP, Try/Catch or PDF execution.",
+    "No universal PDF-viewer clipboard fidelity is claimed."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

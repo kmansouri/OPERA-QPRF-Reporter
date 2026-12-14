@@ -1366,5 +1366,6 @@
     14,
     62
   ],
-  "native_column_width_override_applied": false
+  "native_column_width_override_applied": false,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

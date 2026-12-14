@@ -1,0 +1,856 @@
+{
+  "result": "PASS_BOUNDED_EVIDENCE_SELECTION_AND_PRESENTATION_REFERENCE_CHECKS",
+  "version": "4.5.3",
+  "based_on": "4.5.2",
+  "tests": {
+    "selection/SELECTION_TEST_RESULT.json": {
+      "result": "PASS_BALANCED_SELECTION_ACTUAL_JAVA",
+      "cases": 29,
+      "rendered_entry_fixtures": 532,
+      "all_existing_model_maps": 14,
+      "small_caps_checked": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "membership_fixtures": 531,
+      "actual_saved_expression_nodes_compiled": [
+        5,
+        10,
+        12,
+        13,
+        25,
+        43,
+        51
+      ],
+      "closed_HTML_blocks_preserved_byte_exact": true,
+      "duplicate_IDs_introduced": false,
+      "offline_packet_stays_empty": true,
+      "model_maps_and_source_membership_unchanged": true,
+      "case_results": [
+        {
+          "case": "cat_mixed_cap1",
+          "selected": [
+            "cat_mixed_cap1_M0"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_mixed_cap2",
+          "selected": [
+            "cat_mixed_cap2_M0",
+            "cat_mixed_cap2_T0"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_mixed_cap5",
+          "selected": [
+            "cat_mixed_cap5_M0",
+            "cat_mixed_cap5_T0",
+            "cat_mixed_cap5_M1",
+            "cat_mixed_cap5_M2",
+            "cat_mixed_cap5_T1"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_mixed_cap10",
+          "selected": [
+            "cat_mixed_cap10_M0",
+            "cat_mixed_cap10_T0",
+            "cat_mixed_cap10_M1",
+            "cat_mixed_cap10_M2",
+            "cat_mixed_cap10_T1",
+            "cat_mixed_cap10_T2",
+            "cat_mixed_cap10_C0",
+            "cat_mixed_cap10_C1",
+            "cat_mixed_cap10_M3",
+            "cat_mixed_cap10_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_4",
+          "selected": [
+            "cat_fallback_4_M0",
+            "cat_fallback_4_M1",
+            "cat_fallback_4_M2",
+            "cat_fallback_4_M3",
+            "cat_fallback_4_M4",
+            "cat_fallback_4_M5",
+            "cat_fallback_4_M6",
+            "cat_fallback_4_M7",
+            "cat_fallback_4_M8",
+            "cat_fallback_4_M9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_5",
+          "selected": [
+            "cat_fallback_5_T0",
+            "cat_fallback_5_T1",
+            "cat_fallback_5_T2",
+            "cat_fallback_5_T3",
+            "cat_fallback_5_T4",
+            "cat_fallback_5_T5",
+            "cat_fallback_5_T6",
+            "cat_fallback_5_T7",
+            "cat_fallback_5_T8",
+            "cat_fallback_5_T9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_6",
+          "selected": [
+            "cat_fallback_6_C0",
+            "cat_fallback_6_C1",
+            "cat_fallback_6_C2",
+            "cat_fallback_6_C3",
+            "cat_fallback_6_C4",
+            "cat_fallback_6_C5",
+            "cat_fallback_6_C6",
+            "cat_fallback_6_C7",
+            "cat_fallback_6_C8",
+            "cat_fallback_6_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_7",
+          "selected": [
+            "cat_fallback_7_M0",
+            "cat_fallback_7_T0",
+            "cat_fallback_7_C0",
+            "cat_fallback_7_C1",
+            "cat_fallback_7_C2",
+            "cat_fallback_7_C3",
+            "cat_fallback_7_C4",
+            "cat_fallback_7_C5",
+            "cat_fallback_7_C6",
+            "cat_fallback_7_C7"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_8",
+          "selected": [
+            "cat_fallback_8_M0",
+            "cat_fallback_8_T0",
+            "cat_fallback_8_M1",
+            "cat_fallback_8_T1",
+            "cat_fallback_8_C0",
+            "cat_fallback_8_C1"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_9",
+          "selected": [],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_invalid_cap_empty",
+          "selected": [
+            "cat_invalid_cap_empty_M0",
+            "cat_invalid_cap_empty_T0",
+            "cat_invalid_cap_empty_M1",
+            "cat_invalid_cap_empty_M2",
+            "cat_invalid_cap_empty_T1",
+            "cat_invalid_cap_empty_T2",
+            "cat_invalid_cap_empty_C0",
+            "cat_invalid_cap_empty_C1",
+            "cat_invalid_cap_empty_M3",
+            "cat_invalid_cap_empty_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_invalid_cap_0",
+          "selected": [
+            "cat_invalid_cap_0_M0",
+            "cat_invalid_cap_0_T0",
+            "cat_invalid_cap_0_M1",
+            "cat_invalid_cap_0_M2",
+            "cat_invalid_cap_0_T1",
+            "cat_invalid_cap_0_T2",
+            "cat_invalid_cap_0_C0",
+            "cat_invalid_cap_0_C1",
+            "cat_invalid_cap_0_M3",
+            "cat_invalid_cap_0_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_invalid_cap_11",
+          "selected": [
+            "cat_invalid_cap_11_M0",
+            "cat_invalid_cap_11_T0",
+            "cat_invalid_cap_11_M1",
+            "cat_invalid_cap_11_M2",
+            "cat_invalid_cap_11_T1",
+            "cat_invalid_cap_11_T2",
+            "cat_invalid_cap_11_C0",
+            "cat_invalid_cap_11_C1",
+            "cat_invalid_cap_11_M3",
+            "cat_invalid_cap_11_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_invalid_cap_NaN",
+          "selected": [
+            "cat_invalid_cap_NaN_M0",
+            "cat_invalid_cap_NaN_T0",
+            "cat_invalid_cap_NaN_M1",
+            "cat_invalid_cap_NaN_M2",
+            "cat_invalid_cap_NaN_T1",
+            "cat_invalid_cap_NaN_T2",
+            "cat_invalid_cap_NaN_C0",
+            "cat_invalid_cap_NaN_C1",
+            "cat_invalid_cap_NaN_M3",
+            "cat_invalid_cap_NaN_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "vp_direct_late",
+          "selected": [
+            "vp_direct_late_P0",
+            "vp_direct_late_P1",
+            "vp_direct_late_P2",
+            "vp_direct_late_P3",
+            "vp_direct_late_P4",
+            "vp_direct_late_C0",
+            "vp_direct_late_C1",
+            "vp_direct_late_C2",
+            "vp_direct_late_C3",
+            "vp_direct_late_C4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_AOH",
+          "selected": [
+            "map_AOH_C0",
+            "map_AOH_C1",
+            "map_AOH_C2",
+            "map_AOH_C3",
+            "map_AOH_C4",
+            "map_AOH_C5",
+            "map_AOH_C6",
+            "map_AOH_C7",
+            "map_AOH_C8",
+            "map_AOH_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_BCF",
+          "selected": [
+            "map_BCF_C0",
+            "map_BCF_C1",
+            "map_BCF_C2",
+            "map_BCF_C3",
+            "map_BCF_C4",
+            "map_BCF_C5",
+            "map_BCF_C6",
+            "map_BCF_C7",
+            "map_BCF_C8",
+            "map_BCF_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_BioDeg",
+          "selected": [
+            "map_BioDeg_C0",
+            "map_BioDeg_C1",
+            "map_BioDeg_C2",
+            "map_BioDeg_C3",
+            "map_BioDeg_C4",
+            "map_BioDeg_C5",
+            "map_BioDeg_C6",
+            "map_BioDeg_C7",
+            "map_BioDeg_C8",
+            "map_BioDeg_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_BP",
+          "selected": [
+            "map_BP_P0",
+            "map_BP_P1",
+            "map_BP_P2",
+            "map_BP_C0",
+            "map_BP_C1",
+            "map_BP_C2",
+            "map_BP_C3",
+            "map_BP_C4",
+            "map_BP_C5",
+            "map_BP_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_HL",
+          "selected": [
+            "map_HL_P0",
+            "map_HL_P1",
+            "map_HL_P2",
+            "map_HL_C0",
+            "map_HL_C1",
+            "map_HL_C2",
+            "map_HL_C3",
+            "map_HL_C4",
+            "map_HL_C5",
+            "map_HL_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_KM",
+          "selected": [
+            "map_KM_C0",
+            "map_KM_C1",
+            "map_KM_C2",
+            "map_KM_C3",
+            "map_KM_C4",
+            "map_KM_C5",
+            "map_KM_C6",
+            "map_KM_C7",
+            "map_KM_C8",
+            "map_KM_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_KOA",
+          "selected": [
+            "map_KOA_C0",
+            "map_KOA_C1",
+            "map_KOA_C2",
+            "map_KOA_C3",
+            "map_KOA_C4",
+            "map_KOA_C5",
+            "map_KOA_C6",
+            "map_KOA_C7",
+            "map_KOA_C8",
+            "map_KOA_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_Koc",
+          "selected": [
+            "map_Koc_C0",
+            "map_Koc_C1",
+            "map_Koc_C2",
+            "map_Koc_C3",
+            "map_Koc_C4",
+            "map_Koc_C5",
+            "map_Koc_C6",
+            "map_Koc_C7",
+            "map_Koc_C8",
+            "map_Koc_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_LogP",
+          "selected": [
+            "map_LogP_P0",
+            "map_LogP_P1",
+            "map_LogP_P2",
+            "map_LogP_C0",
+            "map_LogP_C1",
+            "map_LogP_C2",
+            "map_LogP_C3",
+            "map_LogP_C4",
+            "map_LogP_C5",
+            "map_LogP_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_MP",
+          "selected": [
+            "map_MP_P0",
+            "map_MP_P1",
+            "map_MP_P2",
+            "map_MP_C0",
+            "map_MP_C1",
+            "map_MP_C2",
+            "map_MP_C3",
+            "map_MP_C4",
+            "map_MP_C5",
+            "map_MP_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_ReadyBiodeg",
+          "selected": [
+            "map_ReadyBiodeg_C0",
+            "map_ReadyBiodeg_C1",
+            "map_ReadyBiodeg_C2",
+            "map_ReadyBiodeg_C3",
+            "map_ReadyBiodeg_C4",
+            "map_ReadyBiodeg_C5",
+            "map_ReadyBiodeg_C6",
+            "map_ReadyBiodeg_C7",
+            "map_ReadyBiodeg_C8",
+            "map_ReadyBiodeg_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_VP",
+          "selected": [
+            "map_VP_P0",
+            "map_VP_P1",
+            "map_VP_P2",
+            "map_VP_C0",
+            "map_VP_C1",
+            "map_VP_C2",
+            "map_VP_C3",
+            "map_VP_C4",
+            "map_VP_C5",
+            "map_VP_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_WS",
+          "selected": [
+            "map_WS_P0",
+            "map_WS_P1",
+            "map_WS_P2",
+            "map_WS_C0",
+            "map_WS_C1",
+            "map_WS_C2",
+            "map_WS_C3",
+            "map_WS_C4",
+            "map_WS_C5",
+            "map_WS_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_CATMoS",
+          "selected": [
+            "map_CATMoS_M0",
+            "map_CATMoS_T0",
+            "map_CATMoS_M1",
+            "map_CATMoS_M2",
+            "map_CATMoS_T1",
+            "map_CATMoS_T2",
+            "map_CATMoS_C0",
+            "map_CATMoS_C1",
+            "map_CATMoS_M3",
+            "map_CATMoS_T3"
+          ],
+          "status": "PASS"
+        }
+      ],
+      "native_KNIME_execution": false,
+      "scope": "Actual saved Java expression and serialized selection-contract tests.\n\nAuthoring checks only: no installed KNIME, CEF, HTTP or performance benchmark."
+    },
+    "content/CLARIFIER_TEST_RESULT.json": {
+      "result": "PASS",
+      "synthetic_cases": 34,
+      "real_aspirin_rows_checked": 57,
+      "actual_saved_native_expression_nodes": [
+        13,
+        20
+      ],
+      "raw_source_strings_and_JSON_unchanged": true,
+      "tiny_scientific_tokens_preserved_without_parsing": true,
+      "dimensionless_LogP_pKa_no_missingunit_warning": true,
+      "basic_negated_extrapolation_not_upgraded": true,
+      "changed_settings_files": 2,
+      "changed_expression_strings": 3,
+      "no_graph_schema_network_or_RDKit_change": true,
+      "real_numeric_display_changes": [
+        {
+          "index": 11,
+          "old_display": "[140] °C",
+          "new_display": "140 °C"
+        },
+        {
+          "index": 23,
+          "old_display": "[10] mg/mL",
+          "new_display": "10 mg/mL"
+        },
+        {
+          "index": 38,
+          "old_display": "[1.18]",
+          "new_display": "1.18"
+        },
+        {
+          "index": 55,
+          "old_display": "[1270,1315,1309,1309]",
+          "new_display": "[1270,1315,1309,1309]"
+        }
+      ],
+      "scope": "Actual serialized native Expression scripts independently reference-parsed/evaluated. Not nativeKNIMEexecution or source-study appraisal. Text-cue qualifiers do not provide exhaustive freeform language interpretation.",
+      "diff": [
+        {
+          "node": 13,
+          "changed_keys": [
+            "/model/additionalExpressions/0/script"
+          ]
+        },
+        {
+          "node": 20,
+          "changed_keys": [
+            "/model/additionalExpressions/2/script",
+            "/model/additionalExpressions/5/script"
+          ]
+        }
+      ],
+      "cases": [
+        {
+          "case": "singleton_BP_no_unit",
+          "display": "178",
+          "basis": "unclear",
+          "qualifiers": "Source unit was not supplied; no unit is inferred. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "singleton_MP_explicit_C",
+          "display": "140 °C",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "singleton_zero_preserved",
+          "display": "0 °C",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "singleton_negative_zero_preserved",
+          "display": "-0.0 °C",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "tiny_VP_never_zero",
+          "display": "1e-400 mmHg",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "scientific_token_precision_preserved",
+          "display": "1.2300E-007 Pa",
+          "basis": "unclear",
+          "qualifiers": "",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "negative_LogP_dimensionless",
+          "display": "-0.07",
+          "basis": "unclear",
+          "qualifiers": "",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "pKa_dimensionless_number",
+          "display": "14",
+          "basis": "unclear",
+          "qualifiers": "Dissociation annotations may describe different ionization equilibria, forms or conditions; do not treat them as one universal pKa. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "multi_numeric_array_not_singleton",
+          "display": "[178,180] °C",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "coexisting_Number_and_text_embedded_unit",
+          "display": "1 mg/L",
+          "basis": "unclear",
+          "qualifiers": "",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "coexisting_Number_and_text_temperature_unit",
+          "display": "352 °F at760mmHg (sublimes)",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; Source describes sublimation; agreement with the exported BP does not validate a normal boiling point. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "coexisting_Number_and_bare_numeric_text",
+          "display": "1",
+          "basis": "unclear",
+          "qualifiers": "Source unit was not supplied; no unit is inferred. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "coexisting_Number_and_pressure_unit_text",
+          "display": "0.01 [mmHg]",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "bare_numeric_range_String_no_unit",
+          "display": "235-237",
+          "basis": "unclear",
+          "qualifiers": "Source unit was not supplied; no unit is inferred. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "bare_numeric_range_en_dash_no_unit",
+          "display": "235 – 237",
+          "basis": "unclear",
+          "qualifiers": "Source unit was not supplied; no unit is inferred. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "bare_numeric_to_range_no_unit",
+          "display": "235 to 237",
+          "basis": "unclear",
+          "qualifiers": "Source unit was not supplied; no unit is inferred. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "bare_negative_numeric_String_no_unit",
+          "display": "-20",
+          "basis": "unclear",
+          "qualifiers": "Source unit was not supplied; no unit is inferred. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "censored_numeric_String_no_unit",
+          "display": "<0.0001",
+          "basis": "unclear",
+          "qualifiers": "Inequality/censoring wording retained; Source unit was not supplied; no unit is inferred. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "text_numeric_with_C_not_missingunit",
+          "display": "178 °C (sublimes)",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; Source describes sublimation; agreement with the exported BP does not validate a normal boiling point. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "text_numeric_with_F_pressure_not_missingunit",
+          "display": "352 °F at760mmHg (sublimes)",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; Source describes sublimation; agreement with the exported BP does not validate a normal boiling point. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "text_numeric_with_pressureunit_not_missingunit",
+          "display": "0.00000001 [mmHg]",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "text_solubility_unit_not_missingunit",
+          "display": "21.6 mg/mL at25°C",
+          "basis": "unclear",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "text_LogP_dimensionless",
+          "display": "-0.07",
+          "basis": "unclear",
+          "qualifiers": "",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "text_pKa_range_no_unitwarn",
+          "display": "0.7-14",
+          "basis": "unclear",
+          "qualifiers": "Dissociation annotations may describe different ionization equilibria, forms or conditions; do not treat them as one universal pKa. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "pKa_form_context",
+          "display": "pKa=0.7 (caffeine cation)",
+          "basis": "unclear",
+          "qualifiers": "Dissociation annotations may describe different ionization equilibria, forms or conditions; do not treat them as one universal pKa. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "extrapolated_no_other_calc_cue",
+          "display": "9.0X10-7 mmHg at25°C /Extrapolated/",
+          "basis": "estimated/computed",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "extrapolation_noun",
+          "display": "The value comes from extrapolation.",
+          "basis": "estimated/computed",
+          "qualifiers": "",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "measured_and_extrapolated_mixed",
+          "display": "Measured at elevated temperature and extrapolated to25°C.",
+          "basis": "mixed",
+          "qualifiers": "Conditions or units occur in source text; ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "not_extrapolated_not_upgrade",
+          "display": "Not extrapolated.",
+          "basis": "unclear",
+          "qualifiers": "",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "measured_not_extrapolated",
+          "display": "Measured, not extrapolated.",
+          "basis": "reported observation",
+          "qualifiers": "",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "other_computed_still_estimated_when_not_extrapolated",
+          "display": "Calculated from a model, not extrapolated.",
+          "basis": "estimated/computed",
+          "qualifiers": "",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "empty_values_no_evidence",
+          "display": "",
+          "basis": "unclear",
+          "qualifiers": "",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "unit_required_Henry_numeric",
+          "display": "0.004",
+          "basis": "unclear",
+          "qualifiers": "Source unit was not supplied; no unit is inferred. ",
+          "raw_fields_unchanged": true
+        },
+        {
+          "case": "unit_required_Solubility_numeric",
+          "display": "2.17",
+          "basis": "unclear",
+          "qualifiers": "Source unit was not supplied; no unit is inferred. ",
+          "raw_fields_unchanged": true
+        }
+      ],
+      "applied_workcopy_verification": [
+        {
+          "parser_node": 13,
+          "applied_workcopy_byte_identical_to_tested_fixture": true,
+          "sha256": "807e219e1b63d60eb1f4a83c41ae271537fa272727b1449f65555a8466b2faa7"
+        },
+        {
+          "parser_node": 20,
+          "applied_workcopy_byte_identical_to_tested_fixture": true,
+          "sha256": "2fac73fcd624496fa6f280258445758646de9bf1e63bd06cedf4f0fd002d1db5"
+        }
+      ],
+      "Number_and_StringWithMarkup_coexistence_no_false_missingunit": true
+    },
+    "render/RENDER_TEST_RESULT.json": {
+      "result": "PASS_RENDER_REFERENCE_TESTS",
+      "scope": "Actual current saved Java expressions, nullable-input fixtures and parsed HTML; not native KNIME/CEF or service execution.",
+      "changed_node_ids": [
+        10,
+        27,
+        43,
+        44
+      ],
+      "fixture_count": 21,
+      "saved_expressions_compiled": 4,
+      "entry_boundaries_intact": true,
+      "source_IDs_unchanged": true,
+      "all_nullable_settings_true": true,
+      "selected_only_warning_notes_once": true,
+      "unit_missing_inline_label": true,
+      "safe_HTTPS_anchors_and_HTTP_plaintext": true,
+      "special_characters_preserved": true,
+      "citation_complete": true,
+      "linked_license_excerpt_max_characters": 160,
+      "no_usable_terms_URL_full_note_preserved": true,
+      "per_entry_dates_delivery_removed": true,
+      "common_catalogue_scope_explicit": true,
+      "offline_outputs_empty": true,
+      "category_wrapper_present": true,
+      "native_execution_claim": false
+    }
+  },
+  "independent_runtime_review": {
+    "result": "PASS_INDEPENDENT_RUNTIME_REVIEW",
+    "changed_existing_runtime_files": [
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Disclose evidence row selection cap (#13)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Publish identical target-common sources for combined reports (#44)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Publish model-specific qualified evidence without changing OPERA values (#43)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Render attributed source and license provenance (#27)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Render one closed source-qualified evidence entry (#10)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/workflow.knime",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Target online annotation evidence (#14510)/Parse PubChem annotation records (#73)/Classify explicitly qualified text conservatively (#20)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Target online annotation evidence (#14510)/Parse PubChem annotation records (#73)/Retain original evidence text without numeric inference (#13)/settings.xml"
+    ],
+    "added_runtime_files": [
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Prioritize endpoint evidence and balance CATMoS source contexts (#51)/settings.xml"
+    ],
+    "graphs": 33,
+    "native_nodes": 718,
+    "connections": 928,
+    "source_ID_cap_and_membership_nodes_byte_unchanged": true,
+    "qualifier_GroupBy_First_preserved": true,
+    "primitive_parser_output_contract_preserved": true,
+    "whole_entry_priority_and_CAP_fixtures": 16,
+    "adversarial_saved_renderer_fixtures": 5,
+    "actual_Java_backed_expressions_compiled": 6,
+    "literal_source_HTML_replacement_safety": true,
+    "selected_only_once_per_block_caveats": true,
+    "full_citation_and_unlinked_terms_preserved": true,
+    "shared_catalogue_scope_label_present": true,
+    "offline_render_outputs_empty": true,
+    "workflow_edited_by_audit": false,
+    "native_execution": false,
+    "limits": [
+      "Compiled expressions use a lightweight authoring harness; this is not native KNIME node execution.",
+      "Native pagination, actual report contents and timings for v4.5.3 require user-run confirmation."
+    ]
+  },
+  "graphs": 33,
+  "native_community_nodes": 718,
+  "connections": 928,
+  "unchanged_QMRFs": 14,
+  "unchanged_CSV_assets": 25,
+  "unchanged_input_component_files": 20,
+  "runtime_scope": "Two annotation parser expressions, compact formatter expressions and one native String Manipulation node before the existing cap.",
+  "new_factory_classes": [],
+  "new_HTTP_requests": 0,
+  "new_report_capture_passes": 0,
+  "new_molecular_calculations_or_LLM": false,
+  "cache_transport_GUI_CLI_and_original_scientific_report_algorithms_unchanged": true,
+  "offline_annotation_branch_remains_inactive": true,
+  "native_execution_current_version": false,
+  "remaining_limits": [
+    "Native KNIME 5.4 execution and native HTML/PDF pagination of this version remain to be confirmed.",
+    "Reference fixtures compile/evaluate the saved expressions and check contracts; they do not execute KNIME node models or CEF.",
+    "No current native timing benchmark is claimed. Selection adds one local text node and no network request or molecular calculation.",
+    "Source annotations remain attributed contextual evidence, not automatically established measurements or validation.",
+    "The shared chemical-level source catalogue intentionally covers all models processed for that chemical."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

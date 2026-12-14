@@ -83,5 +83,6 @@
   "new_network_calls": 0,
   "new_molecular_calculations": 0,
   "new_report_captures": 0,
-  "native_KNIME_executed": false
+  "native_KNIME_executed": false,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

@@ -1376,5 +1376,6 @@
   "residual_table_title": "Native TableView269 view.title, with only table view kept together.",
   "removed_broad_keep": "Existing row/column containing TextView129 preamble plus TableView269.",
   "figure_commentary_title": "Strong title and line break within first Values paragraph, no standaloneh3.",
-  "diagnostic_metanode": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)"
+  "diagnostic_metanode": "12_Assessment_and_evidence_figures (#10012)/Staged neighbor checks (#13470)",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

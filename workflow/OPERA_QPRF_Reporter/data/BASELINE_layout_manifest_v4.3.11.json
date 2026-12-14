@@ -1352,5 +1352,6 @@
   "combined_report_update": "COMBINED_REPORT_UPDATE_v4.3.8.json",
   "layout_scope": "Existing views, tables, charts, figures, node positions and capture sequencing retained. Source-qualified definitions and case-specific prose replace generic AD/confidence wording; native pagination pending.",
   "compact_processing_update": "COMPACT_PROCESSING_UPDATE_v4.3.10.json",
-  "AD_confidence_interpretation": "AD_CONFIDENCE_INTERPRETATION_v4.3.11.json"
+  "AD_confidence_interpretation": "AD_CONFIDENCE_INTERPRETATION_v4.3.11.json",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

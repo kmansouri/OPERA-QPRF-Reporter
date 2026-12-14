@@ -1387,5 +1387,6 @@
     "Synthetic guidance-pattern fixtures do not recreate the unavailable original OPERA input rows.",
     "Internal A4 previews are readability approximations, not native PDF pagination checks.",
     "The exact new build needs real separate/combined PDF/HTML and timing review before publication."
-  ]
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }

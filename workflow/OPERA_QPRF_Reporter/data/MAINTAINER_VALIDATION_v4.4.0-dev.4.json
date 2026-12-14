@@ -1,0 +1,65 @@
+{
+  "reporter_version": "4.4.0-dev.4",
+  "kind": "User-supplied KNIME GUI cached online outputs; not assistant-run KNIME.",
+  "models": [
+    "BP",
+    "CATMoS",
+    "LogP",
+    "MP",
+    "VP"
+  ],
+  "input_rows": 1,
+  "mode": "online/separate/cached",
+  "PDFs": 5,
+  "pages": 100,
+  "cache_reuse_verified_for_supplied_case": true,
+  "original_retrieval_dates_retained": true,
+  "shared_lookup_seconds": 4.046,
+  "prior_fresh_lookup_seconds": 40.111,
+  "GET_batch_ms": 0,
+  "cache_reader_ms": 17,
+  "Expression6002_seconds": 11.63,
+  "prior_Expression6002_seconds": 6.735,
+  "VP_HTML_native_styled_tables_compared": 11,
+  "content_review": "Five endpoint summaries,21exact-pair errors and25neighborproperty/difference packets unchanged; sourceCIDs andfullAPIlinks correct.",
+  "remaining_presentation_notes": [
+    "LogPlegendaftertablepagebreak",
+    "Oneorphanedneighborheading"
+  ],
+  "review_scope": "100pages as renderedoverviews; selectedfullresolutionpagesand allfive mainfigures; DOM/contentchecks fortwoVPHTMLs, not browserrendering.",
+  "not_verified": [
+    "Refresh/expiry/bypass/failure native paths",
+    "CurrentGUIcontrols",
+    "Currentnativepagination",
+    "CLIandcombinedexecution",
+    "Othermodelnativecoverage"
+  ],
+  "files": [
+    {
+      "model": "LogP",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_LogP(20261123-184501).pdf",
+      "sha256": "814314af278ee568deff7218a8889aa064bdbdfc7e13449ebbd3d7522a7eec85"
+    },
+    {
+      "model": "CATMoS",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_CATMoS(20261123-184501).pdf",
+      "sha256": "0b9f15b1952e79fd2cf8436551b726b6de698444ddd49e1a63f95ae8c30a356d"
+    },
+    {
+      "model": "BP",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_BP(20261123-184502).pdf",
+      "sha256": "54da5517a9507bbb89ad001c22510a116c92327bff08b3f2eb5c0c81b9cdeb03"
+    },
+    {
+      "model": "MP",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_MP(20261123-184501).pdf",
+      "sha256": "38be346ef069d2f927213ab35e850197708e0eb86ae1ac3ff71219e41fa50fbd"
+    },
+    {
+      "model": "VP",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_VP(20261123-184459).pdf",
+      "sha256": "a5a7693c468dee14a14c38526c7d67939a08a3e438f905f74510fc173541c555"
+    }
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

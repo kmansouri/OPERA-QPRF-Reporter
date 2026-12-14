@@ -936,5 +936,6 @@
   "no_graph_or_factory_changes": true,
   "original_OPERA_values_preserved_in_reviewed_fixtures": true,
   "report_derived_sensitivity_policy_changed": true,
-  "native_import_execution_and_PDF_pagination_pending": true
+  "native_import_execution_and_PDF_pagination_pending": true,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
 }
