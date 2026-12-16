@@ -1,0 +1,9 @@
+request_sha256	record_id	field	status	value	document_id	locator	quote
+d8906ebf8d825b23374b7c94f2fb6a52bf9e29ff3dbf3dea96bb1f0a45944fa4	source_row_1.LogP.neighbor_4	material	missing				
+d8906ebf8d825b23374b7c94f2fb6a52bf9e29ff3dbf3dea96bb1f0a45944fa4	source_row_1.LogP.neighbor_4	measurement_method	missing				
+d8906ebf8d825b23374b7c94f2fb6a52bf9e29ff3dbf3dea96bb1f0a45944fa4	source_row_1.LogP.neighbor_4	temperature	missing				
+d8906ebf8d825b23374b7c94f2fb6a52bf9e29ff3dbf3dea96bb1f0a45944fa4	source_row_1.LogP.neighbor_4	reported_value	supported	-0.78	qprf_dev10_09e28e9cbcb92a94	p. 7, section 4, nearest-neighbor evidence table, LogP rank 4, CAS 83-67-0, Observation column	-0.78
+d8906ebf8d825b23374b7c94f2fb6a52bf9e29ff3dbf3dea96bb1f0a45944fa4	source_row_1.LogP.neighbor_5	material	missing				
+d8906ebf8d825b23374b7c94f2fb6a52bf9e29ff3dbf3dea96bb1f0a45944fa4	source_row_1.LogP.neighbor_5	measurement_method	missing				
+d8906ebf8d825b23374b7c94f2fb6a52bf9e29ff3dbf3dea96bb1f0a45944fa4	source_row_1.LogP.neighbor_5	temperature	missing				
+d8906ebf8d825b23374b7c94f2fb6a52bf9e29ff3dbf3dea96bb1f0a45944fa4	source_row_1.LogP.neighbor_5	reported_value	supported	-0.22	qprf_dev10_09e28e9cbcb92a94	p. 7, section 4, nearest-neighbor evidence table, LogP rank 5, CAS 611-59-6, Observation column	-0.22

@@ -10,7 +10,7 @@ import tempfile
 import xml.etree.ElementTree as ET
 import zipfile
 
-NAME = "QPRF_AI_Document_Investigation_Pilot_KNIME54_v0.1.0"
+NAME = "QPRF_AI_Document_Investigation_Pilot_KNIME54_v0.2.0"
 PACKAGE = "org.opera.qprf.investigation"
 NS = "{http://www.knime.org/2008/09/XMLConfig}"
 ET.register_namespace("", NS[1:-1])
@@ -61,12 +61,14 @@ String excerpts = getFlowVariable("excerpts_tsv", "");
 String output = getFlowVariable("output_file", "");
 try {
     String[] args;
-    if ("prepare".equals(mode)) {
+    if ("project-core".equals(mode)) {
+        args = new String[] {"project-core", finding, getFlowVariable("core_finding_id", ""), output};
+    } else if ("prepare".equals(mode)) {
         args = new String[] {"prepare", finding, excerpts, output};
     } else if ("validate".equals(mode)) {
         args = new String[] {"validate", finding, excerpts, getFlowVariable("response_tsv", ""), output};
     } else {
-        throw new IllegalArgumentException("Choose prepare or validate.");
+        throw new IllegalArgumentException("Choose project-core, prepare or validate.");
     }
     out_status = org.opera.qprf.investigation.DocumentInvestigation.run(args);
 } catch (Exception ex) {
@@ -109,15 +111,15 @@ def build(baseline, source, target, javac):
     conns.append(connection)
     variables=part(workflow, "workflow_variables")
     prototype=copy.deepcopy(variables[0]); empty(variables)
-    for i,(name,val) in enumerate([("operation","prepare"),("finding_tsv",""),("excerpts_tsv",""),("response_tsv",""),("output_file","")]):
+    for i,(name,val) in enumerate([("operation","prepare"),("finding_tsv",""),("core_finding_id",""),("excerpts_tsv",""),("response_tsv",""),("output_file","")]):
         item=copy.deepcopy(prototype); item.set("key", "Var_"+str(i))
         set_value(item,"name",name); set_value(item,"value",val); variables.append(item)
     empty(part(workflow,"annotations"))
     set_value(workflow, "state", "IDLE"); set_value(workflow,"name",NAME)
-    set_value(workflow,"customDescription","Prepare an offline request from explicitly selected excerpts, or validate a supplied response. Configure absolute paths in workflow variables.")
+    set_value(workflow,"customDescription","Select one exported Core finding by its stable ID, prepare an offline request, or validate a supplied response. Configure absolute paths in workflow variables.")
     table = ET.parse(baseline / "n10016/n455/settings.xml").getroot()
     snippet = ET.parse(baseline / "n10015/n47100/settings.xml").getroot()
-    for node,label in [(table,"One investigation"),(snippet,"Prepare request or validate response")]:
+    for node,label in [(table,"One investigation"),(snippet,"Select finding, prepare request or validate response")]:
         annotation=part(node,"nodeAnnotation")
         set_value(annotation,"text",label)
         set_value(node,"customDescription",label)
@@ -136,7 +138,19 @@ def build(baseline, source, target, javac):
     data=source.read_bytes()
     jar=adapter_jar(data.decode("utf-8-sig"),javac)
     files={"workflow.knime":xml(workflow),"n1/settings.xml":xml(table),"n2/settings.xml":xml(snippet),"data/investigation.jar":jar}
-    manifest={"edition":"AI","name":NAME,"core_revision":"4b65f5a02aaa1bb9716a5b72ee9285c6c63746f3","ai_baseline_revision":"4e8f2689d290723a8c06c130e0379b808c009515","ai_baseline_workflow":"4.7.0-dev.10","canonical_java_sha256":digest(data),"files":{k:digest(v) for k,v in sorted(files.items())}}
+    manifest={
+        "edition": "AI",
+        "name": NAME,
+        "core_baseline_revision": "4b65f5a02aaa1bb9716a5b72ee9285c6c63746f3",
+        "ai_baseline_revision": "4e8f2689d290723a8c06c130e0379b808c009515",
+        "ai_baseline_workflow": "4.7.0-dev.10",
+        "tested_core_workflow": "4.7.0-core.2",
+        "tested_core_source_revision": "da6f93a5dee39876d72b6c9058117f855665a21b",
+        "tested_core_archive_sha256": "1866513cef47d5f748a3388d81ba4eb0f0bb553d581d8fec8390fa290a4fd690",
+        "core_finding_schema": "qprf.selected_findings.1",
+        "canonical_java_sha256": digest(data),
+        "files": {k:digest(v) for k,v in sorted(files.items())},
+    }
     files["data/manifest.json"]=(json.dumps(manifest, indent=2)+"\n").encode()
     container=archive_bytes({NAME+"/"+k:v for k,v in files.items()})
     target.parent.mkdir(parents=True,exist_ok=True)

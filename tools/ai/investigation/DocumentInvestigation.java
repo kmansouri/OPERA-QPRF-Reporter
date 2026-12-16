@@ -27,7 +27,7 @@ public class DocumentInvestigation {
         """.strip();
 
     record Excerpt(String record, String document, String locator, List<String> fields, String text) {}
-    record Case(String id, String finding, Map<String,String> records, List<Excerpt> excerpts) {}
+    record Case(String id, String finding, Map<String,String> records, List<Excerpt> excerpts, CoreSelection core) {}
     record Request(String hash, String json) {}
 
     static void check(boolean condition, String message) {
@@ -70,7 +70,17 @@ public class DocumentInvestigation {
     static Case readCase(Path findingFile, Path selectionFile) throws IOException {
         var records = new LinkedHashMap<String,String>();
         String findingId = null, findingText = null;
-        for (var row : rows(findingFile, FINDING, 8)) {
+        boolean legacy;
+        try (var reader = Files.newBufferedReader(findingFile, StandardCharsets.UTF_8)) { legacy = header(reader).equals(FINDING); }
+        CoreSelection core = null;
+        List<List<String>> findingRows;
+        if (legacy) findingRows = rows(findingFile, FINDING, 8);
+        else {
+            core = selectCore(findingFile,null);
+            findingRows = new ArrayList<>();
+            for (var row : core.data()) findingRows.add(List.of(row.get("finding_id"),row.get("record_id"),row.get("record_label"),row.get("finding_text")));
+        }
+        for (var row : findingRows) {
             String identifier = id(row.get(0)), text = bounded(row.get(3), 1600, "finding");
             if (findingId == null) { findingId = identifier; findingText = text; }
             check(findingId.equals(identifier) && findingText.equals(text), "Only one finding per request.");
@@ -89,7 +99,173 @@ public class DocumentInvestigation {
             check(!excerpts.contains(excerpt), "Duplicate selected excerpt.");
             excerpts.add(excerpt);
         }
-        return new Case(findingId, findingText, records, excerpts);
+        return new Case(findingId, findingText, records, excerpts, core);
+    }
+
+    static final List<String> CORE_FIELDS = List.of("finding_id", "record_id", "record_label", "finding_text",
+        "source_row", "endpoint", "trigger", "record_order", "record_role", "neighbor_rank", "casrn", "dtxsid",
+        "observed_value", "stored_value", "largest_error_rank", "comparison_direction", "observed_difference", "stored_difference");
+    static final List<String> SHARED_CORE_FIELDS = List.of("finding_id","finding_text","source_row","endpoint","trigger",
+        "largest_error_rank","comparison_direction","observed_difference","stored_difference");
+
+    // Handle plain TSV and field-level quoting from KNIME's delimited writer.
+    static List<String> coreCells(String line) {
+        check(line.length() <= 32768, "Oversized Core export row.");
+        List<String> cells = new ArrayList<>();
+        int i = 0;
+        while (i <= line.length()) {
+            String value;
+            if (i < line.length() && line.charAt(i) == '"') {
+                var cell = new StringBuilder();
+                boolean closed = false;
+                for (i++; i < line.length(); i++) {
+                    char c = line.charAt(i);
+                    if (c != '"') cell.append(c);
+                    else if (i + 1 < line.length() && line.charAt(i+1) == '"') { cell.append('"'); i++; }
+                    else { i++; closed = true; break; }
+                }
+                check(closed && (i == line.length() || line.charAt(i) == '\t'), "Invalid quoted Core export cell.");
+                value = cell.toString();
+            } else {
+                int end = line.indexOf('\t', i);
+                if (end < 0) end = line.length();
+                value = line.substring(i, end);
+                i = end;
+            }
+            check(value.codePoints().noneMatch(c -> Character.isISOControl(c) || c == 0x2028 || c == 0x2029),
+                "Core export contains an unsupported control character.");
+            cells.add(value);
+            if (i == line.length()) break;
+            i++;
+        }
+        return cells;
+    }
+
+    static String header(java.io.BufferedReader reader) throws IOException {
+        String line = reader.readLine();
+        check(line != null, "Empty finding file.");
+        return line.startsWith("\uFEFF") ? line.substring(1) : line;
+    }
+
+    record CoreSelection(List<Map<String,String>> data) {
+        String tsv() {
+            var result = new StringBuilder(String.join("\t", CORE_FIELDS)).append('\n');
+            for (var row : data) {
+                List<String> cells = new ArrayList<>();
+                for (String field : CORE_FIELDS) {
+                    String v = row.get(field);
+                    cells.add(v.indexOf('"') >= 0 ? "\"" + v.replace("\"","\"\"") + "\"" : v);
+                }
+                result.append(String.join("\t", cells)).append('\n');
+            }
+            return result.toString();
+        }
+        String requestJson() {
+            List<String> objects = new ArrayList<>();
+            for (var row : data) {
+                List<String> cells = new ArrayList<>();
+                for (String field : CORE_FIELDS) cells.add(quote(field) + ":" + quote(row.get(field)));
+                objects.add("{" + String.join(",",cells) + "}");
+            }
+            return "{\"schema\":\"qprf.selected_findings.1\",\"records\":[" + String.join(",",objects) + "]}";
+        }
+    }
+
+    static CoreSelection selectCore(Path export, String identifier) throws IOException {
+        if (identifier != null) id(identifier);
+        check(Files.size(export) <= 32L * 1024 * 1024, "Core export exceeds 32 MiB.");
+        var ordered = new java.util.TreeMap<Integer,Map<String,String>>();
+        var recordIds = new LinkedHashSet<String>();
+        String selected = identifier;
+        try (var reader = Files.newBufferedReader(export, StandardCharsets.UTF_8)) {
+            var columns = coreCells(header(reader));
+            check(columns.size() == CORE_FIELDS.size() && columns.containsAll(CORE_FIELDS),
+                "Unsupported Core selected-finding export header.");
+            int index = columns.indexOf("finding_id");
+            String line;
+            while ((line = reader.readLine()) != null) {
+                List<String> cells = coreCells(line);
+                check(cells.size() == columns.size(), "Wrong column count in Core export.");
+                String key = cells.get(index);
+                if (selected == null) selected = id(key);
+                if (!selected.equals(key)) {
+                    check(identifier != null, "Multiple Core findings. Use project-core and select one finding_id.");
+                    continue;
+                }
+                Map<String,String> row = new LinkedHashMap<>();
+                for (int j=0; j<columns.size(); j++) row.put(columns.get(j), cells.get(j));
+                for (String field : List.of("source_row","endpoint","trigger","record_role")) bounded(row.get(field),256,field);
+                bounded(row.get("record_label"),256,"record_label");
+                bounded(row.get("finding_text"),1600,"finding_text");
+                check(recordIds.add(id(row.get("record_id"))), "Duplicate Core record ID in selected finding.");
+                String scope = "source_row_" + row.get("source_row") + "." + row.get("endpoint");
+                check(key.equals(scope + "." + row.get("trigger")), "Core finding key and source context disagree.");
+                String rank = row.get("neighbor_rank");
+                String expectedRecord = rank.isEmpty() ? scope + ".target" : scope + ".neighbor_" + rank;
+                check(expectedRecord.equals(row.get("record_id")), "Core record ID and neighbor rank disagree.");
+                String ordinal = row.get("record_order");
+                check(ordinal.matches("[1-9][0-9]{0,8}"), "Invalid Core record order.");
+                if (!ordered.isEmpty()) {
+                    var first = ordered.firstEntry().getValue();
+                    for (String k : SHARED_CORE_FIELDS)
+                        check(first.get(k).equals(row.get(k)), "Inconsistent Core finding field: " + k);
+                }
+                check(ordered.putIfAbsent(Integer.valueOf(ordinal),row) == null, "Duplicate Core record order.");
+                check(ordered.size() <= 8, "More than eight records in selected finding.");
+            }
+        }
+        check(!ordered.isEmpty(),"Selected Core finding was not found.");
+        check(ordered.firstKey() == 1 && ordered.lastKey() == ordered.size(), "Incomplete Core record order.");
+        var selectedRows = List.copyOf(ordered.values());
+        validateCoreGroup(selectedRows);
+        return new CoreSelection(selectedRows);
+    }
+
+    static void validateCoreGroup(List<Map<String,String>> rows) {
+        var first = rows.get(0);
+        String trigger = first.get("trigger");
+        List<String> roles = switch (trigger) {
+            case "largest_with_reversal", "reversal_without_overlap" -> List.of("minuend", "subtrahend");
+            case "largest_without_overlap" -> List.of("largest_error_neighbor");
+            case "target_identity_with_observations" -> List.of("target", "matched_neighbor");
+            default -> throw new IllegalArgumentException("Unsupported Core finding trigger: " + trigger);
+        };
+        check(rows.size() == roles.size(), "Core finding " + trigger + " requires " + roles.size() + (roles.size() == 1 ? " record." : " records."));
+        var ranks = new LinkedHashSet<String>();
+        for (int index = 0; index < roles.size(); index++) {
+            var row = rows.get(index);
+            String role = roles.get(index);
+            check(role.equals(row.get("record_role")), "Core finding roles disagree with record order.");
+            String rank = row.get("neighbor_rank");
+            if (role.equals("target")) {
+                check(rank.isEmpty(), "Core target record must have no neighbor rank.");
+                check(row.get("stored_value").isEmpty(), "Core target record must have no stored neighbor value.");
+            } else {
+                check(rank.matches("[1-5]"), "Invalid Core neighbor rank.");
+                ranks.add(rank);
+            }
+            check(!row.get("observed_value").isBlank(), "Missing Core observed_value.");
+            // The target identity rule needs observations on both records. A matched neighbor may omit its stored value.
+            if (!trigger.equals("target_identity_with_observations")) {
+                check(!row.get("stored_value").isBlank(), "Missing Core stored_value.");
+            }
+        }
+        String largest = first.get("largest_error_rank");
+        if (trigger.equals("largest_with_reversal") || trigger.equals("largest_without_overlap")) {
+            check(ranks.contains(largest), "Core largest_error_rank must identify a selected neighbor.");
+        } else {
+            check(largest.isEmpty(), "Unexpected Core largest_error_rank.");
+        }
+        boolean contrast = roles.get(0).equals("minuend");
+        for (String name : List.of("comparison_direction", "observed_difference", "stored_difference")) {
+            String value = first.get(name);
+            check(contrast ? !value.isBlank() : value.isEmpty(),
+                (contrast ? "Missing Core contrast field: " : "Unexpected Core contrast field: ") + name);
+        }
+        if (contrast) {
+            String expected = "rank_" + first.get("neighbor_rank") + "_minus_rank_" + rows.get(1).get("neighbor_rank");
+            check(first.get("comparison_direction").equals(expected), "Core comparison direction and ordered ranks disagree.");
+        }
     }
 
     static String quote(String value) {
@@ -107,7 +283,11 @@ public class DocumentInvestigation {
             excerpts.add("{\"record_id\":" + quote(e.record) + ",\"document_id\":" + quote(e.document)
                 + ",\"locator\":" + quote(e.locator) + ",\"field_scope\":" + strings(e.fields) + ",\"excerpt\":" + quote(e.text) + "}");
         }
-        String payload = "{\n\"schema\":\"qprf.ai.document-investigation.v1\",\n\"instructions\":" + quote(INSTRUCTIONS)
+        String schema = c.core == null ? "qprf.ai.document-investigation.v1" : "qprf.ai.document-investigation.core.v1";
+        String instructions = c.core == null ? INSTRUCTIONS : INSTRUCTIONS
+            + " Core finding rows provide context for the question. Use only selected document excerpts to support extracted fields. Record order, comparison direction, observed values and stored predictions are defined by Core.";
+        String payload = "{\n\"schema\":" + quote(schema) + ",\n\"instructions\":" + quote(instructions)
+            + (c.core == null ? "" : ",\n\"core_finding\":" + c.core.requestJson())
             + ",\n\"finding_id\":" + quote(c.id) + ",\n\"finding_text\":" + quote(c.finding)
             + ",\n\"records\":[" + String.join(",", records) + "],\n\"required_fields\":" + strings(FIELDS)
             + ",\n\"selected_excerpts\":[" + String.join(",", excerpts) + "],\n\"response_header\":" + quote(RESPONSE) + "\n}";
@@ -168,17 +348,25 @@ public class DocumentInvestigation {
     }
 
     public static String run(String[] args) throws Exception {
+        if (args.length == 4 && args[0].equals("project-core")) {
+            var selected = selectCore(Path.of(args[1]), args[2]);
+            writeOutput(Path.of(args[3]), selected.tsv());
+            return "Selected Core finding " + args[2] + " | " + selected.data().size() + " records";
+        }
         boolean validate = args.length == 5 && args[0].equals("validate");
         check(validate || (args.length == 4 && args[0].equals("prepare")),
-            "Use prepare finding.tsv excerpts.tsv request.json OR validate finding.tsv excerpts.tsv response.tsv accepted.tsv");
+            "Use project-core export.tsv finding_id selected.tsv, prepare finding.tsv excerpts.tsv request.json, or validate finding.tsv excerpts.tsv response.tsv accepted.tsv");
         Case c = readCase(Path.of(args[1]), Path.of(args[2]));
         Request request = prepare(c);
         String output = validate ? validate(c, request, Path.of(args[3])) : request.json;
-        Path target = Path.of(args[args.length-1]);
+        writeOutput(Path.of(args[args.length-1]),output);
+        return (validate ? "Accepted grounded replay" : "Prepared offline request") + " | " + request.hash;
+    }
+
+    static void writeOutput(Path target, String output) throws IOException {
         var stream = Files.newOutputStream(target, StandardOpenOption.CREATE_NEW, StandardOpenOption.WRITE);
         try (stream) { stream.write(output.getBytes(StandardCharsets.UTF_8)); }
         catch (IOException failure) { Files.deleteIfExists(target); throw failure; }
-        return (validate ? "Accepted grounded replay" : "Prepared offline request") + " | " + request.hash;
     }
 
     public static void main(String[] args) {

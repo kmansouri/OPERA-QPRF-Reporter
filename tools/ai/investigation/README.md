@@ -4,6 +4,22 @@ This Java 17 pilot prepares an inspectable request for a single Core finding and
 
 The [KNIME 5.4 companion](knime-companion/README.md) runs the same preparation and validation code from workflow variables. The [caffeine fixture](../../../examples/ai-investigation/caffeine/README.md) includes the selected source cells, their provenance and a hand-authored response.
 
+## Use a selected Core finding
+
+Pass the UTF-8 Core `qprf.selected_findings.1` export and a specific finding ID. A single Core file can contain multiple questions for the same chemical and endpoint. For the caffeine LogP case, run from this directory with new output filenames.
+
+```sh
+java DocumentInvestigation.java project-core caffeine_QPRF_selected_findings.tsv source_row_1.LogP.largest_with_reversal selected.tsv
+java DocumentInvestigation.java prepare selected.tsv excerpts.tsv request.json
+java DocumentInvestigation.java validate selected.tsv excerpts.tsv response.tsv accepted.tsv
+```
+
+The projection copies the chosen rows and their column values, sorts them by Core's one-based `record_order`, and preserves the Section 7 question verbatim. It checks that record IDs agree with source row, endpoint and rank. For a contrast it checks that the direction and roles identify the same ordered pair. Rows for other questions are excluded. A missing finding or inconsistent group fails before a file is created. The input export limit is 32 MiB and each finding may identify up to eight records.
+
+The adapter validates the four Core 4.7.0-core.2 finding shapes. Each reversal requires both ordered neighbors, a comparison direction and both exported differences. A largest-error finding must identify its selected largest-error neighbor. A target identity finding requires the target and a matched neighbor with observations. Core supplies the ranks, values and differences.
+
+The prepared JSON binds the complete selected Core rows, including the observed and stored values, direction, differences and identifiers, to the request digest. These columns give context for the question. Each extracted value must still cite an assessor-selected document excerpt. Review row, endpoint, chemical identifiers and neighbor ranks against your document when selecting excerpts. Bind an independently reviewed offline response to this request. A replay prepared for another request will fail validation.
+
 ## Prepare a request
 
 In `finding.tsv`, use the following header with literal tabs. Add one row for each source record in the finding. Use the same finding ID and finding text on every row. Record IDs must distinguish the original source row, endpoint and neighbor rank when relevant.
@@ -47,8 +63,9 @@ The validator rebuilds the request and checks its digest. It requires a verbatim
 From this directory with a JDK 17 or later, use an existing disposable directory for test files.
 
 ```sh
-javac --release 17 -encoding UTF-8 -d path/to/test-directory DocumentInvestigation.java DocumentInvestigationTest.java
+javac --release 17 -encoding UTF-8 -d path/to/test-directory DocumentInvestigation.java DocumentInvestigationTest.java CoreExportSelectionTest.java
 java -cp path/to/test-directory DocumentInvestigationTest path/to/test-directory
+java -cp path/to/test-directory CoreExportSelectionTest path/to/test-directory
 ```
 
 The synthetic checks cover excerpt and record mismatches, swapped field scope, a wrong locator, invented values and quotes, truncated or unsigned values, duplicate and missing rows, stale request identity, and an empty selection.
