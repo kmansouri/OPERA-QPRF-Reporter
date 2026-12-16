@@ -1,0 +1,142 @@
+{
+  "milestone": "Caffeine rank 4/5 historical LogP and separate Sugawara pH 7.5 logD investigation",
+  "date": "2026-12-16",
+  "platform": "KNIME Analytics Platform 5.4.0",
+  "network_mode": "offline",
+  "response_origin": "hand-authored approved-excerpt replay",
+  "provider_calls": 0,
+  "pilot": {
+    "workflow": "QPRF_AI_Document_Investigation_Pilot_KNIME54_v0.2.0.knwf",
+    "sha256": "967ac2e9c021fa2ebee499d9a2850457ea197b0dbec0e8559f2305021e945614",
+    "tested_workflow_commit": "2285b77f1a8971af5c78ba44902c8881a1ac3077"
+  },
+  "core": {
+    "workflow": "OPERA_QPRF_Core_KNIME54_v4.7.0-core.3.knwf",
+    "sha256": "067dc0a68eb358818a693e9cb2b34149968d825aa16054379578d2677d9dd096",
+    "release_commit": "18d4f352232d561575d70da2a6f09d56d7aa96f1",
+    "input_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+    "export_sha256": "0b88d2ae4c0e16762b7fe6fd9ce949b65372dba695dab70b76623c8414bdfd24",
+    "exit_code": 0,
+    "report_question_checked_in_html_and_pdf": true
+  },
+  "cases": {
+    "A": {
+      "finding_id": "source_row_1.LogP.largest_with_reversal",
+      "request_sha256": "83fdb57fcb5053b6cdf9526754f520b2075fdda6bba08334bcabe1e30b03c756",
+      "excerpts_sha256": "57a2554adf706a76f85939f2af38d2d15f04a4cc868cf8f732b21d76f5b799a7",
+      "accepted_tsv_sha256": "cf6aabddce2dc305569bab692a9d2f864ec07839299732723202a7d120f60e0e",
+      "supported_fields": 2,
+      "missing_fields": 6,
+      "reported_values": [
+        {
+          "record_id": "source_row_1.LogP.neighbor_4",
+          "value": "-0.78",
+          "document_id": "leo_hansch_elkins_1971"
+        },
+        {
+          "record_id": "source_row_1.LogP.neighbor_5",
+          "value": "-0.22",
+          "document_id": "werf_biosolids_B71"
+        }
+      ]
+    },
+    "B": {
+      "finding_id": "Sugawara2005.logD_oct.pH7p5.paired",
+      "request_sha256": "407c876094ee90341ce78626efca59990fdf68d84f1c4122e62443715121ed42",
+      "excerpts_sha256": "45eac3405b5f430c9b37edbedc0196abc705c1ca66fa057e98c18895d5ec2839",
+      "accepted_tsv_sha256": "846e3455abef3304e1b3a6b9281a0b21b0f33f1de2c3c5dec91a893bd192c16f",
+      "supported_fields": 6,
+      "missing_fields": 2,
+      "reported_values": [
+        {
+          "record_id": "sugawara2005.logD_oct.pH7p5.theobromine",
+          "value": "−0.599 ± 0.011",
+          "document_id": "sugawara2005_BBAmembranes"
+        },
+        {
+          "record_id": "sugawara2005.logD_oct.pH7p5.paraxanthine",
+          "value": "−0.300 ± 0.005",
+          "document_id": "sugawara2005_BBAmembranes"
+        }
+      ]
+    }
+  },
+  "assay_conditions": {
+    "A": {
+      "material": "missing",
+      "measurement_method": "missing",
+      "temperature": "missing",
+      "pH": "missing"
+    },
+    "B": {
+      "study_doi": "10.1016/j.bbamem.2005.06.006",
+      "table": "Table 1",
+      "method_section": "2.4",
+      "endpoint": "octanol/buffer logD",
+      "pH": 7.5,
+      "shaking_time_min": 30,
+      "temperature_as_reported": "room temperature",
+      "material_form": "missing"
+    }
+  },
+  "attribution_controls": "Each substitution kept the destination request SHA-256 and compound record ID. The validator rejected the source citation outside the destination selection.",
+  "checks": {
+    "project": {
+      "exit_code": 0,
+      "output_created": true,
+      "output_sha256": "db436de506841513787e5c12c66d6fd193c269d0a838bfabd861a713ffac5660"
+    },
+    "A_prepare": {
+      "exit_code": 0,
+      "output_created": true,
+      "output_sha256": "4a1b914c1e96c5c1fa6750dd98be566e78f2047fe413826115d40972f157484b"
+    },
+    "B_prepare": {
+      "exit_code": 0,
+      "output_created": true,
+      "output_sha256": "cad9568c22db8f0b3e0448f86f877f762cebc6c0c2ce9cf987b94b14d0ea8477"
+    },
+    "A_validate": {
+      "exit_code": 0,
+      "output_created": true,
+      "output_sha256": "cf6aabddce2dc305569bab692a9d2f864ec07839299732723202a7d120f60e0e"
+    },
+    "B_validate": {
+      "exit_code": 0,
+      "output_created": true,
+      "output_sha256": "846e3455abef3304e1b3a6b9281a0b21b0f33f1de2c3c5dec91a893bd192c16f"
+    },
+    "reject_A_method": {
+      "exit_code": 4,
+      "output_created": false,
+      "diagnostic": "Citation or quote is outside the selected record and field."
+    },
+    "reject_A_temperature": {
+      "exit_code": 4,
+      "output_created": false,
+      "diagnostic": "Citation or quote is outside the selected record and field."
+    },
+    "reject_B_logP": {
+      "exit_code": 4,
+      "output_created": false,
+      "diagnostic": "Citation or quote is outside the selected record and field."
+    },
+    "reject_A_pH": {
+      "exit_code": 4,
+      "output_created": false,
+      "diagnostic": "Citation or quote is outside the selected record and field."
+    }
+  },
+  "native_receipt_sha256": "e1f377d39c2ffbb4f8e48a05f1ae07a764d6537c4cbbddac7d52e2b82a950eaf",
+  "independent_audit_sha256": "231c31f1219cab4086e3cf78ad56eee91b6e00f67142bc0d762da201a02a8967",
+  "source_manifest_sha256": "d1380feb791133face2e8a299844a1f225506db3475128813bc122a16dc58f0e",
+  "native_workspace_count_including_core": 10,
+  "scope": "Source, endpoint and field attribution were tested using separate assessor-scoped requests with hand-authored responses.",
+  "installation_isolation": {
+    "separate_workspaces": true,
+    "workspace_configuration_and_p2": true,
+    "A_B_preparation_and_validation_in_physical_install_copy": true,
+    "executable_sha256": "10ba590132a4a190683db0f8fdb9c90a159fed121f9060baac74a01537cbc21c",
+    "baseline_profile_comparison_receipt_sha256": "79dda1561ca12882fea7800f1dce250399ed9be388fbe8a3bd65e4d7c6e942dc"
+  }
+}
