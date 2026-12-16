@@ -15,6 +15,8 @@ The largest-error and ordering rules use retained neighbors with observed and st
 
 The ReadyBiodeg rule compares only retained neighbors whose observed and stored values are both binary classes. It lists all disagreeing ranks in a single question. Each corresponding TSV record has role `discordant_neighbor`. A padded source identifier such as `1025-15-6|` supplies one CAS. Multiple distinct CAS values leave that identifier blank, and the text still identifies the record by rank. Other classification endpoints can define their own class labels and record checks.
 
+To reproduce the caffeine class check in KNIME 5.4, select the [ReadyBiodeg input CSV](../../examples/core-selected-findings/caffeine_ReadyBiodeg_input.csv), choose offline mode and the ReadyBiodeg endpoint, and execute. The selected-findings TSV should match the [native output fixture](../../examples/core-selected-findings/caffeine_ReadyBiodeg.tsv).
+
 ## Package the Core workflow
 
 From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.

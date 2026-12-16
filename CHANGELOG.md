@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.7.0-core.3
+
+When experimental and stored ReadyBiodeg classes disagree among retained neighbors, section 7 asks one question identifying the affected records. Each contributes one row to the selected-findings TSV.
+
 ## v4.7.0-core.2
 
 Core exports the section 7 questions and their source records to a UTF-8 TSV alongside each run's reports. Each finding carries the source row, endpoint, record identifiers and the observed and stored comparison roles.
