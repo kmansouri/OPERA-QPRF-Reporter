@@ -25,6 +25,12 @@ To reproduce the caffeine CATMoS example, run [the single-row input](../../examp
 
 To check the BioDeg identifier cases in KNIME 5.4, import Core, choose the [eight-row CSV](../../examples/core-selected-findings/BioDeg_synthetic_identifiers.csv), select BioDeg and run all eight rows offline. Row 1 retains the original caffeine neighbor fields. Rows 2 through 8 deliberately change identifiers to exercise duplicated, ambiguous, malformed and missing values. Compare the selected records for row 1 with the [native caffeine findings](../../examples/core-selected-findings/caffeine_BioDeg.tsv).
 
+## Check the LogP and ReadyBiodeg interpretations
+
+Run [the two-endpoint caffeine input](../../examples/core-result-interpretation/caffeine_LogP_ReadyBiodeg.csv) offline in separate layout. The Figure 2 links in the HTML should select the ranks cited on the cover. The full interpretation should be legible in the PDF. This fixture contains supplied SMILES, including a ReadyBiodeg record with the same SMILES as the target under a different CAS. The drawings show the supplied strings and carry that provenance.
+
+Run [the controlled input](../../examples/core-result-interpretation/caffeine_controlled_ranks_and_missing.csv) in combined layout for both rows. The first row moves neighbor records between ranks and removes selected fields. The second supplies predictions with missing target and neighbor evidence. The figures, source ranks, comparisons and missing-data statements should follow each row.
+
 ## Package the Core workflow
 
 From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.

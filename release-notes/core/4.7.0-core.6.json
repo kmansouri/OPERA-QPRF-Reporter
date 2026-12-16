@@ -1,0 +1,281 @@
+{
+  "edition": "Core",
+  "version": "4.7.0-core.6",
+  "status": "development_build",
+  "base_version": "4.7.0-core.5",
+  "base_commit": "66b0c33ae81327de66901ff5fd4f527f9a207b0b",
+  "core_source_commit": "e13c1e5a975d03b52a508632f8d322112fd8bf93",
+  "archive": "OPERA_QPRF_Core_KNIME54_v4.7.0-core.6.knwf",
+  "archive_sha256": "a3b64d08283d510a63e612a516f3162af47266e48f2910468afb39bdbd45f993",
+  "workflow_path": "workflow/OPERA_QPRF_Core",
+  "workflow_files": 1069,
+  "scientific_reference_files_identical_to_core_5": 41,
+  "platform": "KNIME Analytics Platform 5.4",
+  "mode": "offline",
+  "scope": [
+    "LogP",
+    "ReadyBiodeg"
+  ],
+  "verified_caffeine": {
+    "LogP": {
+      "prediction": -0.07,
+      "target_observation": -0.07,
+      "exported_range": [
+        -0.1,
+        -0.07
+      ],
+      "global_ad": 1,
+      "local_ad": 1,
+      "confidence": 0.94,
+      "retained_neighbor_count": 4,
+      "largest_absolute_error_rank": 4,
+      "percent_of_total_absolute_error": 79.17,
+      "max_error_with_and_without_largest": [
+        0.76,
+        0.11
+      ],
+      "order_reversal_ranks": [
+        4,
+        5
+      ],
+      "observed_stored_by_rank": {
+        "4": [
+          -0.78,
+          -0.02
+        ],
+        "5": [
+          -0.22,
+          -0.33
+        ]
+      },
+      "separate_target_identifier_match": {
+        "rank": 1,
+        "observed": -0.07,
+        "stored": -0.29
+      }
+    },
+    "ReadyBiodeg": {
+      "prediction": 0,
+      "valid_target_experimental_class": false,
+      "global_ad": 1,
+      "local_ad_raw": 0.431080519,
+      "confidence_raw": 0.521827316,
+      "agreeing_pairs": 3,
+      "retained_pairs": 5,
+      "observed_stored_by_discordant_rank": {
+        "1": [
+          0,
+          1
+        ],
+        "5": [
+          0,
+          1
+        ]
+      },
+      "rank_1_supplied_smiles_repeats_target": true,
+      "rank_1_source_cas": "1025-15-6",
+      "target_source_cas": "58-08-2"
+    }
+  },
+  "structure_provenance": "Supplied SMILES and any separate identifier-lookup representations are labelled. An input depiction alone does not establish a neighbor's identity or the form used by the model.",
+  "checks": [
+    "HTML rank links resolve to the corresponding Figure 2 rows",
+    "The native PDFs retain the Figure 2 and rank references in print",
+    "The full cover paragraphs appear below the result table in native HTML and PDF",
+    "Caffeine Section 7 TSV rows match the previous endpoint fixtures byte for byte",
+    "Controlled rank swaps change the cited source ranks",
+    "Missing fields suppress unsupported structure, comparison and domain claims"
+  ],
+  "native_cases": {
+    "compact": {
+      "input": "examples/core-result-interpretation/caffeine_LogP_ReadyBiodeg.csv",
+      "native_exit": 0,
+      "input_sha256": "1d5c91a433d0e23f7cc953fe89fe3182a7362db4882d330409c46dc6b3910d73",
+      "input_rows": 1,
+      "layout": "separate",
+      "reports": [
+        {
+          "styled_html": "caffeine_QPRF_row_1_LogP_styled.html",
+          "html_sha256": "2348629c08e4bbbcada503d71c1fa697357da3c1133bbde2677a1dbe9414c669",
+          "pdf": "caffeine_QPRF_row_1_LogP.pdf",
+          "pdf_sha256": "da3604369bd45f56e94982d02c180be58bb4add2bec564d5fa9f30a9be62abaf",
+          "checks": [
+            {
+              "endpoint": "LogP",
+              "source_row": 1,
+              "ranks_linked_to_Figure_2": [
+                1,
+                4,
+                5
+              ],
+              "cover_paragraph_pdf_pages": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "missing_control": false
+            }
+          ]
+        },
+        {
+          "styled_html": "caffeine_QPRF_row_1_ReadyBiodeg_styled.html",
+          "html_sha256": "8c458744211e99cdf89ff2a97902dca721a4cda42d57f2dbbd44844280886ff4",
+          "pdf": "caffeine_QPRF_row_1_ReadyBiodeg.pdf",
+          "pdf_sha256": "d0a3dcd6e71f682b6a2218c4f8d87ae141f70ce995d15ba8ba67b1a04979bf83",
+          "checks": [
+            {
+              "endpoint": "ReadyBiodeg",
+              "source_row": 1,
+              "ranks_linked_to_Figure_2": [
+                1,
+                5
+              ],
+              "cover_paragraph_pdf_pages": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "missing_control": false
+            }
+          ]
+        }
+      ],
+      "core_baseline_TSV_sha256": {
+        "LogP": "0b88d2ae4c0e16762b7fe6fd9ce949b65372dba695dab70b76623c8414bdfd24",
+        "ReadyBiodeg": "f50f9140a83edfde23b091fd983e3dae585488e54888751ec9a1e21d4ce2a985"
+      }
+    },
+    "missing": {
+      "input": "examples/core-result-interpretation/caffeine_controlled_ranks_and_missing.csv",
+      "native_exit": 0,
+      "input_sha256": "2f7864dbec1365d68de9cc4d63fd9f4e7589c0b52ac792c926c3bcafa31a2b9a",
+      "input_rows": 2,
+      "layout": "combined",
+      "reports": [
+        {
+          "styled_html": "caffeine_QPRF_row_1_combined_styled.html",
+          "html_sha256": "2b46a952bde6fde15c2cea62bc034bca257656680c88975f52c5ebede7ba0ab1",
+          "pdf": "caffeine_QPRF_row_1_combined.pdf",
+          "pdf_sha256": "f78c341e5ec2d5e711269089c842d2aede22c28c789e8d677efd412dfee979e2",
+          "checks": [
+            {
+              "endpoint": "LogP",
+              "source_row": 1,
+              "ranks_linked_to_Figure_2": [
+                1,
+                2,
+                5
+              ],
+              "cover_paragraph_pdf_pages": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "missing_control": false
+            },
+            {
+              "endpoint": "ReadyBiodeg",
+              "source_row": 1,
+              "ranks_linked_to_Figure_2": [
+                3,
+                5
+              ],
+              "cover_paragraph_pdf_pages": [
+                1,
+                1,
+                1,
+                1
+              ],
+              "missing_control": false
+            }
+          ]
+        },
+        {
+          "styled_html": "caffeine_QPRF_row_2_combined_styled.html",
+          "html_sha256": "47544f77fb37cf858b16a6edd75cfa5c2d293a535aa460e4ac3ba4238ce82876",
+          "pdf": "caffeine_QPRF_row_2_combined.pdf",
+          "pdf_sha256": "279bd432b62b8c81a87c063fb661e673006e08ea409ed0c0ce56c8e61e0c6984",
+          "checks": [
+            {
+              "endpoint": "LogP",
+              "source_row": 2,
+              "ranks_linked_to_Figure_2": [],
+              "cover_paragraph_pdf_pages": [
+                1,
+                1,
+                1
+              ],
+              "missing_control": true
+            },
+            {
+              "endpoint": "ReadyBiodeg",
+              "source_row": 2,
+              "ranks_linked_to_Figure_2": [],
+              "cover_paragraph_pdf_pages": [
+                1,
+                1,
+                1
+              ],
+              "missing_control": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "independent_caffeine_run": {
+    "source_fixture_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+    "result": "pass",
+    "checked_drawings": 12,
+    "cover_pdf_pages": {
+      "LogP": 1,
+      "ReadyBiodeg": 1
+    },
+    "figure_2_pdf_pages": {
+      "LogP": 11,
+      "ReadyBiodeg": 10
+    }
+  },
+  "final_run_isolation": {
+    "copied_application": true,
+    "per_case_p2_configuration_workspace_and_scratch": true,
+    "original_installation_entries_compared": 88553,
+    "comparison": "sorted path, byte size and nanosecond last-write time of all directory and file entries",
+    "unchanged": true
+  },
+  "independent_figure_runs": {
+    "curated": {
+      "fixture_sha256": "b67683daa2d61db94332399a490b7f5a2bdf3fefee99b068c1119ee30f901be2",
+      "native_exit": 0,
+      "endpoint_html_pdf_pairs": 2,
+      "checks": [
+        "Five replacement neighbor SMILES linked to their reference records by CAS and DTXSID render at the corresponding ReadyBiodeg ranks.",
+        "The input-specific rank 1 conflict message clears on the curated row.",
+        "Predictions and selected-finding TSV agree with the original caffeine input."
+      ]
+    },
+    "original": {
+      "fixture_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+      "native_exit": 0,
+      "endpoint_html_pdf_pairs": 2
+    },
+    "synthetic": {
+      "fixture_sha256": "222cb91832c84b5151ed17029cc576a7982882d643bf314db39c4636e732b5c8",
+      "native_exit": 0,
+      "endpoint_html_pdf_pairs": 2
+    }
+  },
+  "independent_structure_control": {
+    "native_exit": 0,
+    "changed_readybiodeg_lanes": [
+      1,
+      5
+    ],
+    "readybiodeg_rank_5_missing_explicit_in_cover_and_figure": true,
+    "logp_lanes_pixel_identical": 6,
+    "comparison": "Styled HTML and rendered native PDFs."
+  }
+}
