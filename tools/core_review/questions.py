@@ -51,13 +51,19 @@ def question_methods():
         rules = sorted(csv.DictReader(data), key=lambda row: int(row["priority"]))
 
     methods = [_METHOD]
+    class_methods = []
     seen = set()
     for rule in rules:
         trigger = rule["trigger"]
-        if trigger in seen or rule["endpoint_family"] != "continuous":
+        is_class_rule = trigger == "readybiodeg_class_disagreement"
+        family = "ReadyBiodeg" if is_class_rule else "continuous"
+        if trigger in seen or rule["endpoint_family"] != family:
             raise ValueError(f"Duplicate trigger or unsupported endpoint family in {source}: {trigger}")
         seen.add(trigger)
-        condition, allowed_fields, ranks = _TRIGGERS[trigger]
+        if is_class_rule:
+            allowed_fields = {"records"}
+        else:
+            condition, allowed_fields, ranks = _TRIGGERS[trigger]
         expression = []
         for literal, field, spec, conversion in Formatter().parse(rule["question_template"]):
             if literal:
@@ -69,12 +75,20 @@ def question_methods():
         if not expression:
             raise ValueError(f"Empty question for {trigger}")
         text = " + ".join(expression)
+        if is_class_rule:
+            class_methods.append(
+                f"    findings.add(new Finding({json.dumps(trigger)}, {text}, 0, ranks));\n"
+            )
+            continue
         methods.append(
             f"    if ({condition}) {{\n"
             f"        questions.add(new Finding({json.dumps(trigger)}, {text}, {ranks}));\n"
             "    }\n"
         )
     methods.append("    return questions;\n}\n")
+    methods.append("\nvoid addReadyBiodegQuestion(String records, int[] ranks, List<Finding> findings) {\n")
+    methods.extend(class_methods)
+    methods.append("}\n")
     return "".join(methods)
 
 def update_snippet(check=False):

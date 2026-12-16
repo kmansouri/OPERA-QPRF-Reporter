@@ -44,7 +44,7 @@
     },
     {
       "name": "record_role",
-      "description": "Relationship of this record to the finding. In a reversal the minuend precedes the subtrahend."
+      "description": "Relationship of this record to the finding. In a reversal the minuend precedes the subtrahend. A ReadyBiodeg record with different observed and stored binary classes has the role discordant_neighbor."
     },
     {
       "name": "neighbor_rank",

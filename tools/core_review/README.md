@@ -13,6 +13,8 @@ The builder embeds the questions in the section 7 Java Snippet. Workflow users c
 
 The largest-error and ordering rules use retained neighbors with observed and stored numeric values. A reversed pair must switch order in the two series. A tie in either series cannot trigger a reversal. When the largest contributor belongs to the reversed pair, a single question asks for the original measurement and a comparison of the two records. A unique target-identity match with observations on both sides raises a separate question about shared study provenance.
 
+The ReadyBiodeg rule compares only retained neighbors whose observed and stored values are both binary classes. It lists all disagreeing ranks in a single question. Each corresponding TSV record has role `discordant_neighbor`. A padded source identifier such as `1025-15-6|` supplies one CAS. Multiple distinct CAS values leave that identifier blank, and the text still identifies the record by rank. Other classification endpoints can define their own class labels and record checks.
+
 ## Package the Core workflow
 
 From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.
