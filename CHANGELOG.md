@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.7.0-core.6
+
+The LogP and ReadyBiodeg result summaries interpret the target result alongside selected neighbor measurements or classes and link each cited rank to its structure display. LogP reports show how omitting the largest contributor changes the maximum absolute error among retained neighbors.
+
 ## v4.7.0-core.5
 
 Core preserves unambiguous CAS and DTXSID values from delimited OPERA neighbor fields in section 7 findings, including BioDeg. Multiple distinct identifiers remain independently unresolved in the single-value TSV fields. Core also reads both bracketed hyphen and colon forms of the CATMoS predicted LD50 range for display and range checks.

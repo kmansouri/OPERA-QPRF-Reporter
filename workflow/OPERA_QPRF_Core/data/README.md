@@ -1,4 +1,4 @@
-# OPERA QPRF Core 4.7.0-core.5
+# OPERA QPRF Core 4.7.0-core.6
 
 Import the complete workflow into KNIME Analytics Platform 5.4. Configure
 **Input and options**, choose an OPERA prediction CSV and execute. Blank output
@@ -18,5 +18,7 @@ For CATMoS, section 7 checks a reported target oral LD50 observation against the
 Each report run writes `<input-stem>_QPRF_selected_findings.tsv` alongside the reports. Read it as a UTF-8 tab-separated table. Each record used by a section 7 question has its own row. The [column definitions](SELECTED_FINDINGS_SCHEMA_v1.json) describe each field. Use `finding_id` to select a question and `record_order` to read its records in comparison order. The header is present when the selected rows contain no findings.
 
 OPERA can supply several representative CAS numbers or DTXSIDs for one neighbor. Core resolves each identifier type independently. Padding and repeated copies of the same valid value resolve to one identifier. If a field has competing or malformed values, its selected-findings cell stays blank and the neighbor keeps its source rank.
+
+In LogP and ReadyBiodeg reports, the cover links each cited neighbor rank to its row in Figure 2. The interpretation uses the target values, applicability domain, confidence and paired neighbor observations from that endpoint. A drawing from a supplied SMILES depicts the input representation. It does not verify the identity of the material or the form used by the model. Source-qualified lookups are described separately.
 
 The underlying reporter, scientific library and public-data lookup come from v4.6.0. Its [native acceptance record](NATIVE_ACCEPTANCE_v4.6.0.json) documents that baseline. The Core [build manifest](build_manifest.json) records the source revision, graph counts and file checksums for this package.
