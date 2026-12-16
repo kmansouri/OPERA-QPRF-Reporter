@@ -1,0 +1,5 @@
+endpoint_family,trigger,priority,required_fields,question_template
+continuous,largest_with_reversal,10,"unique largest positive error rank; two retained ranks with opposite nonzero observed and stored ordering","What {endpoint} value does the original measurement record give for {largest}, and how do its material form, method and test conditions compare with those for {other}?"
+continuous,largest_without_overlap,20,unique largest positive error rank,What {endpoint} value and measurement method does the original record give for {largest}?
+continuous,reversal_without_overlap,30,two retained ranks with opposite nonzero observed and stored ordering,"Were the {endpoint} measurements for {first} and {second} made on comparable material forms, with comparable methods and test conditions?"
+continuous,target_identity_with_observations,40,unique target-identity match rank and observations for both target and neighbor,Do the study references for the target and {target} trace their reported {endpoint} observations to the same study?
