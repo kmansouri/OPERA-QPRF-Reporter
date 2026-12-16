@@ -1,0 +1,541 @@
+{
+  "result": "PASS_AUTHORING_CHECKS_NATIVE_KNIME_PENDING",
+  "version": "4.7.0-dev.3",
+  "baseline_version": "4.6.0",
+  "baseline_archive_sha256": "2508fc148e31255abc8eba4a183b9b6fa6086de978fa6ac93e237510075e6149",
+  "implemented": [
+    "correct native create/replace modes for packet outputs and existing normalization fields",
+    "export writer completion rejoins main report path; off uses a bypass",
+    "off/prepare GUI and public root variable settings",
+    "record-scoped immutable evidence packet CSV",
+    "all 53 structured observation fields with shared source records",
+    "explicit missingness, content hashes and no-truncation size bounds"
+  ],
+  "not_implemented": [
+    "local or hosted LLM inference",
+    "API credential entry/storage",
+    "native-engine or model download",
+    "new OPERA GUI/CLI adapter"
+  ],
+  "native_import_and_execution": "NOT_RUN",
+  "batch_headless_and_OPERA": "NOT_RUN",
+  "checks": {
+    "native_configuration_lifecycle_review": {
+      "result": "PASS_INDEPENDENT_PACKET_CONFIGURATION_REVIEW",
+      "checks_passed": 78,
+      "checks": [
+        "accepted baseline new-column convention is false",
+        "accepted baseline replacement convention is true",
+        "workflow.knime: no unrelated runtime setting changed",
+        "n23/settings.xml: permitted changed configuration file",
+        "n23/settings.xml: corrected serialized output mode",
+        "n23/settings.xml: no unrelated runtime setting changed",
+        "n10013/n14500/n14520/n15405/settings.xml: permitted changed configuration file",
+        "n10013/n14500/n14520/n15405/settings.xml: corrected serialized output mode",
+        "n10013/n14500/n14520/n15405/settings.xml: no unrelated runtime setting changed",
+        "n10015/n47003/settings.xml: permitted changed configuration file",
+        "n10015/n47003/settings.xml: corrected serialized output mode",
+        "n10015/n47003/settings.xml: no unrelated runtime setting changed",
+        "n10015/n47002/settings.xml: permitted changed configuration file",
+        "n10015/n47002/settings.xml: corrected serialized output mode",
+        "n10015/n47002/settings.xml: no unrelated runtime setting changed",
+        "n10015/n47006/settings.xml: permitted changed configuration file",
+        "n10015/n47006/settings.xml: corrected serialized output mode",
+        "n10015/n47006/settings.xml: no unrelated runtime setting changed",
+        "n10015/n47007/settings.xml: permitted changed configuration file",
+        "n10015/n47007/settings.xml: corrected serialized output mode",
+        "n10015/n47007/settings.xml: no unrelated runtime setting changed",
+        "n10015/n47005/settings.xml: permitted changed configuration file",
+        "n10015/n47005/settings.xml: corrected serialized output mode",
+        "n10015/n47005/settings.xml: no unrelated runtime setting changed",
+        "exactly seven output-mode repairs plus version/description changed",
+        "n10015/n47002/settings.xml: intended append/replace setting",
+        "n10015/n47002/settings.xml: all expression inputs available",
+        "n10015/n47002/settings.xml: replacement exists or new output is collision-free",
+        "n10015/n47003/settings.xml: intended append/replace setting",
+        "n10015/n47003/settings.xml: all expression inputs available",
+        "n10015/n47003/settings.xml: replacement exists or new output is collision-free",
+        "chemical GroupBy consumes existing fields",
+        "chemical grouping does not depend on report layout",
+        "chemical aggregation uses a literal LF delimiter",
+        "chemical aggregates use baseline concatenation operator",
+        "chemical aggregation does not inject missing placeholders",
+        "chemical aggregate column names remain available downstream",
+        "n10015/n47005/settings.xml: intended append/replace setting",
+        "n10015/n47005/settings.xml: all expression inputs available",
+        "n10015/n47005/settings.xml: replacement exists or new output is collision-free",
+        "n10015/n47006/settings.xml: intended append/replace setting",
+        "n10015/n47006/settings.xml: all expression inputs available",
+        "n10015/n47006/settings.xml: replacement exists or new output is collision-free",
+        "n10015/n47007/settings.xml: intended append/replace setting",
+        "n10015/n47007/settings.xml: all expression inputs available",
+        "n10015/n47007/settings.xml: replacement exists or new output is collision-free",
+        "all five exported fields exist after construction",
+        "n10013/n14500/n14520/n15401/settings.xml: intended append/replace setting",
+        "n10013/n14500/n14520/n15401/settings.xml: all expression inputs available",
+        "n10013/n14500/n14520/n15401/settings.xml: replacement exists or new output is collision-free",
+        "source aggregation uses literal LF delimiter",
+        "source aggregate uses baseline concatenation operator",
+        "n10013/n14500/n14520/n15403/settings.xml: intended append/replace setting",
+        "n10013/n14500/n14520/n15403/settings.xml: all expression inputs available",
+        "n10013/n14500/n14520/n15403/settings.xml: replacement exists or new output is collision-free",
+        "normalization input includes the joined array",
+        "n10013/n14500/n14520/n15405/settings.xml: intended append/replace setting",
+        "n10013/n14500/n14520/n15405/settings.xml: all expression inputs available",
+        "n10013/n14500/n14520/n15405/settings.xml: replacement exists or new output is collision-free",
+        "n10013/n14500/n15406/settings.xml: intended append/replace setting",
+        "n10013/n14500/n15406/settings.xml: all expression inputs available",
+        "n10013/n14500/n15406/settings.xml: replacement exists or new output is collision-free",
+        "n10013/n14500/n6/settings.xml: array retained by explicit filter",
+        "n10013/n14500/n14520/n45/settings.xml: array retained by explicit filter",
+        "existing resolved mode is normalized in place",
+        "new routing variable uses append mode",
+        "new CSV-path variable uses append mode",
+        "GUI route creates the resolved mode",
+        "CLI route creates the resolved mode",
+        "n10015/n47004/settings.xml: previously reviewed settings/graph unchanged",
+        "n10015/n47008/settings.xml: previously reviewed settings/graph unchanged",
+        "n10015/n47009/settings.xml: previously reviewed settings/graph unchanged",
+        "n10015/n47010/settings.xml: previously reviewed settings/graph unchanged",
+        "n10015/n47011/settings.xml: previously reviewed settings/graph unchanged",
+        "n10015/n47012/settings.xml: previously reviewed settings/graph unchanged",
+        "n10015/workflow.knime: previously reviewed settings/graph unchanged",
+        "all 41 scientific assets remain byte-identical",
+        "entire accepted report renderer remains byte-identical"
+      ],
+      "changed_runtime_files": [
+        "n10013/n14500/n14520/n15405/settings.xml",
+        "n10015/n47002/settings.xml",
+        "n10015/n47003/settings.xml",
+        "n10015/n47005/settings.xml",
+        "n10015/n47006/settings.xml",
+        "n10015/n47007/settings.xml",
+        "n23/settings.xml",
+        "workflow.knime"
+      ],
+      "additional_defect_caught": "15405 must replace the joined source array rather than append a colliding column",
+      "new_known_blockers_after_repairs": [],
+      "native_runtime_execution": "NOT_RUN",
+      "limits": [
+        "Static serialized settings and schema checks against accepted baseline conventions; not native KNIME configure/execute.",
+        "Existing extension binaries and their complete runtime dependency resolution were not executed here.",
+        "Graph scheduling regression and saved-expression execution are separate tests."
+      ]
+    },
+    "export_completion_dependency_regression": {
+      "result": "PASS_AUTHORING_EXECUTION_DEPENDENCY_REGRESSION",
+      "dev1_original_bug": "CSV writer is not an ancestor of visible metanode output",
+      "dev1_expected_guard_result": "FAIL",
+      "dev2_guard_result": "PASS",
+      "checks_passed": 29,
+      "checks": [
+        {
+          "check": "dev.1 regression reproduced: writer cannot reach visible metanode output",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "dev.2 writer completion reaches visible metanode output",
+          "result": "PASS",
+          "details": [
+            "47010",
+            "47011",
+            "47012",
+            "438",
+            "6003",
+            "-1"
+          ]
+        },
+        {
+          "check": "dependency guard fails on dev.1 and passes on dev.2",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "explicit data and writer-flow dependency edges present",
+          "result": "PASS",
+          "details": [
+            [
+              "438",
+              "1",
+              "6003",
+              "1"
+            ],
+            [
+              "47001",
+              "1",
+              "47002",
+              "1"
+            ],
+            [
+              "47001",
+              "1",
+              "47011",
+              "1"
+            ],
+            [
+              "47001",
+              "2",
+              "47012",
+              "2"
+            ],
+            [
+              "47010",
+              "0",
+              "47011",
+              "0"
+            ],
+            [
+              "47011",
+              "1",
+              "47012",
+              "1"
+            ],
+            [
+              "47012",
+              "1",
+              "438",
+              "1"
+            ],
+            [
+              "6002",
+              "1",
+              "47001",
+              "1"
+            ],
+            [
+              "6003",
+              "1",
+              "-1",
+              "0"
+            ]
+          ]
+        },
+        {
+          "check": "unconditional report shortcut removed",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "prepare pass-through waits for writer and receives original table",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "End IF selects prepare table or original off table",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "canonical report input has exactly one completion-gated source",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "pass-through uses existing table Column Filter factory",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "pass-through retains all present and future columns",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "branch merge uses existing native End IF table factory",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "mode gate remains existing table IF Switch",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "mode gate retains normalized flow variable binding",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "prepare activates serialization/writer path and gated report table",
+          "result": "PASS",
+          "details": {
+            "writer_path": [
+              "47001",
+              "47002",
+              "47003",
+              "47004",
+              "47005",
+              "47006",
+              "47007",
+              "47008",
+              "47010"
+            ],
+            "report_path": [
+              "47001",
+              "47011",
+              "47012",
+              "438"
+            ]
+          }
+        },
+        {
+          "check": "off has direct report bypass and no active path into writer",
+          "result": "PASS",
+          "details": {
+            "off_report_path": [
+              "47001",
+              "47012",
+              "438"
+            ],
+            "off_writer_path": null
+          }
+        },
+        {
+          "check": "both successful modes pass original canonical table unchanged",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "prepare cannot finish before a successful writer completion",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "off does not require a writer execution, including empty tables",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "factory and recorded bundle/version allow-list unchanged",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "canonical node 379 settings unchanged",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "canonical node 4002 settings unchanged",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "canonical node 4003 settings unchanged",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "canonical node 4004 settings unchanged",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "canonical node 438 settings unchanged",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "canonical node 6002 settings unchanged",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "canonical node 6003 settings unchanged",
+          "result": "PASS",
+          "details": null
+        },
+        {
+          "check": "entire deterministic renderer subtree byte-identical",
+          "result": "PASS",
+          "details": {
+            "files": 192
+          }
+        },
+        {
+          "check": "scientific data assets byte-identical",
+          "result": "PASS",
+          "details": {
+            "files": 41
+          }
+        },
+        {
+          "check": "writer flow port zero to Column Filter port zero mirrors baseline cache",
+          "result": "PASS",
+          "details": null
+        }
+      ],
+      "scope": "Static actual serialized graph, mode path and identity-flow checks; not native KNIME scheduling/import execution.",
+      "native_KNIME_execution": "NOT_RUN"
+    },
+    "saved_expression_integration": {
+      "result": "PASS",
+      "checked_saved_expressions": {
+        "endpoint": {
+          "path": "n10015/n47002/settings.xml",
+          "xml_sha256": "293a818fec638b848c03de1c18d8b8ccfb455425017d21e0a1c8dcda786b53d5"
+        },
+        "attach": {
+          "path": "n10015/n47003/settings.xml",
+          "xml_sha256": "5affbae3837f6b5f6a3cef60f4554bf6f952a0abfc0077047eb9061259c24478"
+        },
+        "packet": {
+          "path": "n10015/n47005/settings.xml",
+          "xml_sha256": "97e22c19d9c4735583b2c6720e39cfdc5850c359c21d6c1659db7c063851985e"
+        },
+        "status": {
+          "path": "n10015/n47006/settings.xml",
+          "xml_sha256": "dd990c7388e9bfc5cd8f4d1f87e171696ff3a6e890b922d61427ca85236e3a6e"
+        },
+        "hash": {
+          "path": "n10015/n47007/settings.xml",
+          "xml_sha256": "3e0869f16ee14cacf84af39d612c699f59f9b656e008ef2012c996c5a075aa24"
+        },
+        "normalize": {
+          "path": "n23/settings.xml",
+          "xml_sha256": "a5629d3419017ebedeb34fc1e2909f7f1cadb6b87025a9981c33de82f07183d6"
+        },
+        "port": {
+          "path": "n24/settings.xml",
+          "xml_sha256": "8dc48c493b31a4cedd09eb7868c24c7af2b194ceaab2b29759e090bddd91d2dc"
+        },
+        "record": {
+          "path": "n10013/n14500/n14520/n15401/settings.xml",
+          "xml_sha256": "f62a812fac096292f131b273d6d04ed249e9c126f9ff272a7e409dd23fbf5073"
+        },
+        "array": {
+          "path": "n10013/n14500/n14520/n15403/settings.xml",
+          "xml_sha256": "14f22a893572c9cafc329896be89e9b97f0f557fb373d2f3bc2d2f135e593d67"
+        }
+      },
+      "checks_passed": 20,
+      "checks": [
+        "primitive and boxed mixed count/double/boolean bindings compile and agree",
+        "actual endpoint preserves raw precision/bounds/log units/instruction text",
+        "nullable strings and boxed int/double/boolean retain missingness",
+        "missing source row blocks rather than becoming literal null",
+        "duplicate chemical labels from distinct source rows remain distinct",
+        "endpoint payload SHA matches exact serialized UTF8 bytes",
+        "endpoint oversize blocks without partial facts",
+        "53 qualified source raw fields survive exactly, including null/LF/HTML",
+        "evidence and source SHA IDs independently match framed preserved fields",
+        "anchored attachment regex captures record IDs and ignores forged raw-text IDs",
+        "chemical groups both endpoints and exact shared source union",
+        "chemical aggregate ordering does not change packet or hash",
+        "chemical packet exact UTF8 SHA independently matches payload",
+        "offline preparation has no fabricated source evidence",
+        "blocked endpoint and malformed sources block chemical packet",
+        "chemical aggregate over 1MiB is rejected without truncation",
+        "blocked packet metadata also respects the chemical byte cap with explicit identity omission",
+        "saved status and hash expressions report prepared/blocked honestly",
+        "off and prepare normalize and select expected inactive/active ports",
+        "unimplemented local/online and unknown modes fail explicitly"
+      ],
+      "failures": [],
+      "compilation": "actual saved expressions compile with boxed and primitive diagnostic types via existing Java21 compiler module",
+      "scope": "Authoring-only actual-expression integration; not native KNIME import/execution, actual GroupBy invocation or live inference."
+    },
+    "observation_roundtrip": {
+      "result": "PASS_AUTHORING_EXPRESSION_AND_STATIC_GRAPH_CHECKS",
+      "raw_fields_retained": 53,
+      "native_string_and_null_roundtrip": true,
+      "escaped_controls_quotes_backslashes_unicode": true,
+      "stable_evidence_and_source_ids_across_delivery": true,
+      "content_change_changes_evidence_id": true,
+      "exact_record_deduplication_and_order_independence": true,
+      "one_complete_record_per_physical_LF_line": true,
+      "off_mode_record_serialization_empty": true,
+      "empty_or_missing_aggregate_array": "[]",
+      "all_existing_report_expression_values_preserved": true,
+      "added_factories": [
+        "org.knime.base.node.preproc.groupby.GroupByNodeFactory",
+        "org.knime.base.node.preproc.joiner.Joiner2NodeFactory",
+        "org.knime.base.node.preproc.stringmanipulation.StringManipulationNodeFactory"
+      ],
+      "new_factories_outside_released_baseline": [],
+      "changed_existing_paths": [
+        "n10013/n14500/workflow.knime",
+        "n10013/n14501/settings.xml",
+        "n10013/n14500/n7/settings.xml",
+        "n10013/n14500/n8/settings.xml",
+        "n10013/n14500/n14520/workflow.knime",
+        "n10013/n14500/n6/settings.xml",
+        "n10013/n14500/n14520/n45/settings.xml",
+        "n10015/n4002/settings.xml"
+      ],
+      "new_node_paths": [
+        "n10013/n14500/n14520/n15401/settings.xml",
+        "n10013/n14500/n14520/n15402/settings.xml",
+        "n10013/n14500/n14520/n15403/settings.xml",
+        "n10013/n14500/n14520/n15404/settings.xml",
+        "n10013/n14500/n14520/n15405/settings.xml",
+        "n10013/n14500/n15406/settings.xml"
+      ],
+      "graphs": [
+        {
+          "graph": "n10013/n14500/workflow.knime",
+          "nodes": 19,
+          "connections": 29
+        },
+        {
+          "graph": "n10013/n14500/n14520/workflow.knime",
+          "nodes": 42,
+          "connections": 51
+        }
+      ],
+      "scope_limit": "Saved String Manipulation Java syntax/fixture evaluation and static graph/settings checks; not native KNIME import/execution, memory bounds or live AI."
+    },
+    "graphs": 34,
+    "native_nodes": 786,
+    "connections": 1008,
+    "new_node_factories": [],
+    "new_bundles": [],
+    "scientific_assets_unchanged": {
+      "data/INTERPRETATION_COVERAGE.csv": "42d8bc2d1e1d7496e6fb1a5f91a1476205903aab1f0e50511048ce1e5de2fc44",
+      "data/gui_options.csv": "fa5ff874975b302e12c6588279e76ee37cc8d86042cb3d1efba8b2080e7a897f",
+      "data/report_seed.csv": "947909a84b07941c5b97c861c6be8d5853b29c799d5d79c60fbd81ea1b54e14c",
+      "data/cache_UI_options.csv": "b6724c0bff09a6b1b710db520983ddd327e08931607e36cde7ae92c55a01fb20",
+      "data/assets/offline_endpoint_catalogue.csv": "bee5600bb55d6590fd899ab245841c63da37e594357ba8f50a8bb09f05f0447d",
+      "data/assets/pubchem_evidence_heading_aliases.csv": "aaf22c1be7b97b569157e3e3605ffc2aa6363d8684eecd91823fe4ed127bad0b",
+      "data/assets/chemical_context.csv": "b5d339d2f8a95180bbfa06d60503ce82b000e13c55e037739f0312027113938d",
+      "data/assets/model_descriptors.csv": "85742d4c9e7f32818e77a3210dfc24f87bebf4f2d9baa06ac56e25cb58a5bbd9",
+      "data/assets/model_salt_policy_v4.3.9.csv": "03ea28de20fdf1c8cc226ede1d76504977e41d74f4cf1696084d82fdd8213acf",
+      "data/assets/pubchem_annotation_request_groups.csv": "250c8786dcb068ced9f1d7d0de80f0c880bc271979b155908d09506c45f94ca9",
+      "data/assets/descriptor_field_map.csv": "2c75211ff8b23beb3e04cf5c9210006f1790a9a3a88b020fd171eeaf7ea0e831",
+      "data/assets/pubchem_evidence_request_groups.csv": "b32313a38968e553267d9ad52eebc38d747070232eb71bf493de48c7734decd5",
+      "data/assets/ad_confidence_profiles_v4.3.11.csv": "5691828eaf854c9f022fca8dae569fc0fbd45f44c5d86d397af105f4f8a62eb6",
+      "data/assets/pubchem_evidence_basis_rules.csv": "aefecea2e01b5a10f96698ce7cf586283956192ff3e76c3e5fe4c0ef0e197f8c",
+      "data/assets/native_field_seed.csv": "562a2c6940e6c544a32017886ae32ac395ac2231c4b6b3d9bbb7e50f76e9c701",
+      "data/assets/native_model_seed.csv": "dfe81b463a963dd16c020f3c12d589192546ffa818da3a2423ad71d79799c9fc",
+      "data/assets/pubchem_evidence_model_map.csv": "9f1007e0efec5ec2fcf6ab13f14317220db58985c11ba03fbe8ebe60e0ae84b8",
+      "data/assets/pubchem_evidence_condition_flags.csv": "9fc1002af796c969771447dcfedd247ab9122580ecaf6876f42919d9381116f4",
+      "data/assets/native_neighbor_seed.csv": "c4c0e0eb3e15fbf1344a9fb61132850bb6ac3be747fb939309a39509946edc05",
+      "data/assets/pubchem_evidence_templates.csv": "970dfcb14648388753570f909bc00cd74aec8dfba6b18e4eb55aea2bacbe3c29",
+      "data/assets/model_metadata.csv": "e51bc3de7a6b4e65e52daa18059aaf71079aaa4cbf94d69840bea1092864d30a",
+      "data/assets/neighbor_field_map.csv": "14e0530f5676e76091ae12e124b009c1742d713b3e48a02663c53ff1a7ebdf19",
+      "data/assets/mechanism_library.csv": "8cc0a3e4e181a2a1b05cf49cee90fd7add8a08fb3917684c74dac0f847d4c725",
+      "data/assets/query_field_map.csv": "52b893008e66bb9ee0a7af34eb3dc3a84818484fd59a3586de51ad098f93aeb7",
+      "data/assets/general_field_map.csv": "f70975c1207c346a65a29131dfb93a0f1f901ff7a05b9815ba0f6df5b7910b82",
+      "data/reference_documents/OPERA_regulatory_confidence_guidance.pdf": "1efd605d409ac9b95b61c33dd2aa786948135043b12a396e6b1c60e500f1398e",
+      "data/assets/catalogue_sources/OPERA_models_2.9.xlsx": "8e40f9cc17488974edaf208b4e6ab581482315f7ee246392ce8456553d192060",
+      "data/assets/qmrfs/RBiodeg.pdf": "b0a543c1ffbe7e9f113e5dffc20ddec59e8bcf6c5b11b1abd3a31a126ee00154",
+      "data/assets/qmrfs/LogP.pdf": "073c5d1f4c9b22ed904ac94d87ecc63b45b82fdc5b76c405613bee56105a5e65",
+      "data/assets/qmrfs/BP.pdf": "a6f756993fde5efdf163f446fe21467dc81d6f58c17ced2af69e7b7e096e863b",
+      "data/assets/qmrfs/WS.pdf": "7030dff51e5b43d200bb803cb27d86ea3dbf93a0541852e781145f274d574059",
+      "data/assets/qmrfs/VP.pdf": "96b83df86114d1c19349bc1ad0fa7a653b8d500453f9e92adf1864571f34f6aa",
+      "data/assets/qmrfs/KOA.pdf": "7f44d5d6801e06ab9df9879bf8a78ac8cf27902e258356ba9be1595fe0745641",
+      "data/assets/qmrfs/AOH.pdf": "fd09d4d4ac445fff61d334228ae6379d4931076131ba70d4562a4f77d9d74851",
+      "data/assets/qmrfs/HL.pdf": "ec31b3530e37af2a1564a8c8c6d3a2c69d63094583e901a97acb690cb10598af",
+      "data/assets/qmrfs/KM.pdf": "5d8915b0b67fb3fcde078447b174478dbbe83ede827d1c4c1865cd13f277f9eb",
+      "data/assets/qmrfs/MP.pdf": "78f79db9d0c7ef5e4f08c9d2e2328b718bac1e4983ca8f27a0cb3924161f6e81",
+      "data/assets/qmrfs/KOC.pdf": "e8695328159edbcff364d39d887dd52ad17de83f13a176edd0e8c6983092589a",
+      "data/assets/qmrfs/BiodegHL.pdf": "c0d43f062468e76d216a44b6053e02f97e5ac1b72cc9f79f1eb3a72b27ce7195",
+      "data/assets/qmrfs/BCF.pdf": "216f07886481ed63ad19408bab116e35ad12123ac119a61be2efeacdf6986f9a",
+      "data/assets/qmrfs/CATMoS.pdf": "5a8d8bd5bc0d2defb8c05e05e964329254b0e54083f93401987438f3c15df689"
+    },
+    "baseline_renderer_byte_identical": true,
+    "canonical_report_expressions_byte_identical": true
+  },
+  "next_gate": "Import separately in KNIME 5.4; run offline/first/prepare; inspect sidecar and report outputs before inference work."
+}

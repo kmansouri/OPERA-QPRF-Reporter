@@ -45,11 +45,6 @@
         <entry key="sub-node-description" type="xstring" value="" />
         <config key="variable-filter">
             <entry key="filter-type" type="xstring" value="STANDARD" />
-            <config key="included_names">
-                <entry key="array-size" type="xint" value="2" />
-                <entry key="0" type="xstring" value="output_dir" />
-                <entry key="1" type="xstring" value="online_cache_file" />
-            </config>
             <config key="excluded_names">
                 <entry key="array-size" type="xint" value="0" />
             </config>
@@ -62,6 +57,12 @@
             </config>
             <config key="datatype">
                 <config key="typelist" />
+            </config>
+            <config key="included_names">
+                <entry key="array-size" type="xint" value="3" />
+                <entry key="0" type="xstring" value="output_dir" />
+                <entry key="1" type="xstring" value="online_cache_file" />
+                <entry key="2" type="xstring" value="llm_mode" />
             </config>
         </config>
         <config key="port-names">

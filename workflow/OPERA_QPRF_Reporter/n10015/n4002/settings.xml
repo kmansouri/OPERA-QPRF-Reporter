@@ -29,11 +29,12 @@
             <entry key="array-size" type="xint" value="0" />
         </config>
         <config key="rightIncludeCols">
-            <entry key="array-size" type="xint" value="4" />
+            <entry key="array-size" type="xint" value="5" />
             <entry key="0" type="xstring" value="descriptor_specific_html" />
             <entry key="1" type="xstring" value="neighbor_model_synthesis_html" />
             <entry key="2" type="xstring" value="query_mechanism_html" />
             <entry key="3" type="xstring" value="pva_sources_html" />
+            <entry key="4" type="xstring" value="ai_observations_json" />
         </config>
         <entry key="leftIncludeAll" type="xboolean" value="true" />
         <entry key="joinMode" type="xstring" value="LeftOuterJoin" />

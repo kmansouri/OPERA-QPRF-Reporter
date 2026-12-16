@@ -21,5 +21,9 @@
 # Preserve every editable workflow byte as archived, including historical text assets.
 workflow/** -text
 
+# Keep the investigation source digest stable across maintainer platforms.
+tools/ai/investigation/*.java text eol=lf
+examples/ai-investigation/**/*.tsv text eol=lf
+
 # Preserve native selected-finding fixture bytes on Windows and Unix.
 examples/core-selected-findings/*.tsv -text diff

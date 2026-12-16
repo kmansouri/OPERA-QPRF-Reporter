@@ -2,6 +2,18 @@
 
 Generate QSAR Prediction Reporting Format (QPRF) reports from existing OPERA prediction CSV files in **KNIME Analytics Platform 5.4**.
 
+## Development workflows
+
+Use the [Core workflow](workflow/OPERA_QPRF_Core) for key-free reporting. Its [build instructions](tools/core_review/README.md) reproduce the Core development package. Both editions are editable as separate KNIME workflows.
+
+### Optional AI workflow
+
+The [AI workflow source](workflow/OPERA_QPRF_Reporter) contains the tested **v4.7.0-dev.10** edition. Its default mode produces the standard report. Choose `prepare` to inspect the evidence locally, or explicitly choose `online` for a provider-assisted draft with a masked key prompt. Section 7 labels an accepted draft. Cancelling the key prompt or rejecting a response preserves the standard report.
+
+The [source-document investigation pilot](tools/ai/investigation/README.md) uses an assessor-selected finding and excerpts. The [caffeine replay](examples/ai-investigation/caffeine/README.md) runs offline. To reproduce the dev.10 archive from this checkout, run `python tools/ai/dev10_baseline.py reproduce <new-output.knwf>` in a maintainer environment. The expected digest is recorded in the [baseline provenance](release-notes/ai/dev10-baseline.json).
+
+## Stable Core release
+
 **Version 4.6.0** combines imported predictions, applicability-domain and confidence fields, exported neighbors, bundled QMRFs and endpoint interpretation in PDF and HTML reports. Complete deterministic reporting works offline. Optional online mode adds source-qualified PubChem identity, property and annotation evidence without an individual API key.
 
 The workflow uses native KNIME and community-extension nodes. Routine reporting needs no separate Python or R environment, custom script nodes or runtime LLM service. It does not rerun the OPERA models.
@@ -48,13 +60,13 @@ Source qualification does not establish compatible experimental conditions, a ca
 
 ## Input structures and versions
 
-Supply a target `SMILES` column and recognized neighbor SMILES fields for offline depictions. For example, `LogP_SMILES_neighbor_1` and `LogVP_SMILES_neighbor_1` are recognized aliases. InChIKeys and CAS numbers alone do not encode drawable structures. The [field maps](workflow/QPRF/data/assets/neighbor_field_map.csv) define accepted neighbor aliases.
+Supply a target `SMILES` column and recognized neighbor SMILES fields for offline depictions. For example, `LogP_SMILES_neighbor_1` and `LogVP_SMILES_neighbor_1` are recognized aliases. InChIKeys and CAS numbers alone do not encode drawable structures. The [field maps](workflow/OPERA_QPRF_Core/data/assets/neighbor_field_map.csv) define accepted neighbor aliases.
 
 An input-supplied structure is not automatically the QSAR-ready graph executed by OPERA. Reporter/content versions, historical QMRF versions, user-supplied execution declarations and version labels inferred from filenames remain separate provenance fields.
 
 ## Source, integration and future work
 
-The editable workflow is under [`workflow/QPRF`](workflow/QPRF); release assets include the importable `.knwf`, matching source ZIP and `SHA256SUMS`. Keep the complete workflow data area when importing or editing it.
+The editable Core workflow lives under [workflow/OPERA_QPRF_Core](workflow/OPERA_QPRF_Core). Release assets include the importable `.knwf`, matching source ZIP and `SHA256SUMS`. Keep the complete workflow data area when importing or editing it.
 
 The reporter exposes a documented [KNIME batch invocation contract](docs/OPERA_INTEGRATION.md). A built-in OPERA GUI/CLI adapter and deployed reporting service are future integration work. Current native acceptance does not certify unattended CLI/headless execution or every operating system.
 

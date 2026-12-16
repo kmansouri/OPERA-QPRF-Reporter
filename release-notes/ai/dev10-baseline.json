@@ -1,0 +1,62 @@
+{
+  "edition": "AI",
+  "package_version": "4.7.0-dev.10",
+  "archive_name": "OPERA_QPRF_Reporter_KNIME54_v4.7.0-dev.10.knwf",
+  "archive_root": "OPERA_QPRF_Reporter_v4.7.0-dev.10",
+  "archive_sha256": "c665d85792b6dcf0aab14a1dca75a10e226de3cb7c69a04052f3678ab1622bd3",
+  "file_count": 1114,
+  "core_base_commit": "4b65f5a02aaa1bb9716a5b72ee9285c6c63746f3",
+  "core_archive_sha256": "2508fc148e31255abc8eba4a183b9b6fa6086de978fa6ac93e237510075e6149",
+  "workflow_path": "workflow/OPERA_QPRF_Reporter",
+  "verification": {
+    "case": "caffeine LogP, original input row 1",
+    "platform": "KNIME 5.4",
+    "live_status": "accepted",
+    "section": 7,
+    "before": "0.76",
+    "excluded_rank": 4,
+    "after": "0.11",
+    "pdf_page": 15,
+    "report_sha256": {
+      "caffeine_LogP_QPRF_row_1_combined.html": "9d8ea80a3585c3be90b8a3d9ddf90305ccb2afbab80bd4ab13d9c5cc5a53c0d5",
+      "caffeine_LogP_QPRF_row_1_combined_styled.html": "53b3d714c11f2e88aaf90e579a2a622039ea75630c39c1194298b440ca802f03",
+      "caffeine_LogP_QPRF_row_1_combined.pdf": "09e28e9cbcb92a9461f05ef187d5d5630f73dcc1538cbb1fcd5969b0e0fb21e6"
+    },
+    "swapped_response": "maximum_error_phase_mismatch"
+  },
+  "zip_recipe": {
+    "compression": "DEFLATE, default compression level",
+    "create_system": 0,
+    "external_attr": 25165824,
+    "appended_members": [
+      "data/AI_CLOUD_v4.7.0-dev.6.md",
+      "data/AI_DESKTOP_KEY_v4.7.0-dev.7.md",
+      "n10015/n47200/settings.xml",
+      "n10015/n47201/settings.xml"
+    ],
+    "member_times": [
+      {
+        "end_exclusive": 543,
+        "time": [
+          2026,
+          12,
+          15,
+          16,
+          28,
+          48
+        ]
+      },
+      {
+        "end_exclusive": 1114,
+        "time": [
+          2026,
+          12,
+          15,
+          16,
+          28,
+          50
+        ]
+      }
+    ]
+  }
+}

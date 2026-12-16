@@ -1,18 +1,15 @@
-# OPERA QPRF Core 4.7.0-core.3
+# OPERA QPRF Reporter 4.7.0-dev.10
 
-Import the complete workflow into KNIME Analytics Platform 5.4. Configure
-**Input and options**, choose an OPERA prediction CSV and execute. Blank output
-directory uses the input CSV parent. Existing matching output files can be overwritten.
+Import the workflow in KNIME Analytics Platform 5.4. In **Input and options**, select the OPERA prediction CSV and the report options. Leave the root variable `llm_mode` blank to use the form selection.
 
-Offline reporting is complete. Online mode adds optional source-qualified
-PubChem context and exact-URL caching with reuse, refresh and bypass policies.
-Normal PubChem reporting requires no individual API key. EPA runtime retrieval
-and a runtime LLM are not included. Cache files are local and should not be committed.
+**Optional AI interpretation** defaults to **off**. Choose **prepare** to export local evidence and inspect the prompt. Choose **online** and execute to request an interpretation from GroqCloud using `openai/gpt-oss-120b`. PubChem retrieval uses the independent `internet_mode` setting.
 
-Section 7 adds a key-free review of the retained experimental and stored response pairs for eligible continuous endpoints. The review reports the largest error, its share, and an omission sensitivity comparison when the data support it. Follow-up questions identify which source records an assessor should check. The workflow embeds its question templates.
+When the first selected chemical is ready, enter your Groq key in **QPRF | Groq API key**. Selecting **OK** sends the selected evidence to Groq for the ready chemicals in this execution. The workflow holds the key in memory and uses it in the HTTPS authorization header. Selecting **Cancel** skips the provider and continues standard reporting. The masked prompt requires the KNIME desktop workbench.
 
-For ReadyBiodeg, the reporter compares each retained neighbor's observed class with its stored prediction. A class of 0 means not readily biodegradable and a class of 1 means readily biodegradable. When the two classes differ, section 7 names the affected records and asks the assessor to check the original study, test method and pass criterion. The question and its source records are also exported.
+The `*_QPRF_ai_preflight.csv` file records the provider outcome and any accepted paragraph templates. Each numeric fact in paragraph text uses a placeholder bound to a supplied fact ID. Limitations and unresolved questions use qualitative prose. Endpoints with no evidence IDs permit interpretation and limitation claims with empty evidence lists. The KNIME renderer adds accepted, row- and endpoint-matched reviews to section 7 in HTML and PDF. It fills fact placeholders from the saved prompt. A failure, rejection or cancelled key entry leaves the standard assessment available.
 
-Each report run writes `<input-stem>_QPRF_selected_findings.tsv` alongside the reports. Read it as a UTF-8 tab-separated table. Each record used by a section 7 question has its own row. The [column definitions](SELECTED_FINDINGS_SCHEMA_v1.json) describe each field. Use `finding_id` to select a question and `record_order` to read its records in comparison order. The header is present when the selected rows contain no findings.
+Validation checks the response structure, references and protected values. Review the scientific interpretation against the evidence before using generated text in a report.
 
-The underlying reporter, scientific library and public-data lookup come from v4.6.0. Its [native acceptance record](NATIVE_ACCEPTANCE_v4.6.0.json) documents that baseline. The Core [build manifest](build_manifest.json) records the source revision, graph counts and file checksums for this package.
+For supported continuous endpoints, KNIME computes descriptive comparisons from retained, eligible observed/stored neighbor pairs. They include mean absolute error, the largest individual contribution, a sensitivity calculation and, when available, a uniquely identified reversal in observed and stored ordering. The original neighbor set and OPERA prediction remain authoritative. A request-specific short ID maps back to each canonical fact before validation. Prose is a draft for scientific review.
+
+For a uniquely identified largest neighbor error with a retained comparison after exclusion, the review binds the before-exclusion maximum, excluded neighbor rank and after-exclusion maximum to distinct calculated facts. Section 7 uses KNIME's comparison sentence. An incompatible comparison is rejected.
