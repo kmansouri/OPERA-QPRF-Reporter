@@ -20,3 +20,6 @@
 
 # Preserve every editable workflow byte as archived, including historical text assets.
 workflow/** -text
+
+# Preserve native selected-finding fixture bytes on Windows and Unix.
+examples/core-selected-findings/*.tsv -text diff
