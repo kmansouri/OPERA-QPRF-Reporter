@@ -7,12 +7,13 @@
     </config>
     <config key="model">
         <config key="ColumnOrder">
-            <entry key="array-size" type="xint" value="5" />
+            <entry key="array-size" type="xint" value="6" />
             <entry key="0" type="xstring" value="source_row" />
             <entry key="1" type="xstring" value="endpoint" />
             <entry key="2" type="xstring" value="pva_evidence_html" />
             <entry key="3" type="xstring" value="pva_sources_html" />
-            <entry key="4" type="xstring" value="&lt;any unknown new column&gt;" />
+            <entry key="4" type="xstring" value="ai_observations_json" />
+            <entry key="5" type="xstring" value="&lt;any unknown new column&gt;" />
         </config>
     </config>
     <entry key="customDescription" type="xstring" value="Order the online summary columns" />

@@ -58,7 +58,7 @@
                 <config key="typelist" />
             </config>
             <config key="included_names">
-                <entry key="array-size" type="xint" value="10" />
+                <entry key="array-size" type="xint" value="11" />
                 <entry key="0" type="xstring" value="qprf_opera_csv" />
                 <entry key="1" type="xstring" value="qprf_output_dir" />
                 <entry key="2" type="xstring" value="qprf_endpoints" />
@@ -69,6 +69,7 @@
                 <entry key="7" type="xstring" value="qprf_online_cache_policy" />
                 <entry key="8" type="xstring" value="qprf_online_cache_max_age_days" />
                 <entry key="9" type="xstring" value="qprf_online_cache_file" />
+                <entry key="10" type="xstring" value="qprf_llm_mode" />
             </config>
         </config>
         <config key="port-names">

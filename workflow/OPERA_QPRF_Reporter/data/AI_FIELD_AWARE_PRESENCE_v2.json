@@ -1,0 +1,17 @@
+{
+  "result": "APPLIED_FIELD_AWARE_PRESENCE_QUALIFICATION",
+  "observed_native_defect": "transformation=none wrongly marked missing for BP, MP and CATMoS",
+  "universal_missingness": [
+    "null",
+    "empty",
+    "blank"
+  ],
+  "missing_marker_fields": [
+    "q_*_raw",
+    "figure_(observed|reference|smiles|cas)_[0-5]",
+    "_qprf434_nn_*"
+  ],
+  "other_nonblank_fields": "provided; this means supplied text, not scientifically verified evidence",
+  "original_raw_values_and_fact_ID_algorithm_changed": false,
+  "new_runtime_dependencies": false
+}
