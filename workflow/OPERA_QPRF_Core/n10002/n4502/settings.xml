@@ -92,6 +92,12 @@
                 <entry key="createdColumn" type="xstring" value="q_ghs_raw" />
                 <entry key="replacedColumn" type="xstring" value="q_ghs_raw" />
             </config>
+            <config key="9">
+                <entry key="script" type="xstring" value="if($[&quot;endpoint&quot;] = &quot;CATMoS&quot;, regex_replace(strip(missing_to_empty($[&quot;q_range_raw&quot;])), &quot;^(\\[\\s*[+-]?(?:[0-9]+(?:[.][0-9]*)?|[.][0-9]+)(?:[eE][+-]?[0-9]+)?\\s*)-(\\s*[+-]?(?:[0-9]+(?:[.][0-9]*)?|[.][0-9]+)(?:[eE][+-]?[0-9]+)?\\s*\\])$&quot;, &quot;$1:$2&quot;), strip(missing_to_empty($[&quot;q_range_raw&quot;])))" />
+                <entry key="columnOutputMode" type="xstring" value="APPEND" />
+                <entry key="createdColumn" type="xstring" value="q_range_parse" />
+                <entry key="replacedColumn" type="xstring" value="" />
+            </config>
         </config>
     </config>
     <config key="variables" />
