@@ -2,6 +2,8 @@
 
 This Java 17 pilot prepares an inspectable request for a single Core finding and validates a saved extraction. It runs alongside KNIME and reads two UTF-8 TSV files chosen by the assessor. All evidence comes from the excerpt text in those files. Preparation and validation run locally.
 
+The [KNIME 5.4 companion](knime-companion/README.md) runs the same preparation and validation code from workflow variables. The [caffeine fixture](../../../examples/ai-investigation/caffeine/README.md) includes the selected source cells, their provenance and a hand-authored response.
+
 ## Prepare a request
 
 In `finding.tsv`, use the following header with literal tabs. Add one row for each source record in the finding. Use the same finding ID and finding text on every row. Record IDs must distinguish the original source row, endpoint and neighbor rank when relevant.
