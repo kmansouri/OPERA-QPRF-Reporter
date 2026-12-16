@@ -1,0 +1,87 @@
+{
+  "edition": "Core",
+  "version": "4.7.0-core.7",
+  "status": "development_build",
+  "base_version": "4.7.0-core.6",
+  "base_commit": "57dbfcad9a6dc3e02ace1f0495180b235c381e90",
+  "core_source_commit": "bab7bacbec2733ed10582f81b7b301beb7079428",
+  "archive": "OPERA_QPRF_Core_KNIME54_v4.7.0-core.7.knwf",
+  "archive_sha256": "591c3c60ec82669026873a16eb7fc3e62802145101f846968ccfd088b861fb08",
+  "workflow_path": "workflow/OPERA_QPRF_Core",
+  "workflow_files": 1069,
+  "scientific_reference_files_identical_to_core_6": 41,
+  "platform": "KNIME Analytics Platform 5.4",
+  "mode": "offline",
+  "endpoints": [
+    "AOH",
+    "BCF",
+    "BP",
+    "BioDeg",
+    "CATMoS",
+    "HL",
+    "KM",
+    "KOA",
+    "Koc",
+    "LogP",
+    "MP",
+    "ReadyBiodeg",
+    "VP",
+    "WS"
+  ],
+  "all_endpoint_matrix": {
+    "native_batches": 6,
+    "html_pdf_pairs": 25,
+    "cover_interpretations_checked": 52,
+    "separate_pdf_cover_page": 1,
+    "combined_pdf_cover_pages": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "original_installation_entries_compared": 88553,
+    "isolated_application_and_per_case_p2_config_workspace": true,
+    "receipt": "release-notes/core/4.7.0-core.7-endpoint-matrix.json",
+    "receipt_sha256": "748a8fc2632a8fabb1afefbe21b7220108fb3edb3d2b741b07dd16397f93ac15"
+  },
+  "catmos": {
+    "fixture": "examples/core-result-interpretation/caffeine_CATMoS_class_controls.csv",
+    "native_case_count": 7,
+    "source": "CATMoS: Collaborative Acute Toxicity Modeling Suite, Table 2",
+    "doi": "10.1289/EHP8495",
+    "section_7_comparison_combinations": 37030,
+    "caffeine": {
+      "prediction_mg_per_kg": 269,
+      "predicted_range_mg_per_kg": [
+        150,
+        480
+      ],
+      "observed_range_mg_per_kg": [
+        280,
+        368
+      ],
+      "VT": 0,
+      "NT": 0,
+      "EPA": 2,
+      "GHS": 3,
+      "observed_range_crosses_upper_limit_of_GHS_3_mg_per_kg": 300
+    }
+  },
+  "BioDeg_independent_acceptance": {
+    "html_pdf_pairs": 4,
+    "separate_installation": true,
+    "cases": [
+      "Original caffeine",
+      "Original toluene",
+      "Caffeine with five ID-linked reference SMILES",
+      "Qualified or missing fields"
+    ],
+    "checked": [
+      "Target log10(days) and day equivalents, domain flags, source-range and measurement statements",
+      "Rank-specific observed and stored responses and error sensitivity",
+      "HTML and rendered PDF graph correspondence to the supplied SMILES",
+      "Unchanged predictions and numeric diagnostics under input-structure substitution"
+    ],
+    "QMRF_scope": "The bundled historical biodegradation half-life QMRF describes hydrocarbons. Input representations and reported domain flags are kept distinct."
+  }
+}

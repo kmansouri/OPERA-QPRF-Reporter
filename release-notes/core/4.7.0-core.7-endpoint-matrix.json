@@ -1,0 +1,810 @@
+{
+  "schema": "qprf.core.cover.qa.1",
+  "archive_sha256": "591c3c60ec82669026873a16eb7fc3e62802145101f846968ccfd088b861fb08",
+  "native_runtime": "KNIME Analytics Platform 5.4, offline",
+  "inputs": {
+    "separate": "Original OPERA 2.9 input row 1",
+    "combined": "Original OPERA 2.9 input row 3",
+    "observations": "Controlled target observations on original input row 1",
+    "sparse": "Synthetic HL point prediction without other evidence",
+    "compat": "Core.6 caffeine LogP and ReadyBiodeg",
+    "catmos": "Caffeine CATMoS and six synthetic class/bound/invalid controls"
+  },
+  "checks": {
+    "source": "Target results and units, quantitative range and experimental evidence, native field dictionary, selected evidence export, AD and confidence and retained neighbors checked against source values.",
+    "cover": "Every HTML interpretation paragraph matches the PDF front matter in order. Each separate report fits its complete interpretation on page 1. The combined reports continue across the opening pages.",
+    "structure": "Each cited HTML anchor resolves uniquely to the figure and neighbor rank of its endpoint.",
+    "compatibility": "Previous caffeine LogP and ReadyBiodeg opening text matches. Both all-family source rows and sparse-HL input also pass the existing Core.5 scientific report checks.",
+    "isolation": "Copied executable, native Chromium and plugins; per-run p2, configuration, workspace and temp; original install metadata fingerprint unchanged."
+  },
+  "physical_installation_files": 79018,
+  "original_installation_entries_compared": 88553,
+  "cases": {
+    "catmos": {
+      "native_exit": 0,
+      "seconds": 376,
+      "fixture_sha256": "ded4b79a59129675af341f9f33effb786d4bce04688998921eac356f553a13e8",
+      "html_pdf_pairs": 7,
+      "reports": [
+        {
+          "row": 1,
+          "pdf_pages": 20,
+          "endpoints": {
+            "CATMoS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": true,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 2,
+          "pdf_pages": 20,
+          "endpoints": {
+            "CATMoS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": true,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 3,
+          "pdf_pages": 20,
+          "endpoints": {
+            "CATMoS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": true,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 4,
+          "pdf_pages": 20,
+          "endpoints": {
+            "CATMoS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": true,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 5,
+          "pdf_pages": 20,
+          "endpoints": {
+            "CATMoS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": true,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 6,
+          "pdf_pages": 20,
+          "endpoints": {
+            "CATMoS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": true,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 7,
+          "pdf_pages": 20,
+          "endpoints": {
+            "CATMoS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 0,
+              "missing_or_invalid_calls_checked": 4,
+              "prediction_range_checked": true,
+              "observation_relations_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        }
+      ]
+    },
+    "combined": {
+      "native_exit": 0,
+      "seconds": 350,
+      "fixture_sha256": "b743ea4c30bce74fcdd9d710b835ba851eeb25dfe790ab88eb88f1832792d97e",
+      "html_pdf_pairs": 1,
+      "reports": [
+        {
+          "row": 3,
+          "pdf_pages": 172,
+          "endpoints": {
+            "AOH": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "BCF": {
+              "cover_pdf_pages": [
+                1,
+                2
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "BP": {
+              "cover_pdf_pages": [
+                2
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 1
+            },
+            "BioDeg": {
+              "cover_pdf_pages": [
+                2
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 3
+            },
+            "HL": {
+              "cover_pdf_pages": [
+                2
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "KM": {
+              "cover_pdf_pages": [
+                2,
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "KOA": {
+              "cover_pdf_pages": [
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "Koc": {
+              "cover_pdf_pages": [
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "LogP": {
+              "cover_pdf_pages": [
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "existing_cover_checked": true,
+              "distinct_rank_links_checked": 2
+            },
+            "MP": {
+              "cover_pdf_pages": [
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "ReadyBiodeg": {
+              "cover_pdf_pages": [
+                4
+              ],
+              "complete_paragraphs_on_cover": true,
+              "existing_cover_checked": true,
+              "distinct_rank_links_checked": 1
+            },
+            "VP": {
+              "cover_pdf_pages": [
+                4
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "WS": {
+              "cover_pdf_pages": [
+                4
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "CATMoS": {
+              "cover_pdf_pages": [
+                4
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": false,
+              "distinct_rank_links_checked": 0
+            }
+          }
+        }
+      ]
+    },
+    "separate": {
+      "native_exit": 0,
+      "seconds": 506,
+      "fixture_sha256": "b743ea4c30bce74fcdd9d710b835ba851eeb25dfe790ab88eb88f1832792d97e",
+      "html_pdf_pairs": 14,
+      "reports": [
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "AOH": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "BCF": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "BioDeg": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 3
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "BP": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 1
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 21,
+          "endpoints": {
+            "CATMoS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": false,
+              "distinct_rank_links_checked": 0
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "HL": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "KM": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 17,
+          "endpoints": {
+            "KOA": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "Koc": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "LogP": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "existing_cover_checked": true,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "MP": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "ReadyBiodeg": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "existing_cover_checked": true,
+              "distinct_rank_links_checked": 1
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "VP": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "WS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        }
+      ]
+    },
+    "sparse": {
+      "native_exit": 0,
+      "seconds": 209,
+      "fixture_sha256": "1e80548255fcf6ef31817e79762686bcf8aee7131294c0b4ff69656161bfb4ec",
+      "html_pdf_pairs": 1,
+      "reports": [
+        {
+          "row": 1,
+          "pdf_pages": 14,
+          "endpoints": {
+            "HL": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": false,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 0
+            }
+          }
+        }
+      ]
+    },
+    "observations": {
+      "native_exit": 0,
+      "seconds": 270,
+      "fixture_sha256": "bf1e27a09429dbc597468c537fe830d05dc0138b4b63c88aa4c19c3173d509f8",
+      "html_pdf_pairs": 1,
+      "reports": [
+        {
+          "row": 1,
+          "pdf_pages": 174,
+          "endpoints": {
+            "AOH": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "exact",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": true,
+              "distinct_rank_links_checked": 2
+            },
+            "BCF": {
+              "cover_pdf_pages": [
+                1,
+                2
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "exact",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": true,
+              "distinct_rank_links_checked": 2
+            },
+            "BP": {
+              "cover_pdf_pages": [
+                2
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "exact",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": true,
+              "distinct_rank_links_checked": 1
+            },
+            "BioDeg": {
+              "cover_pdf_pages": [
+                2
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "exact",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": true,
+              "distinct_rank_links_checked": 3
+            },
+            "HL": {
+              "cover_pdf_pages": [
+                2
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "interval",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "KM": {
+              "cover_pdf_pages": [
+                2,
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "exact",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": true,
+              "distinct_rank_links_checked": 2
+            },
+            "KOA": {
+              "cover_pdf_pages": [
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "exact",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": true,
+              "distinct_rank_links_checked": 2
+            },
+            "Koc": {
+              "cover_pdf_pages": [
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "exact",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": true,
+              "distinct_rank_links_checked": 2
+            },
+            "LogP": {
+              "cover_pdf_pages": [
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "existing_cover_checked": true,
+              "distinct_rank_links_checked": 2
+            },
+            "MP": {
+              "cover_pdf_pages": [
+                3
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "exact",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": true,
+              "distinct_rank_links_checked": 2
+            },
+            "ReadyBiodeg": {
+              "cover_pdf_pages": [
+                4
+              ],
+              "complete_paragraphs_on_cover": true,
+              "existing_cover_checked": true,
+              "distinct_rank_links_checked": 1
+            },
+            "VP": {
+              "cover_pdf_pages": [
+                4
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "exact",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": true,
+              "distinct_rank_links_checked": 2
+            },
+            "WS": {
+              "cover_pdf_pages": [
+                4
+              ],
+              "complete_paragraphs_on_cover": true,
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "bound",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false,
+              "distinct_rank_links_checked": 2
+            },
+            "CATMoS": {
+              "cover_pdf_pages": [
+                4
+              ],
+              "complete_paragraphs_on_cover": true,
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": false,
+              "distinct_rank_links_checked": 0
+            }
+          }
+        }
+      ]
+    },
+    "compat": {
+      "native_exit": 0,
+      "seconds": 145,
+      "fixture_sha256": "1d5c91a433d0e23f7cc953fe89fe3182a7362db4882d330409c46dc6b3910d73",
+      "html_pdf_pairs": 1,
+      "reports": [
+        {
+          "row": 1,
+          "pdf_pages": 28,
+          "endpoints": {
+            "LogP": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "existing_cover_checked": true,
+              "distinct_rank_links_checked": 3
+            },
+            "ReadyBiodeg": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "existing_cover_checked": true,
+              "distinct_rank_links_checked": 2
+            }
+          }
+        }
+      ]
+    }
+  },
+  "report_pairs": 25,
+  "pass": true
+}

@@ -31,6 +31,12 @@ Run [the two-endpoint caffeine input](../../examples/core-result-interpretation/
 
 Run [the controlled input](../../examples/core-result-interpretation/caffeine_controlled_ranks_and_missing.csv) in combined layout for both rows. The first row moves neighbor records between ranks and removes selected fields. The second supplies predictions with missing target and neighbor evidence. The figures, source ranks, comparisons and missing-data statements should follow each row.
 
+## Check CATMoS and the remaining quantitative covers
+
+Run [the seven CATMoS control rows](../../examples/core-result-interpretation/caffeine_CATMoS_class_controls.csv) for CATMoS in separate layout. Row 1 retains the caffeine inputs. Rows 2 through 7 change target values and class calls to exercise exact cutoffs, a censored observation, and invalid or missing values. Compare the opening paragraph with the exported rat oral LD50 in mg/kg and each of the four separate model calls. For row 1, the observed 280–368 mg/kg crosses the upper limit of 300 mg/kg for the exported GHS 3 category.
+
+Each separate endpoint report places its interpretation on the first page. In a combined report the opening section includes all selected endpoints and can span several pages. The packager refreshes cover source-column names from the bundled query and neighbor field maps, including endpoint-specific prefixes and supported aliases.
+
 ## Package the Core workflow
 
 From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.
