@@ -1,0 +1,78 @@
+{
+  "edition": "Core",
+  "version": "4.7.0-core.2",
+  "core_source_commit": "da6f93a5dee39876d72b6c9058117f855665a21b",
+  "base_version": "4.7.0-core.1",
+  "base_commit": "313aa3a263c57177ece79fe13e80662c299fb0c7",
+  "archive": "OPERA_QPRF_Core_KNIME54_v4.7.0-core.2.knwf",
+  "archive_sha256": "1866513cef47d5f748a3388d81ba4eb0f0bb553d581d8fec8390fa290a4fd690",
+  "workflow_files": 1069,
+  "native_nodes": 768,
+  "reference_assets_byte_equal_to_core_1": 41,
+  "target": "KNIME Analytics Platform 5.4",
+  "network_mode": "offline",
+  "schema": "qprf.selected_findings.1",
+  "caffeine_example": "examples/core-selected-findings/caffeine_LogP.tsv",
+  "validation_workspace": "knime-workspace/validation/qprf-core-selected-findings/run-1",
+  "native_receipt": "native-verification.json",
+  "verification": {
+    "caffeine": {
+      "endpoint": "LogP",
+      "input_rows": 1,
+      "exit_code": 0,
+      "input_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+      "records": 4,
+      "distinct_findings": 2,
+      "tsv_sha256": "0b88d2ae4c0e16762b7fe6fd9ce949b65372dba695dab70b76623c8414bdfd24",
+      "question_text_matched_html_and_pdf": true
+    },
+    "mixed": {
+      "endpoint": "auto (LogP and MP)",
+      "input_rows": 2,
+      "exit_code": 0,
+      "input_sha256": "a8fbf960c3cb931056c72d9fed0d8c103d27bcf21eb1f5d1c154b4bbd1cdcf28",
+      "records": 13,
+      "distinct_findings": 7,
+      "tsv_sha256": "b1344beecf510a425ab750b96e6c2837343f0fcb4e51b66c3d6217b4fe02d5d5",
+      "question_text_matched_html_and_pdf": true
+    },
+    "empty": {
+      "endpoint": "ReadyBiodeg",
+      "input_rows": 1,
+      "exit_code": 0,
+      "input_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+      "records": 0,
+      "distinct_findings": 0,
+      "tsv_sha256": "711e83b1b4dd91a17b53c7c7111e4c238611bf6780eb08c5bdc1806fd591ed6d",
+      "question_text_matched_html_and_pdf": true
+    },
+    "default": {
+      "endpoint": "LogP",
+      "input_rows": 1,
+      "exit_code": 0,
+      "input_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+      "records": 4,
+      "distinct_findings": 2,
+      "tsv_sha256": "0b88d2ae4c0e16762b7fe6fd9ce949b65372dba695dab70b76623c8414bdfd24",
+      "question_text_matched_html_and_pdf": true
+    }
+  },
+  "caffeine": {
+    "merged_finding": "source_row_1.LogP.largest_with_reversal",
+    "record_ids": [
+      "source_row_1.LogP.neighbor_4",
+      "source_row_1.LogP.neighbor_5"
+    ],
+    "contrast": "rank_4_minus_rank_5",
+    "observed_difference": "-0.56",
+    "stored_difference": "+0.31",
+    "separate_target_study_finding": "source_row_1.LogP.target_identity_with_observations"
+  },
+  "output_checks": [
+    "Configured output directory with combined reports",
+    "Blank output directory writes the same TSV beside the input CSV",
+    "Separate ReadyBiodeg report replaces old TSV with header only",
+    "Multiple source rows and endpoints keep distinct finding IDs",
+    "Caffeine and mixed-case question wording matches Core.1"
+  ]
+}

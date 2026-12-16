@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.7.0-core.2
+
+Core exports the section 7 questions and their source records to a UTF-8 TSV alongside each run's reports. Each finding carries the source row, endpoint, record identifiers and the observed and stored comparison roles.
+
 ## v4.7.0-core.1
 
 The first key-free Core development build branches from v4.6.0. Section 7 calculates retained-neighbor error summaries for eligible continuous endpoints and selects record-specific follow-up questions. The supplied OPERA predictions and scientific reference library retain their original provenance.
