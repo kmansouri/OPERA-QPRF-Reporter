@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.7.0-core.7
+
+All 14 Core endpoints have an opening interpretation. CATMoS uses its rat oral LD50 and its separate VT, NT, EPA and GHS calls. The other quantitative reports use each endpoint's documented response scale, domain evidence and retained neighbor records.
+
 ## v4.7.0-core.6
 
 The LogP and ReadyBiodeg result summaries interpret the target result alongside selected neighbor measurements or classes and link each cited rank to its structure display. LogP reports show how omitting the largest contributor changes the maximum absolute error among retained neighbors.

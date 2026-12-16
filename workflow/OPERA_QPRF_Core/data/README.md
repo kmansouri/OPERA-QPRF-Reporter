@@ -1,4 +1,4 @@
-# OPERA QPRF Core 4.7.0-core.6
+# OPERA QPRF Core 4.7.0-core.7
 
 Import the complete workflow into KNIME Analytics Platform 5.4. Configure
 **Input and options**, choose an OPERA prediction CSV and execute. Blank output
@@ -19,6 +19,6 @@ Each report run writes `<input-stem>_QPRF_selected_findings.tsv` alongside the r
 
 OPERA can supply several representative CAS numbers or DTXSIDs for one neighbor. Core resolves each identifier type independently. Padding and repeated copies of the same valid value resolve to one identifier. If a field has competing or malformed values, its selected-findings cell stays blank and the neighbor keeps its source rank.
 
-In LogP and ReadyBiodeg reports, the cover links each cited neighbor rank to its row in Figure 2. The interpretation uses the target values, applicability domain, confidence and paired neighbor observations from that endpoint. A drawing from a supplied SMILES depicts the input representation. It does not verify the identity of the material or the form used by the model. Source-qualified lookups are described separately.
+For each of the 14 report families, the opening interpretation links each cited neighbor rank to its row in Figure 2. CATMoS reads the exported LD50 in mg/kg and interprets the four exported VT, NT, EPA and GHS calls using their own class limits. BioDeg reports half-life on the log10(days) scale. ReadyBiodeg reports a screening class. The interpretation uses the target values, applicability domain, confidence and paired neighbor observations from that endpoint. A drawing from a supplied SMILES depicts the input representation. It does not verify the identity of the material or the form used by the model. Source-qualified lookups are described separately.
 
 The underlying reporter, scientific library and public-data lookup come from v4.6.0. Its [native acceptance record](NATIVE_ACCEPTANCE_v4.6.0.json) documents that baseline. The Core [build manifest](build_manifest.json) records the source revision, graph counts and file checksums for this package.
