@@ -13,7 +13,9 @@ The builder embeds the questions in the section 7 Java Snippet. Workflow users c
 
 The largest-error and ordering rules use retained neighbors with observed and stored numeric values. A reversed pair must switch order in the two series. A tie in either series cannot trigger a reversal. When the largest contributor belongs to the reversed pair, a single question asks for the original measurement and a comparison of the two records. A unique target-identity match with observations on both sides raises a separate question about shared study provenance.
 
-The ReadyBiodeg rule compares only retained neighbors whose observed and stored values are both binary classes. It lists all disagreeing ranks in a single question. Each corresponding TSV record has role `discordant_neighbor`. A padded source identifier such as `1025-15-6|` supplies one CAS. Multiple distinct CAS values leave that identifier blank, and the text still identifies the record by rank. Other classification endpoints can define their own class labels and record checks.
+For retained neighbors, evaluate the CAS and DTXSID lists separately. A padded value such as `591-76-4|` or two copies of the same value identifies one CAS. If the list contains distinct identifiers or a malformed token, keep the corresponding scalar field empty. Read the original source record by rank to examine the representative identifiers.
+
+The ReadyBiodeg rule compares only retained neighbors whose observed and stored values are both binary classes. It lists all disagreeing ranks in a single question. Each corresponding TSV record has role `discordant_neighbor`. Other classification endpoints can define their own class labels and record checks.
 
 To reproduce the caffeine class check in KNIME 5.4, select the [ReadyBiodeg input CSV](../../examples/core-selected-findings/caffeine_ReadyBiodeg_input.csv), choose offline mode and the ReadyBiodeg endpoint, and execute. The selected-findings TSV should match the [native output fixture](../../examples/core-selected-findings/caffeine_ReadyBiodeg.tsv).
 

@@ -52,11 +52,11 @@
     },
     {
       "name": "casrn",
-      "description": "Chemical Abstracts Service registry number from the record, when available."
+      "description": "Chemical Abstracts Service registry number from the record, when available. For a neighbor, padding and repeated copies of one valid identifier resolve to that value. Multiple distinct values or malformed tokens leave this field blank. CAS and DTXSID are resolved independently."
     },
     {
       "name": "dtxsid",
-      "description": "EPA DSSTox substance identifier from the record, when available."
+      "description": "EPA DSSTox substance identifier from the record, when available. For a neighbor, padding and repeated copies of one valid identifier resolve to that value. Multiple distinct values or malformed tokens leave this field blank. CAS and DTXSID are resolved independently."
     },
     {
       "name": "observed_value",
