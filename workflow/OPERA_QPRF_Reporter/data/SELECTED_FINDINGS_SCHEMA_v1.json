@@ -1,0 +1,86 @@
+{
+  "schema": "qprf.selected_findings.1",
+  "encoding": "UTF-8",
+  "delimiter": "\t",
+  "filename": "<input-stem>_QPRF_selected_findings.tsv",
+  "scope": "One table for the selected rows and endpoints of an OPERA input. Empty or inapplicable fields are blank. A selection with no findings produces the header alone.",
+  "row_key": [
+    "finding_id",
+    "record_id"
+  ],
+  "record_order_within_finding": "record_order",
+  "columns": [
+    {
+      "name": "finding_id",
+      "description": "Stable within one OPERA input for the source row, endpoint and selected rule. All records for the same question share this ID."
+    },
+    {
+      "name": "record_id",
+      "description": "Stable source record within the input row and endpoint. Neighbor records use source_row_<row>.<endpoint>.neighbor_<rank>."
+    },
+    {
+      "name": "record_label",
+      "description": "Human-readable source record label."
+    },
+    {
+      "name": "finding_text",
+      "description": "Selected question as shown in section 7, with HTML escaping decoded."
+    },
+    {
+      "name": "source_row",
+      "description": "One-based OPERA data row, excluding the header."
+    },
+    {
+      "name": "endpoint",
+      "description": "OPERA endpoint as reported."
+    },
+    {
+      "name": "trigger",
+      "description": "Rule that selected this question."
+    },
+    {
+      "name": "record_order",
+      "description": "One-based record position within the finding."
+    },
+    {
+      "name": "record_role",
+      "description": "Relationship of this record to the finding. In a reversal the minuend precedes the subtrahend."
+    },
+    {
+      "name": "neighbor_rank",
+      "description": "Original OPERA neighbor rank, where applicable."
+    },
+    {
+      "name": "casrn",
+      "description": "Chemical Abstracts Service registry number from the record, when available."
+    },
+    {
+      "name": "dtxsid",
+      "description": "EPA DSSTox substance identifier from the record, when available."
+    },
+    {
+      "name": "observed_value",
+      "description": "Observed response reported for this record, when available."
+    },
+    {
+      "name": "stored_value",
+      "description": "Stored prediction for a neighbor reference record when reported. This cell is blank on a target record; the current target prediction has a different role."
+    },
+    {
+      "name": "largest_error_rank",
+      "description": "Rank of the unique largest error when used to select this finding."
+    },
+    {
+      "name": "comparison_direction",
+      "description": "Ordered rank contrast for a reversal, e.g. rank_4_minus_rank_5."
+    },
+    {
+      "name": "observed_difference",
+      "description": "Observed response for the minuend minus the observed response for the subtrahend."
+    },
+    {
+      "name": "stored_difference",
+      "description": "Stored predicted response for the minuend minus the stored predicted response for the subtrahend."
+    }
+  ]
+}

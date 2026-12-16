@@ -9,10 +9,10 @@ from string import Formatter
 # Each finding comes from the same retained-neighbor calculations as section 7.
 # "other" is the member of the reversed pair other than the largest contributor.
 _TRIGGERS = {
-    "largest_with_reversal": ("overlap", {"endpoint", "largest", "other"}),
-    "largest_without_overlap": ("hasLargest && !overlap", {"endpoint", "largest"}),
-    "reversal_without_overlap": ("hasReversal && !overlap", {"endpoint", "first", "second"}),
-    "target_identity_with_observations": ("hasTarget", {"endpoint", "target"}),
+    "largest_with_reversal": ("overlap", {"endpoint", "largest", "other"}, "largestRank, reversalA, reversalB"),
+    "largest_without_overlap": ("hasLargest && !overlap", {"endpoint", "largest"}, "largestRank, largestRank"),
+    "reversal_without_overlap": ("hasReversal && !overlap", {"endpoint", "first", "second"}, "0, reversalA, reversalB"),
+    "target_identity_with_observations": ("hasTarget", {"endpoint", "target"}, "0, 0, targetRank"),
 }
 
 _METHOD = r'''String reviewNeighbor(String[] casByRank, int rank) {
@@ -26,9 +26,9 @@ _METHOD = r'''String reviewNeighbor(String[] casByRank, int rank) {
     return label;
 }
 
-String priorityQuestions(String endpoint, String[] casByRank, int largestRank,
+java.util.List<Finding> priorityQuestions(String endpoint, String[] casByRank, int largestRank,
         int reversalA, int reversalB, int targetRank) {
-    if (endpoint == null || endpoint.trim().isEmpty()) return "";
+    if (endpoint == null || endpoint.trim().isEmpty()) return java.util.Collections.emptyList();
     boolean hasLargest = largestRank >= 1 && largestRank <= 5;
     boolean hasReversal = reversalA >= 1 && reversalA <= 5 && reversalB >= 1
         && reversalB <= 5 && reversalA != reversalB;
@@ -40,7 +40,7 @@ String priorityQuestions(String endpoint, String[] casByRank, int largestRank,
     String second = hasReversal ? reviewNeighbor(casByRank, reversalB) : "";
     String other = largestRank == reversalA ? second : first;
     String target = hasTarget ? reviewNeighbor(casByRank, targetRank) : "";
-    java.util.List<String> questions = new java.util.ArrayList<String>();
+    java.util.List<Finding> questions = new java.util.ArrayList<Finding>();
 '''
 
 
@@ -57,7 +57,7 @@ def question_methods():
         if trigger in seen or rule["endpoint_family"] != "continuous":
             raise ValueError(f"Duplicate trigger or unsupported endpoint family in {source}: {trigger}")
         seen.add(trigger)
-        condition, allowed_fields = _TRIGGERS[trigger]
+        condition, allowed_fields, ranks = _TRIGGERS[trigger]
         expression = []
         for literal, field, spec, conversion in Formatter().parse(rule["question_template"]):
             if literal:
@@ -68,8 +68,13 @@ def question_methods():
                 expression.append(field)
         if not expression:
             raise ValueError(f"Empty question for {trigger}")
-        methods.append(f"    if ({condition}) {{\n        questions.add({' + '.join(expression)});\n    }}\n")
-    methods.append('    return String.join("\\n", questions);\n}\n')
+        text = " + ".join(expression)
+        methods.append(
+            f"    if ({condition}) {{\n"
+            f"        questions.add(new Finding({json.dumps(trigger)}, {text}, {ranks}));\n"
+            "    }\n"
+        )
+    methods.append("    return questions;\n}\n")
     return "".join(methods)
 
 def update_snippet(check=False):
