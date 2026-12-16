@@ -52,15 +52,20 @@ def question_methods():
 
     methods = [_METHOD]
     class_methods = []
+    catmos_methods = []
+    catmos_calls = {f"catmos_{call.lower()}_class_review": call for call in ("VT", "NT", "EPA", "GHS")}
     seen = set()
     for rule in rules:
         trigger = rule["trigger"]
         is_class_rule = trigger == "readybiodeg_class_disagreement"
-        family = "ReadyBiodeg" if is_class_rule else "continuous"
+        catmos_call = catmos_calls.get(trigger)
+        family = "CATMoS" if catmos_call else ("ReadyBiodeg" if is_class_rule else "continuous")
         if trigger in seen or rule["endpoint_family"] != family:
             raise ValueError(f"Duplicate trigger or unsupported endpoint family in {source}: {trigger}")
         seen.add(trigger)
-        if is_class_rule:
+        if catmos_call:
+            allowed_fields = {"observation", "relation", "definition"}
+        elif is_class_rule:
             allowed_fields = {"records"}
         else:
             condition, allowed_fields, ranks = _TRIGGERS[trigger]
@@ -75,6 +80,13 @@ def question_methods():
         if not expression:
             raise ValueError(f"Empty question for {trigger}")
         text = " + ".join(expression)
+        if catmos_call:
+            catmos_methods.append(
+                f"        case {json.dumps(catmos_call)}:\n"
+                f"            findings.add(new Finding({json.dumps(trigger)}, {text}, 0, 0));\n"
+                "            break;\n"
+            )
+            continue
         if is_class_rule:
             class_methods.append(
                 f"    findings.add(new Finding({json.dumps(trigger)}, {text}, 0, ranks));\n"
@@ -89,6 +101,9 @@ def question_methods():
     methods.append("\nvoid addReadyBiodegQuestion(String records, int[] ranks, List<Finding> findings) {\n")
     methods.extend(class_methods)
     methods.append("}\n")
+    methods.append("\nvoid addCatmosQuestion(String call, String observation, String relation, String definition, List<Finding> findings) {\n    switch (call) {\n")
+    methods.extend(catmos_methods)
+    methods.append("    }\n}\n")
     return "".join(methods)
 
 def update_snippet(check=False):

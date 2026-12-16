@@ -17,6 +17,8 @@ The ReadyBiodeg rule compares only retained neighbors whose observed and stored 
 
 To reproduce the caffeine class check in KNIME 5.4, select the [ReadyBiodeg input CSV](../../examples/core-selected-findings/caffeine_ReadyBiodeg_input.csv), choose offline mode and the ReadyBiodeg endpoint, and execute. The selected-findings TSV should match the [native output fixture](../../examples/core-selected-findings/caffeine_ReadyBiodeg.tsv).
 
+CATMoS target questions use the separate VT, NT, EPA and GHS calls reported on the CATMoS row and the target experimental oral LD50. The rule checks whether a reported observation can extend beyond the relevant model class interval. An exact value at a closed upper limit belongs to that interval. The exported question retains the original measurement qualifier or range. The quantitative LD50 prediction and stored neighbor responses retain their original roles. See [Table 2 of the CATMoS publication](https://doi.org/10.1289/EHP8495).
+
 ## Package the Core workflow
 
 From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.

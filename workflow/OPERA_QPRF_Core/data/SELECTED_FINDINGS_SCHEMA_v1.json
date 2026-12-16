@@ -44,7 +44,7 @@
     },
     {
       "name": "record_role",
-      "description": "Relationship of this record to the finding. In a reversal the minuend precedes the subtrahend. A ReadyBiodeg record with different observed and stored binary classes has the role discordant_neighbor."
+      "description": "Relationship of this record to the finding. In a reversal the minuend precedes the subtrahend. A ReadyBiodeg record with different observed and stored binary classes has the role discordant_neighbor. A CATMoS target study question uses target_class_review."
     },
     {
       "name": "neighbor_rank",
@@ -60,7 +60,7 @@
     },
     {
       "name": "observed_value",
-      "description": "Observed response reported for this record, when available."
+      "description": "Observed response reported for this record, when available. CATMoS class-review rows carry the qualified target LD50 observation in finding_text."
     },
     {
       "name": "stored_value",
