@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.7.0-core.5
+
+Core preserves unambiguous CAS and DTXSID values from delimited OPERA neighbor fields in section 7 findings, including BioDeg. Multiple distinct identifiers remain independently unresolved in the single-value TSV fields. Core also reads both bracketed hyphen and colon forms of the CATMoS predicted LD50 range for display and range checks.
+
 ## v4.7.0-core.4
 
 Section 7 selects CATMoS target-study questions using the model's VT, NT, EPA and GHS class definitions. Core and the optional AI workflow now have independent source directories and can be packaged separately.

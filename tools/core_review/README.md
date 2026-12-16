@@ -23,6 +23,8 @@ CATMoS target questions use the separate VT, NT, EPA and GHS calls reported on t
 
 To reproduce the caffeine CATMoS example, run [the single-row input](../../examples/core-selected-findings/caffeine_CATMoS_input.csv) offline with the CATMoS fields enabled. Compare the TSV with [the native example output](../../examples/core-selected-findings/caffeine_CATMoS.tsv). The [synthetic boundary](../../examples/core-selected-findings/CATMoS_synthetic_bounds.csv) and [invalid-input](../../examples/core-selected-findings/CATMoS_synthetic_invalid.csv) fixtures reuse the caffeine row and deliberately replace its values to test class limits, inequalities and missing fields. Their altered measurements and calls are test data.
 
+To check the BioDeg identifier cases in KNIME 5.4, import Core, choose the [eight-row CSV](../../examples/core-selected-findings/BioDeg_synthetic_identifiers.csv), select BioDeg and run all eight rows offline. Row 1 retains the original caffeine neighbor fields. Rows 2 through 8 deliberately change identifiers to exercise duplicated, ambiguous, malformed and missing values. Compare the selected records for row 1 with the [native caffeine findings](../../examples/core-selected-findings/caffeine_BioDeg.tsv).
+
 ## Package the Core workflow
 
 From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.

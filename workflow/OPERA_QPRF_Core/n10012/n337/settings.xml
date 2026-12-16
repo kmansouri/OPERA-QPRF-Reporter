@@ -416,7 +416,7 @@
                 <entry key="replacedColumn" type="xstring" value="" />
             </config>
             <config key="61">
-                <entry key="script" type="xstring" value="strip(missing_to_empty($[&quot;q_range_raw&quot;]))" />
+                <entry key="script" type="xstring" value="if($[&quot;_qprf430_fig_catmos&quot;], regex_replace(strip(missing_to_empty($[&quot;q_range_raw&quot;])), &quot;^(\\[\\s*[+-]?(?:[0-9]+(?:[.][0-9]*)?|[.][0-9]+)(?:[eE][+-]?[0-9]+)?\\s*)-(\\s*[+-]?(?:[0-9]+(?:[.][0-9]*)?|[.][0-9]+)(?:[eE][+-]?[0-9]+)?\\s*\\])$&quot;, &quot;$1:$2&quot;), strip(missing_to_empty($[&quot;q_range_raw&quot;])))" />
                 <entry key="columnOutputMode" type="xstring" value="APPEND" />
                 <entry key="createdColumn" type="xstring" value="_qprf430_fig_range_raw" />
                 <entry key="replacedColumn" type="xstring" value="" />
