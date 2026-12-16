@@ -1,0 +1,96 @@
+{
+  "edition": "Core",
+  "version": "4.7.0-core.1",
+  "core_source_commit": "9fb9a8aad3ce79bf1e72afa553a6e16a3b0a3aee",
+  "base_version": "4.6.0",
+  "base_commit": "4b65f5a02aaa1bb9716a5b72ee9285c6c63746f3",
+  "base_archive_sha256": "2508fc148e31255abc8eba4a183b9b6fa6086de978fa6ac93e237510075e6149",
+  "archive": "OPERA_QPRF_Core_KNIME54_v4.7.0-core.1.knwf",
+  "archive_sha256": "657afbe7b5147dc8e32a1dfe404e0baf013d75f06b30ec626a6342d8b5958ed1",
+  "workflow_files": 1063,
+  "reference_assets_byte_equal_to_v460": 41,
+  "platform": "KNIME Analytics Platform 5.4",
+  "network_mode": "offline",
+  "provider_credentials_required": false,
+  "validation_workspace": "knime-workspace/validation/qprf-core-first",
+  "html_and_pdf_checks": {
+    "caffeine": {
+      "endpoint": "LogP",
+      "rows": 1,
+      "native_exit_code": 0,
+      "input_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+      "reports": [
+        {
+          "fixture": "caffeine",
+          "pdf_pages": 17
+        }
+      ]
+    },
+    "classification": {
+      "endpoint": "ReadyBiodeg",
+      "rows": 1,
+      "native_exit_code": 0,
+      "input_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+      "reports": [
+        {
+          "fixture": "classification",
+          "pdf_pages": 17
+        }
+      ]
+    },
+    "boundaries": {
+      "endpoint": "LogP",
+      "rows": 4,
+      "native_exit_code": 0,
+      "input_sha256": "cd96d68334fa145413aaf3d08157eba1edbbbec544d6477159e3ef49fcb7ca2d",
+      "reports": [
+        {
+          "fixture": "zero",
+          "pdf_pages": 17
+        },
+        {
+          "fixture": "tied",
+          "pdf_pages": 17
+        },
+        {
+          "fixture": "one",
+          "pdf_pages": 17
+        },
+        {
+          "fixture": "missing",
+          "pdf_pages": 17
+        }
+      ]
+    }
+  },
+  "caffeine_logp": {
+    "retained_pairs": 4,
+    "largest_error_rank": 4,
+    "maximum_absolute_error": 0.76,
+    "maximum_after_omitting_rank_4": 0.11,
+    "mae": 0.24,
+    "mae_after_omitting_rank_4": 0.06667,
+    "rank_4_share_percent": 79.17,
+    "observed_rank_4_minus_rank_5": -0.56,
+    "stored_rank_4_minus_rank_5": 0.31,
+    "first_record_question_cas": [
+      "83-67-0",
+      "611-59-6"
+    ],
+    "target_study_check_cas": "58-08-2",
+    "pdf_section_page": 15
+  },
+  "v460_comparison": {
+    "endpoint": "LogP",
+    "input": "same first caffeine row, same offline combined options",
+    "original_scientific_text_matches": true,
+    "styled_links_in_order": 15,
+    "raw_row_html_byte_identical": true,
+    "metadata_variations": [
+      "build name",
+      "build version",
+      "timestamp",
+      "input path"
+    ]
+  }
+}

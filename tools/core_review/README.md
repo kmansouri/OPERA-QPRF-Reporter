@@ -12,3 +12,7 @@ python tools/core_review/questions.py --check
 The builder embeds the questions in the section 7 Java Snippet. Workflow users can run the resulting KNIME package offline. To add a finding, implement it in the snippet calculation, give it a named trigger in `questions.py`, and add a row with its required fields and wording. Check cases with and without the finding, as well as cases where the finding overlaps an existing trigger.
 
 The largest-error and ordering rules use retained neighbors with observed and stored numeric values. A reversed pair must switch order in the two series. A tie in either series cannot trigger a reversal. When the largest contributor belongs to the reversed pair, a single question asks for the original measurement and a comparison of the two records. A unique target-identity match with observations on both sides raises a separate question about shared study provenance.
+
+## Package the Core workflow
+
+From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.

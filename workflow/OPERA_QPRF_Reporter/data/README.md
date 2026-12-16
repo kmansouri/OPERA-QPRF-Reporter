@@ -1,4 +1,4 @@
-# OPERA QPRF Reporter 4.6.0
+# OPERA QPRF Core 4.7.0-core.1
 
 Import the complete workflow into KNIME Analytics Platform 5.4. Configure
 **Input and options**, choose an OPERA prediction CSV and execute. Blank output
@@ -9,12 +9,6 @@ PubChem context and exact-URL caching with reuse, refresh and bypass policies.
 Normal PubChem reporting requires no individual API key. EPA runtime retrieval
 and a runtime LLM are not included. Cache files are local and should not be committed.
 
-See [validation](VALIDATION.md), [native acceptance](NATIVE_ACCEPTANCE_v4.6.0.json)
-and the [full implementation pipeline](PIPELINE.md). The release repository also
-provides installation, usage, command-line and roadmap documents.
+Section 7 adds a key-free review of the retained experimental and stored response pairs for eligible continuous endpoints. The review reports the largest error, its share, and an omission sensitivity comparison when the data support it. Follow-up questions identify which source records an assessor should check. The workflow embeds its question templates.
 
-The accepted native build is dev.6. Public 4.6.0 changes its version labels,
-managed folder names and public metadata while retaining processing settings
-and scientific assets. See [runtime equivalence](RELEASE_RUNTIME_EQUIVALENCE.json).
-Historical development records retain their original scope; they are not current
-configuration or pending-acceptance instructions. Keep all workflow data assets.
+The underlying reporter, scientific library and public-data lookup come from v4.6.0. Its [native acceptance record](NATIVE_ACCEPTANCE_v4.6.0.json) documents that baseline. The Core [build manifest](build_manifest.json) records the source revision, graph counts and file checksums for this package.
