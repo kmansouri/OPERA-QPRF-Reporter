@@ -19,6 +19,8 @@ To reproduce the caffeine class check in KNIME 5.4, select the [ReadyBiodeg inpu
 
 CATMoS target questions use the separate VT, NT, EPA and GHS calls reported on the CATMoS row and the target experimental oral LD50. The rule checks whether a reported observation can extend beyond the relevant model class interval. An exact value at a closed upper limit belongs to that interval. The exported question retains the original measurement qualifier or range. The quantitative LD50 prediction and stored neighbor responses retain their original roles. See [Table 2 of the CATMoS publication](https://doi.org/10.1289/EHP8495).
 
+To reproduce the caffeine CATMoS example, run [the single-row input](../../examples/core-selected-findings/caffeine_CATMoS_input.csv) offline with the CATMoS fields enabled. Compare the TSV with [the native example output](../../examples/core-selected-findings/caffeine_CATMoS.tsv). The [synthetic boundary](../../examples/core-selected-findings/CATMoS_synthetic_bounds.csv) and [invalid-input](../../examples/core-selected-findings/CATMoS_synthetic_invalid.csv) fixtures reuse the caffeine row and deliberately replace its values to test class limits, inequalities and missing fields. Their altered measurements and calls are test data.
+
 ## Package the Core workflow
 
 From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.

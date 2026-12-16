@@ -1,0 +1,162 @@
+{
+  "edition": "Core",
+  "version": "4.7.0-core.4",
+  "core_source_commit": "2a5f11b6f7f2c72e21e530e70583fc52fee95f9a",
+  "base_version": "4.7.0-core.3",
+  "base_commit": "18d4f352232d561575d70da2a6f09d56d7aa96f1",
+  "archive": "OPERA_QPRF_Core_KNIME54_v4.7.0-core.4.knwf",
+  "archive_sha256": "d38692554cbf7a0d3d1a677ca8713784cdb7d07f1dd34d15e1b07a85d3768b6d",
+  "workflow_path": "workflow/OPERA_QPRF_Core",
+  "workflow_files": 1069,
+  "native_nodes": 768,
+  "scientific_reference_files_identical_to_core_3": 41,
+  "platform": "KNIME Analytics Platform 5.4",
+  "network_mode": "offline",
+  "class_reference": {
+    "title": "CATMoS: Collaborative Acute Toxicity Modeling Suite",
+    "location": "Table 2",
+    "doi": "10.1289/EHP8495"
+  },
+  "tested_classes": [
+    "VT",
+    "NT",
+    "EPA",
+    "GHS"
+  ],
+  "native_validation_folder": "knime-workspace/validation/qprf-core-catmos/native-final",
+  "native_receipt": "native-verification.json",
+  "caffeine_example_input": "examples/core-selected-findings/caffeine_CATMoS_input.csv",
+  "caffeine_example_output": "examples/core-selected-findings/caffeine_CATMoS.tsv",
+  "merge_verification": {
+    "pr": 2,
+    "merge_commit": "d8b2557553b76682604c236329e321bd90a73903",
+    "original_core_files_verified": 1069,
+    "original_core_sha256": "067dc0a68eb358818a693e9cb2b34149968d825aa16054379578d2677d9dd096",
+    "ai_files_verified": 1114,
+    "ai_baseline_rebuild_sha256": "c665d85792b6dcf0aab14a1dca75a10e226de3cb7c69a04052f3678ab1622bd3",
+    "ai_companion_rebuild_sha256": "967ac2e9c021fa2ebee499d9a2850457ea197b0dbec0e8559f2305021e945614",
+    "core_path": "workflow/OPERA_QPRF_Core",
+    "ai_path": "workflow/OPERA_QPRF_Reporter"
+  },
+  "cases": {
+    "full": {
+      "case": "full",
+      "archive_sha256": "d38692554cbf7a0d3d1a677ca8713784cdb7d07f1dd34d15e1b07a85d3768b6d",
+      "input_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+      "input_rows": 1,
+      "native_exit": 0,
+      "native_seconds": 247,
+      "question_text_match_html_pdf_tsv": true,
+      "tsv_sha256": "970cbdeda671075449be5f38bec6e2eae8c722dc19da87309720975fc053d791",
+      "records": 1,
+      "distinct_class_target_reviews": 1,
+      "classes_triggered_by_row": {
+        "1": [
+          "catmos_ghs_class_review"
+        ]
+      },
+      "pdfs": 1,
+      "caffeine_question": "The exported target rat oral LD50 of 280-368 mg/kg only partly overlaps the interval for CATMoS GHS=3, model category 3 (above 50 and at or below 300 mg/kg). Which rat oral study and LD50 value or limit should the assessor use to review this model GHS category?",
+      "pdf_pages_with_question": [
+        19
+      ],
+      "target_cas": "58-08-2"
+    },
+    "compact": {
+      "case": "compact",
+      "archive_sha256": "d38692554cbf7a0d3d1a677ca8713784cdb7d07f1dd34d15e1b07a85d3768b6d",
+      "input_sha256": "5e85794448b605e66a6dd67d26c185b6ce437efbac132c09335154911cbe4f06",
+      "input_rows": 1,
+      "native_exit": 0,
+      "native_seconds": 117,
+      "question_text_match_html_pdf_tsv": true,
+      "tsv_sha256": "970cbdeda671075449be5f38bec6e2eae8c722dc19da87309720975fc053d791",
+      "records": 1,
+      "distinct_class_target_reviews": 1,
+      "classes_triggered_by_row": {
+        "1": [
+          "catmos_ghs_class_review"
+        ]
+      },
+      "pdfs": 1,
+      "caffeine_question": "The exported target rat oral LD50 of 280-368 mg/kg only partly overlaps the interval for CATMoS GHS=3, model category 3 (above 50 and at or below 300 mg/kg). Which rat oral study and LD50 value or limit should the assessor use to review this model GHS category?",
+      "pdf_pages_with_question": [
+        19
+      ],
+      "target_cas": "58-08-2"
+    },
+    "bounds": {
+      "case": "bounds",
+      "archive_sha256": "d38692554cbf7a0d3d1a677ca8713784cdb7d07f1dd34d15e1b07a85d3768b6d",
+      "input_sha256": "f5d5d4f68a4a45093738119d57ba6c7a6b566ba698f23133ae37a8ebb012b0a4",
+      "input_rows": 7,
+      "native_exit": 0,
+      "native_seconds": 369,
+      "question_text_match_html_pdf_tsv": true,
+      "tsv_sha256": "60e6146290a8f71b592b5ec1979ada267b77cb5ed2e3de7f30ed41ad0e7d7648",
+      "records": 8,
+      "distinct_class_target_reviews": 8,
+      "classes_triggered_by_row": {
+        "1": [
+          "catmos_vt_class_review",
+          "catmos_nt_class_review",
+          "catmos_epa_class_review",
+          "catmos_ghs_class_review"
+        ],
+        "2": [],
+        "3": [],
+        "4": [
+          "catmos_epa_class_review"
+        ],
+        "5": [
+          "catmos_nt_class_review",
+          "catmos_epa_class_review",
+          "catmos_ghs_class_review"
+        ],
+        "6": [],
+        "7": []
+      },
+      "pdfs": 7
+    },
+    "invalid": {
+      "case": "invalid",
+      "archive_sha256": "d38692554cbf7a0d3d1a677ca8713784cdb7d07f1dd34d15e1b07a85d3768b6d",
+      "input_sha256": "6537abf23333734fa0aa2d9ae96ec297d67276a180a9786ad5130e5683f748b1",
+      "input_rows": 5,
+      "native_exit": 0,
+      "native_seconds": 218,
+      "question_text_match_html_pdf_tsv": true,
+      "tsv_sha256": "711e83b1b4dd91a17b53c7c7111e4c238611bf6780eb08c5bdc1806fd591ed6d",
+      "records": 0,
+      "distinct_class_target_reviews": 0,
+      "classes_triggered_by_row": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": [],
+        "5": []
+      },
+      "pdfs": 5
+    },
+    "compat": {
+      "case": "compat",
+      "archive_sha256": "d38692554cbf7a0d3d1a677ca8713784cdb7d07f1dd34d15e1b07a85d3768b6d",
+      "input_sha256": "dc9be803bef50e3a15222460a7beac71041c2534755b6a94bddd035ac1cc386a",
+      "input_rows": 1,
+      "native_exit": 0,
+      "native_seconds": 172,
+      "question_text_match_html_pdf_tsv": true,
+      "tsv_sha256": "6e4e9f556c5e4c9f9163bcc393c3bb632080a57524c1afab50dfef6ae291cd87",
+      "records": 7,
+      "distinct_class_target_reviews": 1,
+      "classes_triggered_by_row": {
+        "1": [
+          "catmos_ghs_class_review"
+        ]
+      },
+      "pdfs": 1,
+      "baseline_unchanged_records": 6,
+      "baseline_summary_paragraphs_matched": 6
+    }
+  }
+}

@@ -1,4 +1,4 @@
-# OPERA QPRF Core 4.7.0-core.3
+# OPERA QPRF Core 4.7.0-core.4
 
 Import the complete workflow into KNIME Analytics Platform 5.4. Configure
 **Input and options**, choose an OPERA prediction CSV and execute. Blank output
@@ -12,6 +12,8 @@ and a runtime LLM are not included. Cache files are local and should not be comm
 Section 7 adds a key-free review of the retained experimental and stored response pairs for eligible continuous endpoints. The review reports the largest error, its share, and an omission sensitivity comparison when the data support it. Follow-up questions identify which source records an assessor should check. The workflow embeds its question templates.
 
 For ReadyBiodeg, the reporter compares each retained neighbor's observed class with its stored prediction. A class of 0 means not readily biodegradable and a class of 1 means readily biodegradable. When the two classes differ, section 7 names the affected records and asks the assessor to check the original study, test method and pass criterion. The question and its source records are also exported.
+
+For CATMoS, section 7 checks a reported target oral LD50 observation against the predicted very toxic (VT), nontoxic (NT), EPA or GHS class when the source supplies both. If the observation extends outside the predicted class, the question names the class and asks which original study supports the observation. Class limits are specific to the CATMoS model and are given in [Mansouri et al., Table 2](https://doi.org/10.1289/EHP8495).
 
 Each report run writes `<input-stem>_QPRF_selected_findings.tsv` alongside the reports. Read it as a UTF-8 tab-separated table. Each record used by a section 7 question has its own row. The [column definitions](SELECTED_FINDINGS_SCHEMA_v1.json) describe each field. Use `finding_id` to select a question and `record_order` to read its records in comparison order. The header is present when the selected rows contain no findings.
 

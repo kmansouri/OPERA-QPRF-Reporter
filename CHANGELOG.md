@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.7.0-core.4
+
+Section 7 selects CATMoS target-study questions using the model's VT, NT, EPA and GHS class definitions. Core and the optional AI workflow now have independent source directories and can be packaged separately.
+
 ## v4.7.0-core.3
 
 When experimental and stored ReadyBiodeg classes disagree among retained neighbors, section 7 asks one question identifying the affected records. Each contributes one row to the selected-findings TSV.
