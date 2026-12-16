@@ -1,0 +1,26 @@
+# Section 7 record checks
+
+`question_rules.csv` defines the questions included in the offline report. Edit the question wording or the integer priority there. A lower priority number puts a question earlier in the report. Each template can use the fields allowed for its trigger in `questions.py`. Source identifiers fall back to the OPERA neighbor rank when the row has no usable CAS registry number.
+
+From the Core checkout, run the following after editing the table.
+
+```powershell
+python tools/core_review/questions.py
+python tools/core_review/questions.py --check
+```
+
+The builder embeds the questions in the section 7 Java Snippet. Workflow users can run the resulting KNIME package offline. To add a finding, implement it in the snippet calculation, give it a named trigger in `questions.py`, and add a row with its required fields and wording. Check cases with and without the finding, as well as cases where the finding overlaps an existing trigger.
+
+The largest-error and ordering rules use retained neighbors with observed and stored numeric values. A reversed pair must switch order in the two series. A tie in either series cannot trigger a reversal. When the largest contributor belongs to the reversed pair, a single question asks for the original measurement and a comparison of the two records. A unique target-identity match with observations on both sides raises a separate question about shared study provenance.
+
+The ReadyBiodeg rule compares only retained neighbors whose observed and stored values are both binary classes. It lists all disagreeing ranks in a single question. Each corresponding TSV record has role `discordant_neighbor`. A padded source identifier such as `1025-15-6|` supplies one CAS. Multiple distinct CAS values leave that identifier blank, and the text still identifies the record by rank. Other classification endpoints can define their own class labels and record checks.
+
+To reproduce the caffeine class check in KNIME 5.4, select the [ReadyBiodeg input CSV](../../examples/core-selected-findings/caffeine_ReadyBiodeg_input.csv), choose offline mode and the ReadyBiodeg endpoint, and execute. The selected-findings TSV should match the [native output fixture](../../examples/core-selected-findings/caffeine_ReadyBiodeg.tsv).
+
+CATMoS target questions use the separate VT, NT, EPA and GHS calls reported on the CATMoS row and the target experimental oral LD50. The rule checks whether a reported observation can extend beyond the relevant model class interval. An exact value at a closed upper limit belongs to that interval. The exported question retains the original measurement qualifier or range. The quantitative LD50 prediction and stored neighbor responses retain their original roles. See [Table 2 of the CATMoS publication](https://doi.org/10.1289/EHP8495).
+
+To reproduce the caffeine CATMoS example, run [the single-row input](../../examples/core-selected-findings/caffeine_CATMoS_input.csv) offline with the CATMoS fields enabled. Compare the TSV with [the native example output](../../examples/core-selected-findings/caffeine_CATMoS.tsv). The [synthetic boundary](../../examples/core-selected-findings/CATMoS_synthetic_bounds.csv) and [invalid-input](../../examples/core-selected-findings/CATMoS_synthetic_invalid.csv) fixtures reuse the caffeine row and deliberately replace its values to test class limits, inequalities and missing fields. Their altered measurements and calls are test data.
+
+## Package the Core workflow
+
+From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.

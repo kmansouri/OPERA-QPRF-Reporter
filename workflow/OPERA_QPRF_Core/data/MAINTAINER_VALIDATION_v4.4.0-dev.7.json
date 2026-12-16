@@ -1,0 +1,32 @@
+{
+  "version": "4.4.0-dev.7",
+  "kind": "User-supplied native reports and timing review",
+  "scope": "One chemical CAS58-08-2, five separate online cached reports: BP,CATMoS,LogP,MP,VP.",
+  "outcome": "Input recovery and report generation successful; no new scientific content error.",
+  "checks": {
+    "PDF_pages": 100,
+    "neighbor_residuals": 21,
+    "property_packets": 25,
+    "source_links": 60
+  },
+  "timings_seconds": {
+    "shared_online_lookup": 2.203,
+    "Expression6002": 4.146,
+    "native_captures_accumulated": 14.999,
+    "PDF_writers_accumulated": 3.663,
+    "GET_recorded": 0
+  },
+  "timing_limit": "Accumulated node work, not a wall-clock total.",
+  "remaining_presentation_findings": [
+    "Orphan neighbor headings in LogP,CATMoS,VP.",
+    "CATMoS domain table header orphan.",
+    "Native raw-SMILES display wraps can affect copied strings."
+  ],
+  "not_established": [
+    "All-model native coverage",
+    "New combined/offline/CLI cases",
+    "Refresh/bypass/expiry/failure cases",
+    "Current dev.8 integration"
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

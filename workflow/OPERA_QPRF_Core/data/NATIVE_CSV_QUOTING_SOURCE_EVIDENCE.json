@@ -1,0 +1,91 @@
+{
+  "CSV_WRITER_ENUM_PROOF.json": {
+    "status": "STATIC_PRIMARY_ENUM_VERIFIED",
+    "node_factory": "org.knime.base.node.io.csvwriter.CSVWriterNodeFactory",
+    "source_url": "https://raw.githubusercontent.com/knime-oss/knime-base/releases/STS/org.knime.base/src-deprecated/org/knime/base/node/io/csvwriter/FileWriterSettings.java",
+    "web_reference": "turn147740802view0",
+    "source_root_discovery": "org.knime.base/.classpath includes src-deprecated; legacy source is not in src.",
+    "persisted_setting": {
+      "key": "quoteMode",
+      "type": "xstring",
+      "value": "ALWAYS"
+    },
+    "enum_values": [
+      "IF_NEEDED",
+      "STRINGS",
+      "ALWAYS",
+      "REPLACE"
+    ],
+    "evidence_lines": [
+      "L61:     /** mode specifying how to quote the data. */",
+      "L62:     public enum quoteMode {",
+      "L63:         /** use quotes only if needed. */",
+      "L64:         IF_NEEDED,",
+      "L65:         /** use quotes always on non-numerical data. */",
+      "L66:         STRINGS,",
+      "L67:         /** always put quotes around the data. */",
+      "L68:         ALWAYS,",
+      "L69:         /** don't use quotes, replace separator pattern in data. */",
+      "L70:         REPLACE",
+      "L102:     private static final String CFGKEY_QUOTE_MODE = \"quoteMode\";",
+      "L212:         m_quoteBegin = settings.getString(CFGKEY_QUOTE_BEGIN, \"\\\"\");",
+      "L213:         m_quoteEnd = settings.getString(CFGKEY_QUOTE_END, \"\\\"\");",
+      "L214:         String mode = settings.getString(CFGKEY_QUOTE_MODE, quoteMode.STRINGS.name());",
+      "L215:         try {",
+      "L216:             m_quoteMode = Enum.valueOf(quoteMode.class, mode);",
+      "L217:         } catch (IllegalArgumentException iae) {",
+      "L218:             throw new InvalidSettingsException(\"Specified quotation mode ('\" + mode + \"') is unknown.\");",
+      "L246:     public void saveSettingsTo(final NodeSettingsWO settings) {",
+      "L247: ",
+      "L248:         settings.addString(CFGKEY_SEPARATOR, m_colSeparator);",
+      "L249:         settings.addString(CFGKEY_MISSING, m_missValuePattern);",
+      "L250:         settings.addString(CFGKEY_QUOTE_BEGIN, m_quoteBegin);",
+      "L251:         settings.addString(CFGKEY_QUOTE_END, m_quoteEnd);",
+      "L252:         settings.addString(CFGKEY_QUOTE_MODE, m_quoteMode.name());",
+      "L253:         settings.addString(CFGKEY_QUOTE_REPL, m_quoteReplacement);"
+    ],
+    "inference": "The exact enum name ALWAYS is accepted by Enum.valueOf and persisted by m_quoteMode.name().",
+    "limits": [
+      "Retrieved official releases/STS source, not the installed KNIME5.4 bundle bytecode.",
+      "No native workflow execution or corrected CSV observed yet.",
+      "Branch-specific releases/2024-12 source fetch unsuccessful through web retriever so far."
+    ],
+    "recommended_scope": "Change only the two new audit writers from IF_NEEDED to ALWAYS, retaining quoteBegin/quoteEnd double-quote and quoteReplacement doubled double-quote; newline/escaping proof handled separately."
+  },
+  "CSV_WRITER_NEWLINE_PROOF.json": {
+    "status": "PRIMARY_SOURCE_VERIFIED_AND_REFERENCE_METHOD_TESTED",
+    "source_url": "https://raw.githubusercontent.com/knime-oss/knime-base/releases/STS/org.knime.base/src-deprecated/org/knime/base/node/io/csvwriter/CSVWriter.java",
+    "source_ref": "turn504254290view0",
+    "factory_chain": "CSVWriterNodeModel.java lines263–275 instantiates CSVWriter with copied FileWriterSettings.",
+    "always": "quoteString305–316 ALWAYS calls replaceAndQuote for every nonmissing data value reaching it.",
+    "if_needed": "quoteString317–334 checks separator containment or equality with missing-value pattern only; LF, CR, CRLF and quote characters alone are not triggers.",
+    "preserve": "replaceAndQuote361–390 wraps in configured quoteBegin/quoteEnd and replaces embedded quoteEnd only. With quoteReplacement double-quote doubled, embedded literal quotes remain CSV-safe; LF/CRLF bytes are retained as Java characters.",
+    "record_endings": "Constructor130–133 selects configured record ending or system default; newLine457–459 writes m_newLine. This does not normalize embedded cell newlines.",
+    "missing_cells": "write234–236 writes missing-value pattern without quoting, including ALWAYS.",
+    "settings_tested": {
+      "separator": ",",
+      "quoteBegin": "\"",
+      "quoteEnd": "\"",
+      "quoteReplacement": "\"\"",
+      "ReplSepInStrings": false,
+      "missingValuePattern": "",
+      "lineEndingMode": [
+        "LF",
+        "CRLF"
+      ]
+    },
+    "reference_test_summary": {
+      "status": "PASS",
+      "cases": 56,
+      "ALWAYS_exact_roundtrips": 28,
+      "ALWAYS_cases": 28,
+      "IF_NEEDED_multiline_no_comma_splits": 14
+    },
+    "limits": [
+      "Extracted exact methods from current official releases/STS source with a minimal matching settings stub.",
+      "Not an installed KNIME 5.4 native writer execution; exact installed source revision not retrieved.",
+      "Tests nonmissing String cells only; native writer deliberately bypasses quoting for missing cells.",
+      "Source text reconstructed from all numbered web lines; not claimed byte-identical HTTP response."
+    ]
+  }
+}

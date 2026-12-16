@@ -1,0 +1,45 @@
+{
+  "version": "4.5.2",
+  "date": "2026-11-24",
+  "query": "Caffeine, CAS58-08-2, CID2519",
+  "scope": "Five separate supplied online Reuse PDFs and their timing CSV; no HTML files attached.",
+  "result": "NATIVE_SOURCE_EXTRACTION_CONFIRMED_WITH_SELECTION_AND_PRESENTATION_LIMITS",
+  "pages": {
+    "BP": 23,
+    "MP": 23,
+    "VP": 23,
+    "LogP": 22,
+    "CATMoS": 25
+  },
+  "total_pages": 116,
+  "rendered_annotation_entries": {
+    "BP": 5,
+    "MP": 6,
+    "VP": 10,
+    "LogP": 9,
+    "CATMoS": 10
+  },
+  "total_rendered_entries": 40,
+  "unique_shared_citation_IDs": 17,
+  "all_displayed_citation_IDs_present_in_source_catalogue": true,
+  "core_report_content_and_cover_values_preserved": true,
+  "selection_limits": [
+    "CATMoS ten slots contain nine solubility entries and one LogP entry; no mechanism/metabolism passage displayed.",
+    "VP ten slots contain nine thermal-context entries and one vapor-pressure entry."
+  ],
+  "layout": "No material clipping, stacked letters, empty tables or missing figures; new annotation/source sections are dense and source-paragraph continuations/sparse final pages remain.",
+  "timing_ms": {
+    "property_GET": 0,
+    "annotation_GET": 0,
+    "parser_native_node_duration_sum": 4182,
+    "formatter_native_node_duration_sum": 337,
+    "five_two_part_narrative_captures_accumulated": 27521,
+    "five_PDF_writes_accumulated": 6502
+  },
+  "limits": [
+    "Overlapping, nested and repeated node durations are not total elapsed workflow time.",
+    "Only one chemical and five models were demonstrated in these current native reports.",
+    "The actual raw annotation-cache CSV was not attached."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

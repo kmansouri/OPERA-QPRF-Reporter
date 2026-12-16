@@ -1,0 +1,377 @@
+{
+  "workflow": "<build-workspace>/analysis/v430/workflow/OPERA_QPRF_Reporter",
+  "exact_factories": [
+    "org.knime.base.node.preproc.stringmanipulation.StringManipulationNodeFactory",
+    "org.knime.base.node.preproc.stringmanipulation.variable.StringManipulationVariableNodeFactory"
+  ],
+  "nodes_examined": 211,
+  "nodes_changed": 1,
+  "empty_configs_removed": 1,
+  "nonempty_binding_configs_preserved": 0,
+  "flow_variable_expression_references_before": [
+    {
+      "file": "06_Neighbor_identity_and_structural_context (#10006)/Format all neighbor evidence (#248)/settings.xml",
+      "references": [
+        [
+          "S",
+          "qprf_internet_mode"
+        ]
+      ]
+    },
+    {
+      "file": "15_Assemble_canonical_report_content (#10015)/PDF section 1 content (#379)/settings.xml",
+      "references": [
+        [
+          "S",
+          "report_assessor"
+        ],
+        [
+          "S",
+          "report_assessor"
+        ],
+        [
+          "S",
+          "report_date"
+        ],
+        [
+          "S",
+          "report_date"
+        ],
+        [
+          "S",
+          "intended_use"
+        ],
+        [
+          "S",
+          "intended_use"
+        ],
+        [
+          "S",
+          "executed_model_version"
+        ],
+        [
+          "S",
+          "executed_model_version"
+        ],
+        [
+          "S",
+          "executed_structure_record"
+        ],
+        [
+          "S",
+          "executed_structure_record"
+        ],
+        [
+          "S",
+          "adequacy_review"
+        ],
+        [
+          "S",
+          "adequacy_review"
+        ],
+        [
+          "S",
+          "qprf_opera_csv"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Read Figure 1 model facts (#73)/settings.xml",
+      "references": [
+        [
+          "S",
+          "native_facts_html"
+        ],
+        [
+          "S",
+          "native_facts_html"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Read Figure 2 model neighbors (#133)/settings.xml",
+      "references": [
+        [
+          "S",
+          "native_neighbors_html"
+        ],
+        [
+          "S",
+          "native_neighbors_html"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Select included chart models (#71)/settings.xml",
+      "references": [
+        [
+          "S",
+          "model_names"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/QPRF text from loop variable (#456)/settings.xml",
+      "references": [
+        [
+          "S",
+          "html_body"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Styled HTML destination (#457)/settings.xml",
+      "references": [
+        [
+          "S",
+          "report_path"
+        ]
+      ]
+    },
+    {
+      "file": "17_Original_source_row_audit (#10017)/Audit text from loop variable (#479)/settings.xml",
+      "references": [
+        [
+          "S",
+          "html_body"
+        ]
+      ]
+    },
+    {
+      "file": "Default reports beside OPERA CSV (#12)/settings.xml",
+      "references": [
+        [
+          "S",
+          "output_dir"
+        ],
+        [
+          "S",
+          "output_dir"
+        ],
+        [
+          "S",
+          "qprf_opera_csv"
+        ],
+        [
+          "S",
+          "output_dir"
+        ]
+      ]
+    },
+    {
+      "file": "Prefix reports with input filename (#13)/settings.xml",
+      "references": [
+        [
+          "S",
+          "qprf_opera_csv"
+        ]
+      ]
+    },
+    {
+      "file": "Resolve timing CSV beside the OPERA file (#9002)/settings.xml",
+      "references": [
+        [
+          "S",
+          "qprf_output_dir"
+        ],
+        [
+          "S",
+          "qprf_input_stem"
+        ]
+      ]
+    }
+  ],
+  "flow_variable_expression_references_after": [
+    {
+      "file": "06_Neighbor_identity_and_structural_context (#10006)/Format all neighbor evidence (#248)/settings.xml",
+      "references": [
+        [
+          "S",
+          "qprf_internet_mode"
+        ]
+      ]
+    },
+    {
+      "file": "15_Assemble_canonical_report_content (#10015)/PDF section 1 content (#379)/settings.xml",
+      "references": [
+        [
+          "S",
+          "report_assessor"
+        ],
+        [
+          "S",
+          "report_assessor"
+        ],
+        [
+          "S",
+          "report_date"
+        ],
+        [
+          "S",
+          "report_date"
+        ],
+        [
+          "S",
+          "intended_use"
+        ],
+        [
+          "S",
+          "intended_use"
+        ],
+        [
+          "S",
+          "executed_model_version"
+        ],
+        [
+          "S",
+          "executed_model_version"
+        ],
+        [
+          "S",
+          "executed_structure_record"
+        ],
+        [
+          "S",
+          "executed_structure_record"
+        ],
+        [
+          "S",
+          "adequacy_review"
+        ],
+        [
+          "S",
+          "adequacy_review"
+        ],
+        [
+          "S",
+          "qprf_opera_csv"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Read Figure 1 model facts (#73)/settings.xml",
+      "references": [
+        [
+          "S",
+          "native_facts_html"
+        ],
+        [
+          "S",
+          "native_facts_html"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Read Figure 2 model neighbors (#133)/settings.xml",
+      "references": [
+        [
+          "S",
+          "native_neighbors_html"
+        ],
+        [
+          "S",
+          "native_neighbors_html"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Select included chart models (#71)/settings.xml",
+      "references": [
+        [
+          "S",
+          "model_names"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/QPRF text from loop variable (#456)/settings.xml",
+      "references": [
+        [
+          "S",
+          "html_body"
+        ]
+      ]
+    },
+    {
+      "file": "16_Native_report_views_and_files (#10016)/Styled HTML destination (#457)/settings.xml",
+      "references": [
+        [
+          "S",
+          "report_path"
+        ]
+      ]
+    },
+    {
+      "file": "17_Original_source_row_audit (#10017)/Audit text from loop variable (#479)/settings.xml",
+      "references": [
+        [
+          "S",
+          "html_body"
+        ]
+      ]
+    },
+    {
+      "file": "Default reports beside OPERA CSV (#12)/settings.xml",
+      "references": [
+        [
+          "S",
+          "output_dir"
+        ],
+        [
+          "S",
+          "output_dir"
+        ],
+        [
+          "S",
+          "qprf_opera_csv"
+        ],
+        [
+          "S",
+          "output_dir"
+        ]
+      ]
+    },
+    {
+      "file": "Prefix reports with input filename (#13)/settings.xml",
+      "references": [
+        [
+          "S",
+          "qprf_opera_csv"
+        ]
+      ]
+    },
+    {
+      "file": "Resolve timing CSV beside the OPERA file (#9002)/settings.xml",
+      "references": [
+        [
+          "S",
+          "qprf_output_dir"
+        ],
+        [
+          "S",
+          "qprf_input_stem"
+        ]
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "file": "18_Local_SMILES_structure_cache (#10018)/Read raw SVG through its native StringValue interface (#13011)/settings.xml",
+      "factory": "org.knime.base.node.preproc.stringmanipulation.StringManipulationNodeFactory",
+      "removed": [
+        "variables"
+      ],
+      "sha256_before": "d49b8470e64dc1ea77bb999ba9f92aecc805326c20f4d024df5f04ef7b6a013a",
+      "sha256_after": "b574d47137f2e2d95609e07006b653d40629a1045c053ebed72ab645404f8193",
+      "expression_references_unchanged": true,
+      "model_settings_unchanged": true,
+      "nonempty_bindings_unchanged": true
+    }
+  ],
+  "invariants": [
+    "Only empty top-level variables/view_variables configs removed.",
+    "All model settings and expression text preserved verbatim semantically.",
+    "Nonempty variable binding configs preserved.",
+    "Flow-variable expression references preserved."
+  ]
+}

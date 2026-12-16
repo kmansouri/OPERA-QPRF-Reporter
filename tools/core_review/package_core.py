@@ -1,0 +1,75 @@
+"""Package the current Core workflow and refresh its file checksums."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import tempfile
+import xml.etree.ElementTree as ET
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
+
+ROOT = Path(__file__).resolve().parents[2]
+WORKFLOW = ROOT / "workflow" / "OPERA_QPRF_Core"
+MANIFEST = "data/build_manifest.json"
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path, help="Destination .knwf archive")
+    output = parser.parse_args().output.resolve()
+    if output.suffix.lower() != ".knwf" or output.is_relative_to(WORKFLOW):
+        parser.error("Choose a .knwf destination outside the workflow directory.")
+    files = {
+        p.relative_to(WORKFLOW).as_posix(): p
+        for p in sorted(WORKFLOW.rglob("*")) if p.is_file()
+    }
+    if any(p.name in {".knimeLock", ".savedWithData", ".artifacts"} for p in WORKFLOW.rglob("*")):
+        parser.error("Package a reset workflow from the source checkout.")
+    version = (ROOT / "VERSION").read_text().strip()
+    manifest = json.loads(files[MANIFEST].read_bytes())
+    if manifest["package_version"] != version:
+        parser.error("VERSION and the package manifest must match.")
+    counts = {"graphs": 0, "native_nodes": 0, "connections": 0}
+    for name, path in files.items():
+        if path.name != "workflow.knime":
+            continue
+        graph = ET.parse(path).getroot()
+        counts["graphs"] += 1
+        nodes = graph.find("./*[@key='nodes']")
+        if nodes is not None:
+            for node in nodes:
+                kind = node.find("./*[@key='node_type']")
+                if kind is not None and kind.get("value") == "NativeNode":
+                    counts["native_nodes"] += 1
+        edges = graph.find("./*[@key='connections']")
+        if edges is not None:
+            counts["connections"] += len(edges)
+    manifest.update(counts)
+    manifest["files"] = {
+        name: hashlib.sha256(path.read_bytes()).hexdigest()
+        for name, path in files.items() if name != MANIFEST
+    }
+    files[MANIFEST].write_bytes((json.dumps(manifest, indent=2) + "\n").encode())
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=output.parent, suffix=".knwf", delete=False) as tmp:
+        temporary = Path(tmp.name)
+    try:
+        with ZipFile(temporary, "w", compression=ZIP_DEFLATED) as archive:
+            for name, path in files.items():
+                info = ZipInfo("OPERA_QPRF_Core/" + name, (1980, 1, 1, 0, 0, 0))
+                info.create_system = 3
+                info.external_attr = 0o100644 << 16
+                data = path.read_bytes()
+                if name != MANIFEST and hashlib.sha256(data).hexdigest() != manifest["files"][name]:
+                    raise ValueError("Workflow changed during packaging: " + name)
+                archive.writestr(info, data, compress_type=ZIP_DEFLATED, compresslevel=6)
+        if output.exists() and output.read_bytes() != temporary.read_bytes():
+            raise FileExistsError(f"Choose a new name for the changed build: {output}")
+        os.replace(temporary, output)
+    finally:
+        temporary.unlink(missing_ok=True)
+    print(version, len(files), hashlib.sha256(output.read_bytes()).hexdigest(), output)
+
+
+if __name__ == "__main__":
+    main()

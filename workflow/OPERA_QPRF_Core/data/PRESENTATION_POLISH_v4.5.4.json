@@ -1,0 +1,731 @@
+{
+  "result": "PASS_PRESENTATION_EXPRESSION_AND_STATIC_LAYOUT_CHECKS",
+  "version": "4.5.4",
+  "based_on": "4.5.3",
+  "tests": {
+    "formatter/FORMATTER_TEST_RESULT.json": {
+      "result": "PASS_FORMATTER_REFERENCE_TESTS",
+      "scope": "Actual saved Java expressions and HTML parsed fixtures; not native KNIME/CEF execution.",
+      "changed_node_ids": [
+        10,
+        13,
+        27
+      ],
+      "formatter_fixture_count": 27,
+      "saved_formatter_expressions_compiled": 3,
+      "baseline_expressions_compiled": 2,
+      "paired_markdown_display_normalized": true,
+      "literal_unmatched_and_scientific_asterisks_preserved": true,
+      "raw_source_fields_and_cache_unchanged": true,
+      "word_boundary_excerpt_max_UTF16_units": 1100,
+      "overlong_first_token_disclosed_omission": true,
+      "numeric_and_chemical_tokens_not_partially_displayed": true,
+      "surrogate_and_Unicode_boundary_fixtures": true,
+      "per_model_cap_disclosure": true,
+      "structural_single_row_entry_and_source_wrappers": true,
+      "source_citation_terms_and_link_content_unchanged": true,
+      "entry_category_wrapper_and_source_membership_unchanged": true,
+      "older_renderer_regression_fixtures": 21,
+      "all_endpoint_selection_cases": 29,
+      "rendered_selection_entries": 532,
+      "source_membership_fixtures": 531,
+      "untouched_formatter_runtime_nodes": [
+        5,
+        12,
+        25,
+        43,
+        44,
+        51
+      ],
+      "native_execution": false
+    },
+    "pagination/PAGINATION_TEST_RESULT.json": {
+      "result": "PASS_STATIC_REFERENCE_AND_MARKUP_CHECKS",
+      "model_label_reference_fixtures": 42,
+      "model_label_Java_regex_fixtures": 42,
+      "actual_formatter_table_structure_text_and_link_preservation_fixtures": 6,
+      "actual_saved_canonical_expressions_parsed": 2,
+      "native_capture_CSS_sources": [
+        "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+        "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/settings.xml"
+      ],
+      "native_capture_CSS_additions_identical_to_canonical": true,
+      "native_layoutJSON_unchanged": true,
+      "saved_formatter_java_expressions_compiled": 4,
+      "real_PDF_source_text_inputs": [
+        "CATMoS19 final metabolism entry",
+        "BP22 Haz-Map full terms"
+      ],
+      "Chromium_before_after_HTML_fixture_pairs_saved": 10,
+      "Chromium_before_after_pairs_rendered": 0,
+      "short_after_blocks_kept_together": "not rendered; native confirmation required",
+      "oversized_source_fragments_without_offpage_text": "not rendered; native confirmation required",
+      "all_model_note_text_numbers_links_preserved": true,
+      "entry_stress_limitation": "Only entry robustness fixture disables inner div break avoidance; it models the observed failure class but does not establish KNIME sanitizer behavior.",
+      "native_KNIME_executed": false,
+      "native_pdf_pagination_verified": false,
+      "browser_render_status": "unavailable",
+      "browser_render_error_code": 127,
+      "browser_render_error": "/usr/bin/chromium launcher exits127 because /usr/lib/chromium/chromium does not exist. No alternative browser executable was found. No engine installed.",
+      "fixtures": [
+        {
+          "case": "entry_910",
+          "inner_div_rule_suppressed_stress": true,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        },
+        {
+          "case": "entry_925",
+          "inner_div_rule_suppressed_stress": true,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        },
+        {
+          "case": "entry_940",
+          "inner_div_rule_suppressed_stress": true,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        },
+        {
+          "case": "source_840",
+          "inner_div_rule_suppressed_stress": false,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        },
+        {
+          "case": "source_870",
+          "inner_div_rule_suppressed_stress": false,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        },
+        {
+          "case": "source_900",
+          "inner_div_rule_suppressed_stress": false,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        },
+        {
+          "case": "label_900",
+          "inner_div_rule_suppressed_stress": false,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        },
+        {
+          "case": "label_920",
+          "inner_div_rule_suppressed_stress": false,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        },
+        {
+          "case": "label_940",
+          "inner_div_rule_suppressed_stress": false,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        },
+        {
+          "case": "oversized_0",
+          "inner_div_rule_suppressed_stress": false,
+          "before": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          },
+          "after": {
+            "rendered": false,
+            "reason": "Chromium executable missing; HTML fixture saved."
+          }
+        }
+      ]
+    },
+    "formatter/selection_regression/SELECTION_TEST_RESULT.json": {
+      "result": "PASS_BALANCED_SELECTION_ACTUAL_JAVA",
+      "cases": 29,
+      "rendered_entry_fixtures": 532,
+      "all_existing_model_maps": 14,
+      "small_caps_checked": [
+        1,
+        2,
+        5,
+        10
+      ],
+      "membership_fixtures": 531,
+      "actual_saved_expression_nodes_compiled": [
+        5,
+        10,
+        12,
+        13,
+        25,
+        43,
+        51
+      ],
+      "closed_HTML_blocks_preserved_byte_exact": true,
+      "duplicate_IDs_introduced": false,
+      "offline_packet_stays_empty": true,
+      "model_maps_and_source_membership_unchanged": true,
+      "case_results": [
+        {
+          "case": "cat_mixed_cap1",
+          "selected": [
+            "cat_mixed_cap1_M0"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_mixed_cap2",
+          "selected": [
+            "cat_mixed_cap2_M0",
+            "cat_mixed_cap2_T0"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_mixed_cap5",
+          "selected": [
+            "cat_mixed_cap5_M0",
+            "cat_mixed_cap5_T0",
+            "cat_mixed_cap5_M1",
+            "cat_mixed_cap5_M2",
+            "cat_mixed_cap5_T1"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_mixed_cap10",
+          "selected": [
+            "cat_mixed_cap10_M0",
+            "cat_mixed_cap10_T0",
+            "cat_mixed_cap10_M1",
+            "cat_mixed_cap10_M2",
+            "cat_mixed_cap10_T1",
+            "cat_mixed_cap10_T2",
+            "cat_mixed_cap10_C0",
+            "cat_mixed_cap10_C1",
+            "cat_mixed_cap10_M3",
+            "cat_mixed_cap10_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_4",
+          "selected": [
+            "cat_fallback_4_M0",
+            "cat_fallback_4_M1",
+            "cat_fallback_4_M2",
+            "cat_fallback_4_M3",
+            "cat_fallback_4_M4",
+            "cat_fallback_4_M5",
+            "cat_fallback_4_M6",
+            "cat_fallback_4_M7",
+            "cat_fallback_4_M8",
+            "cat_fallback_4_M9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_5",
+          "selected": [
+            "cat_fallback_5_T0",
+            "cat_fallback_5_T1",
+            "cat_fallback_5_T2",
+            "cat_fallback_5_T3",
+            "cat_fallback_5_T4",
+            "cat_fallback_5_T5",
+            "cat_fallback_5_T6",
+            "cat_fallback_5_T7",
+            "cat_fallback_5_T8",
+            "cat_fallback_5_T9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_6",
+          "selected": [
+            "cat_fallback_6_C0",
+            "cat_fallback_6_C1",
+            "cat_fallback_6_C2",
+            "cat_fallback_6_C3",
+            "cat_fallback_6_C4",
+            "cat_fallback_6_C5",
+            "cat_fallback_6_C6",
+            "cat_fallback_6_C7",
+            "cat_fallback_6_C8",
+            "cat_fallback_6_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_7",
+          "selected": [
+            "cat_fallback_7_M0",
+            "cat_fallback_7_T0",
+            "cat_fallback_7_C0",
+            "cat_fallback_7_C1",
+            "cat_fallback_7_C2",
+            "cat_fallback_7_C3",
+            "cat_fallback_7_C4",
+            "cat_fallback_7_C5",
+            "cat_fallback_7_C6",
+            "cat_fallback_7_C7"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_8",
+          "selected": [
+            "cat_fallback_8_M0",
+            "cat_fallback_8_T0",
+            "cat_fallback_8_M1",
+            "cat_fallback_8_T1",
+            "cat_fallback_8_C0",
+            "cat_fallback_8_C1"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_fallback_9",
+          "selected": [],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_invalid_cap_empty",
+          "selected": [
+            "cat_invalid_cap_empty_M0",
+            "cat_invalid_cap_empty_T0",
+            "cat_invalid_cap_empty_M1",
+            "cat_invalid_cap_empty_M2",
+            "cat_invalid_cap_empty_T1",
+            "cat_invalid_cap_empty_T2",
+            "cat_invalid_cap_empty_C0",
+            "cat_invalid_cap_empty_C1",
+            "cat_invalid_cap_empty_M3",
+            "cat_invalid_cap_empty_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_invalid_cap_0",
+          "selected": [
+            "cat_invalid_cap_0_M0",
+            "cat_invalid_cap_0_T0",
+            "cat_invalid_cap_0_M1",
+            "cat_invalid_cap_0_M2",
+            "cat_invalid_cap_0_T1",
+            "cat_invalid_cap_0_T2",
+            "cat_invalid_cap_0_C0",
+            "cat_invalid_cap_0_C1",
+            "cat_invalid_cap_0_M3",
+            "cat_invalid_cap_0_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_invalid_cap_11",
+          "selected": [
+            "cat_invalid_cap_11_M0",
+            "cat_invalid_cap_11_T0",
+            "cat_invalid_cap_11_M1",
+            "cat_invalid_cap_11_M2",
+            "cat_invalid_cap_11_T1",
+            "cat_invalid_cap_11_T2",
+            "cat_invalid_cap_11_C0",
+            "cat_invalid_cap_11_C1",
+            "cat_invalid_cap_11_M3",
+            "cat_invalid_cap_11_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "cat_invalid_cap_NaN",
+          "selected": [
+            "cat_invalid_cap_NaN_M0",
+            "cat_invalid_cap_NaN_T0",
+            "cat_invalid_cap_NaN_M1",
+            "cat_invalid_cap_NaN_M2",
+            "cat_invalid_cap_NaN_T1",
+            "cat_invalid_cap_NaN_T2",
+            "cat_invalid_cap_NaN_C0",
+            "cat_invalid_cap_NaN_C1",
+            "cat_invalid_cap_NaN_M3",
+            "cat_invalid_cap_NaN_M4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "vp_direct_late",
+          "selected": [
+            "vp_direct_late_P0",
+            "vp_direct_late_P1",
+            "vp_direct_late_P2",
+            "vp_direct_late_P3",
+            "vp_direct_late_P4",
+            "vp_direct_late_C0",
+            "vp_direct_late_C1",
+            "vp_direct_late_C2",
+            "vp_direct_late_C3",
+            "vp_direct_late_C4"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_AOH",
+          "selected": [
+            "map_AOH_C0",
+            "map_AOH_C1",
+            "map_AOH_C2",
+            "map_AOH_C3",
+            "map_AOH_C4",
+            "map_AOH_C5",
+            "map_AOH_C6",
+            "map_AOH_C7",
+            "map_AOH_C8",
+            "map_AOH_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_BCF",
+          "selected": [
+            "map_BCF_C0",
+            "map_BCF_C1",
+            "map_BCF_C2",
+            "map_BCF_C3",
+            "map_BCF_C4",
+            "map_BCF_C5",
+            "map_BCF_C6",
+            "map_BCF_C7",
+            "map_BCF_C8",
+            "map_BCF_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_BioDeg",
+          "selected": [
+            "map_BioDeg_C0",
+            "map_BioDeg_C1",
+            "map_BioDeg_C2",
+            "map_BioDeg_C3",
+            "map_BioDeg_C4",
+            "map_BioDeg_C5",
+            "map_BioDeg_C6",
+            "map_BioDeg_C7",
+            "map_BioDeg_C8",
+            "map_BioDeg_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_BP",
+          "selected": [
+            "map_BP_P0",
+            "map_BP_P1",
+            "map_BP_P2",
+            "map_BP_C0",
+            "map_BP_C1",
+            "map_BP_C2",
+            "map_BP_C3",
+            "map_BP_C4",
+            "map_BP_C5",
+            "map_BP_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_HL",
+          "selected": [
+            "map_HL_P0",
+            "map_HL_P1",
+            "map_HL_P2",
+            "map_HL_C0",
+            "map_HL_C1",
+            "map_HL_C2",
+            "map_HL_C3",
+            "map_HL_C4",
+            "map_HL_C5",
+            "map_HL_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_KM",
+          "selected": [
+            "map_KM_C0",
+            "map_KM_C1",
+            "map_KM_C2",
+            "map_KM_C3",
+            "map_KM_C4",
+            "map_KM_C5",
+            "map_KM_C6",
+            "map_KM_C7",
+            "map_KM_C8",
+            "map_KM_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_KOA",
+          "selected": [
+            "map_KOA_C0",
+            "map_KOA_C1",
+            "map_KOA_C2",
+            "map_KOA_C3",
+            "map_KOA_C4",
+            "map_KOA_C5",
+            "map_KOA_C6",
+            "map_KOA_C7",
+            "map_KOA_C8",
+            "map_KOA_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_Koc",
+          "selected": [
+            "map_Koc_C0",
+            "map_Koc_C1",
+            "map_Koc_C2",
+            "map_Koc_C3",
+            "map_Koc_C4",
+            "map_Koc_C5",
+            "map_Koc_C6",
+            "map_Koc_C7",
+            "map_Koc_C8",
+            "map_Koc_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_LogP",
+          "selected": [
+            "map_LogP_P0",
+            "map_LogP_P1",
+            "map_LogP_P2",
+            "map_LogP_C0",
+            "map_LogP_C1",
+            "map_LogP_C2",
+            "map_LogP_C3",
+            "map_LogP_C4",
+            "map_LogP_C5",
+            "map_LogP_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_MP",
+          "selected": [
+            "map_MP_P0",
+            "map_MP_P1",
+            "map_MP_P2",
+            "map_MP_C0",
+            "map_MP_C1",
+            "map_MP_C2",
+            "map_MP_C3",
+            "map_MP_C4",
+            "map_MP_C5",
+            "map_MP_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_ReadyBiodeg",
+          "selected": [
+            "map_ReadyBiodeg_C0",
+            "map_ReadyBiodeg_C1",
+            "map_ReadyBiodeg_C2",
+            "map_ReadyBiodeg_C3",
+            "map_ReadyBiodeg_C4",
+            "map_ReadyBiodeg_C5",
+            "map_ReadyBiodeg_C6",
+            "map_ReadyBiodeg_C7",
+            "map_ReadyBiodeg_C8",
+            "map_ReadyBiodeg_C9"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_VP",
+          "selected": [
+            "map_VP_P0",
+            "map_VP_P1",
+            "map_VP_P2",
+            "map_VP_C0",
+            "map_VP_C1",
+            "map_VP_C2",
+            "map_VP_C3",
+            "map_VP_C4",
+            "map_VP_C5",
+            "map_VP_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_WS",
+          "selected": [
+            "map_WS_P0",
+            "map_WS_P1",
+            "map_WS_P2",
+            "map_WS_C0",
+            "map_WS_C1",
+            "map_WS_C2",
+            "map_WS_C3",
+            "map_WS_C4",
+            "map_WS_C5",
+            "map_WS_C6"
+          ],
+          "status": "PASS"
+        },
+        {
+          "case": "map_CATMoS",
+          "selected": [
+            "map_CATMoS_M0",
+            "map_CATMoS_T0",
+            "map_CATMoS_M1",
+            "map_CATMoS_M2",
+            "map_CATMoS_T1",
+            "map_CATMoS_T2",
+            "map_CATMoS_C0",
+            "map_CATMoS_C1",
+            "map_CATMoS_M3",
+            "map_CATMoS_T3"
+          ],
+          "status": "PASS"
+        }
+      ],
+      "native_KNIME_execution": false,
+      "scope": "Actual saved Java expression and serialized selection-contract tests.\n\nAuthoring checks only: no installed KNIME, CEF, HTTP or performance benchmark."
+    }
+  },
+  "native_execution_current_version": false,
+  "remaining_limits": [
+    "Native KNIME 5.4 execution, CEF pagination and timings require a local run.",
+    "The available Chromium launcher has no browser binary; browser page-break fixtures could not run.",
+    "Java fixture helpers and any alternative-renderer preview do not execute KNIME node models or its native capture.",
+    "Only the prior five separate Online + Reuse reports were supplied; combined/offline behavior is not natively demonstrated for this version."
+  ],
+  "independent_audit": {
+    "result": "PASS_BOUNDED_PRESERVATION_REVIEW",
+    "issues": [],
+    "source": "<build-workspace>/analysis/v454/fixed/OPERA_QPRF_Reporter",
+    "baseline": "<build-workspace>/output/OPERA_QPRF_Reporter_KNIME54_v4.5.3.knwf",
+    "graphs": 33,
+    "native_nodes": 718,
+    "connections": 928,
+    "nodes_by_type": {
+      "NativeNode": 718,
+      "SubNode": 9,
+      "MetaNode": 23
+    },
+    "XML_files_parsed": 770,
+    "preserved_byte_identical": {
+      "GUI_files": 20,
+      "CSV_assets": 25,
+      "QMRFs": 14,
+      "annotation_parser_files": 28,
+      "online_property_and_transport_files": 213
+    },
+    "runtime_changed_files": [
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Disclose evidence row selection cap (#13)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Render attributed source and license provenance (#27)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Render one closed source-qualified evidence entry (#10)/settings.xml",
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/settings.xml",
+      "workflow.knime"
+    ],
+    "runtime_added_files": [],
+    "XML_changed_leaf_paths": {
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Render one closed source-qualified evidence entry (#10)/settings.xml": [
+        "/model/expression"
+      ],
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Render attributed source and license provenance (#27)/settings.xml": [
+        "/model/expression"
+      ],
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml": [
+        "/customCSS"
+      ],
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml": [
+        "/model/additionalExpressions/151/script",
+        "/model/additionalExpressions/3/script"
+      ],
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Disclose evidence row selection cap (#13)/settings.xml": [
+        "/model/expression"
+      ],
+      "workflow.knime": [
+        "/annotations/annotation_0/text",
+        "/customDescription",
+        "/name"
+      ],
+      "16_Native_report_views_and_files (#10016)/Native QPRF Sections 5 to 8 (#13450)/settings.xml": [
+        "/customCSS"
+      ],
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml": [
+        "/model/additionalExpressions/10/script",
+        "/model/additionalExpressions/6/script"
+      ]
+    },
+    "new_factory_classes": [],
+    "manifest_file_hashes_verified": null,
+    "archive_sha256": null,
+    "audit_edits_runtime_files": false,
+    "native_KNIME_execution": false,
+    "limits": [
+      "Static package integrity, scoped settings and preserved graph/schema contracts only.",
+      "Current native KNIME Text View parsing, report pagination and performance require an actual user run."
+    ]
+  },
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

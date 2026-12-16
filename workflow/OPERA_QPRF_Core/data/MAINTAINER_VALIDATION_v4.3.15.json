@@ -1,0 +1,135 @@
+{
+  "reporter_version": "4.3.15",
+  "evidence_date": "2026-11-19",
+  "source": "Maintainer-generated KNIME GUI reports and TimerInfo exports supplied in this conversation; reviewed outputs, not an assistant-run native KNIME session.",
+  "unique_pdf_files": 13,
+  "distinct_pdf_pages": 625,
+  "main_structure_response_figures": 45,
+  "online_separate": {
+    "input_rows": 1,
+    "models": [
+      "BP",
+      "CATMoS",
+      "LogP",
+      "MP",
+      "VP"
+    ],
+    "pdfs": 5
+  },
+  "offline_combined": {
+    "input_records": 8,
+    "models_per_record": 5,
+    "endpoint_assessments": 40,
+    "pdfs": 8,
+    "distinct_chemicals": "Repeated identities and CAS/DTXSID representations are included; not eight distinct chemicals."
+  },
+  "files": [
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_BP(10).pdf",
+      "sha256": "0f001c6134dde55b3b9ca06517b9782305e988cf29a60c802369fac003aa91e0",
+      "pages": 20,
+      "mode": "online_separate"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_CATMoS(20261119-213953).pdf",
+      "sha256": "41eff946a3183aea07b2c4d15430ae0732da7ebd65059be130ade53cde0586a1",
+      "pages": 22,
+      "mode": "online_separate"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_LogP(20261119-213953).pdf",
+      "sha256": "324d7e5947d2d56b60d08c2a2c1e2a4fa7b56cf458cf82341b9e8e8ad325c149",
+      "pages": 20,
+      "mode": "online_separate"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_MP(9).pdf",
+      "sha256": "73f32a0353dc9a77bbebd959d625403a1f8ab7f1728f09d889e094a9717ec7d7",
+      "pages": 20,
+      "mode": "online_separate"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_VP(8).pdf",
+      "sha256": "db1a099ac9b49e0f7168dcc8f6c4c0888f3afb72f2df19a20413672750418de1",
+      "pages": 20,
+      "mode": "online_separate"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_combined(2).pdf",
+      "sha256": "2fea657b9eb920a6fb3530de414a5e40b321a0a077cbf1b51337adfea1d3a102",
+      "pages": 65,
+      "mode": "offline_combined"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_2_combined(2).pdf",
+      "sha256": "a8814a7005a57219e98c1759bf241b27ef6685fa6b9b2e9785776a43413eeafb",
+      "pages": 66,
+      "mode": "offline_combined"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_3_combined(2).pdf",
+      "sha256": "02691ac0b76bfc5a14eb53aa6ae136d4e668b6e558acb84548198fb6e63da4e2",
+      "pages": 65,
+      "mode": "offline_combined"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_4_combined(2).pdf",
+      "sha256": "6742072f20fa17ef78982bcffa5f0d2cbdee0835049234452a5691e31deaaa0a",
+      "pages": 65,
+      "mode": "offline_combined"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_5_combined(2).pdf",
+      "sha256": "ecd28d9a5c707d2606be684049def8915adfef2a75e9c3332ef024ae5e0cbd26",
+      "pages": 65,
+      "mode": "offline_combined"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_6_combined.pdf",
+      "sha256": "b2a365ccb3ac72ff08056e7e4118042d38e73ee1c43bd6a46364dcad63c459bc",
+      "pages": 66,
+      "mode": "offline_combined"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_7_combined.pdf",
+      "sha256": "72d2db7e406651e535d5ed70748eb4ced8a9ab9845921f66f599f059a2ae0a2f",
+      "pages": 65,
+      "mode": "offline_combined"
+    },
+    {
+      "filename": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_8_combined.pdf",
+      "sha256": "21d8d82694a4f0d2177ff6b0b74735225b1c0654160918900ca40c77e745332e",
+      "pages": 66,
+      "mode": "offline_combined"
+    }
+  ],
+  "timings": {
+    "online": {
+      "diagnostic_seconds": 0.705,
+      "native_capture_seconds": 17.104,
+      "PDF_writer_seconds": 4.145
+    },
+    "combined_offline": {
+      "diagnostic_seconds": 0.903,
+      "native_capture_seconds": 60.989,
+      "PDF_writer_seconds": 13.499
+    }
+  },
+  "timing_scope": "Selected stage duration increments isolated from cumulative counters; not full workflow wall-clock or a controlled online/offline speed benchmark.",
+  "review": [
+    "Correct row/model associations, original values, units and interval/missing/zero distinctions in reviewed reports.",
+    "Retained-neighbor statistics independently recalculated; self and repeated records appropriately qualified.",
+    "All 625 pages represented in inspected overviews and word-geometry checks; representative full-resolution inspection.",
+    "No clipped/stacked tables, missing figures or blank pages found. Minor sparse continuation pages and absent bookmarks/page numbering remain.",
+    "Combined descriptor preface, model/rank header and bundled identity labels identified for correction in 4.3.16."
+  ],
+  "not_verified": [
+    "Current 4.3.16 native execution or final pagination",
+    "CLI/headless execution and end-to-end OPERA integration",
+    "Current companion HTML outputs",
+    "Online failure/no-hit/ambiguity paths",
+    "Native run coverage outside the five tested model families",
+    "Original eight-row CSV byte-for-byte fidelity"
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

@@ -1,0 +1,54 @@
+{
+  "version": "4.3.11",
+  "based_on": "4.3.10",
+  "prepared_date": "2026-11-17",
+  "purpose": "Positive, case-specific explanations of exported binary AD, local coverage and confidence, interpreted with retained response evidence and endpoint context.",
+  "reference_profiles": "assets/ad_confidence_profiles_v4.3.11.csv",
+  "reference_profile_runtime_use": "Offline provenance/editing reference only; operative text is in the existing native nodes 32/313/314/6002. No additional runtime table reader is introduced.",
+  "profile_families": [
+    "12 continuous models",
+    "ReadyBiodeg classification",
+    "CATMoS consensus"
+  ],
+  "individual_axes": [
+    "Exported binary model-domain decision, with historical leverage versus final policy distinction",
+    "Local selected-model-space coverage, including consensus-specific construction",
+    "Model/version-specific reliability components and value magnitude"
+  ],
+  "confidence_policy": "The midpoint 0.5 describes scale magnitude only. It is not a newly validated universal acceptance cutoff, correctness probability or calibrated error bound.",
+  "dependencies": "Some implementations use local coverage within confidence and reconcile final AD using local/reliability information. The three fields are complementary and not independent votes.",
+  "local_policy": "Historical continuous/classification local bands are source-qualified; CATMoS uses its documented reference implementation context. Reference profiles do not establish the exact imported executable.",
+  "joint_reading": [
+    "Accepted binary with favorable coverage/reliability",
+    "Accepted binary with weak local coverage/reliability",
+    "Favorable coverage but less favorable reliability",
+    "Weaker coverage despite more favorable reliability",
+    "Outside binary with favorable local evidence",
+    "Outside binary with limiting local evidence",
+    "Intermediate/midpoint cases",
+    "Incomplete/invalid index combinations"
+  ],
+  "retained_evidence": "Use existing retained counts, MAE/RMSE/bias or class agreement; distinguish zero, one and multiple pairs. Target/repeat flag counts can overlap. Reporter statistics do not reconstruct the exported confidence index.",
+  "endpoint_context": "Preserve actual CATMoS point/call/range consistency and threshold crossings, experimental point/band comparisons and BP/MP phase-order warnings. Favorable indices do not resolve these limitations.",
+  "implementation": {
+    "new_native_nodes": 0,
+    "new_readers": 0,
+    "new_joins": 0,
+    "new_network_requests": 0,
+    "new_molecular_calculations": 0,
+    "new_report_captures": 0,
+    "new_scalar_expression_outputs": 5,
+    "compact_neighbor_diagnostic_expressions": 99,
+    "runtime_salt_analysis": false
+  },
+  "unchanged": [
+    "OPERA predictions/observations/ranges/AD and confidence values",
+    "Neighbor eligibility and full/retained statistical arithmetic",
+    "All figures and supplied-SMILES depiction cache",
+    "Input options, CLI variables, grouping and output destinations",
+    "Parallel workflow connections, offline gates and capture/writer sequencing"
+  ],
+  "normalization": "Guarded numeric parsing accepts surrounding whitespace consistently while retaining raw exported strings. Invalid/nonfinite/out-of-range indices never become favorable defaults.",
+  "review_status": "Prepared for native report evaluation. No KNIME 5.4 run, PDF pagination or quantitative runtime claim for this exact build.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

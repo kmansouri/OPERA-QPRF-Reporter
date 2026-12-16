@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "version": "4.4.0-dev.2",
+  "baseline": "4.4.0-dev.1",
+  "cause": "KNIME rejects an empty StringComp_RowFilter comparison pattern even when excluding matches.",
+  "fixed_node": "04_Optional_online_query_context (#10004)/Online query lookup (#7101)/Cached HTTP retrieval (#71)/Skip requests without a supported URL (#32)/settings.xml",
+  "new_settings": {
+    "Pattern": ".+",
+    "isRegExpr": true,
+    "include": true,
+    "hasWildCards": false,
+    "ColumnName": "pc_request_url"
+  },
+  "all_string_comparison_filters_have_nonempty_patterns": 43,
+  "saved_Java_regexes_compile": true,
+  "generated_CAS_InChIKey_DTXSID_URLs_retained": true,
+  "empty_URL_excluded": true,
+  "cache_reference_and_serialized_tests": 17,
+  "other_native_nodes_and_graphs_identical_before_version_labels": true,
+  "native_KNIME_executed": false,
+  "remaining_limits": [
+    "Native KNIME rerun is required; this corrects the reported invalid-pattern configuration.",
+    "Other cache Try/Catch, failure, rendering and timing acceptance checks remain pending."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

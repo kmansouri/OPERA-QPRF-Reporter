@@ -1,0 +1,35 @@
+{
+  "result": "PASS_TARGETED_STATIC_RECOVERY_CHECKS",
+  "version": "4.4.0-dev.7",
+  "baseline": "4.4.0-dev.6",
+  "reported_error": "String for key \"error_message\" not found in String Input 3:3:0:16",
+  "resolution": "Removed the incompletely serialized optional legacy textbox; no guessed replacement settings.",
+  "GUI_cache_policy_and_age_settings_byte_identical": true,
+  "custom_path_GUI_textbox_present": false,
+  "root_cache_file_variable_imported_and_exported": true,
+  "blank_and_custom_filename_boundary_fixtures": 3,
+  "root_defaults_and_CLI_route_unchanged": true,
+  "scientific_cache_and_report_node_settings_unchanged_except_build_labels": true,
+  "input_component_nodes": 15,
+  "input_component_connections": 19,
+  "graphs": 27,
+  "native_nodes": 551,
+  "connections": 712,
+  "removed_files": [
+    "Choose OPERA file and options (#3)/Optional custom cache filename (#16)/settings.xml"
+  ],
+  "changed_runtime_files": [
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+    "Choose OPERA file and options (#3)/Component Input (#1)/settings.xml",
+    "Choose OPERA file and options (#3)/Component Output (#10)/settings.xml",
+    "Choose OPERA file and options (#3)/component-metadata.xml",
+    "Choose OPERA file and options (#3)/settings.xml",
+    "Choose OPERA file and options (#3)/workflow.knime",
+    "workflow.knime"
+  ],
+  "native_KNIME_executed": false,
+  "native_validation_needed": "Import and execute the input component, followed by the previous cache reuse/offline comparison.",
+  "custom_filename_textbox_restoration": "Requires a native KNIME 5.4 export of a configured String Input node, including its full saved settings.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

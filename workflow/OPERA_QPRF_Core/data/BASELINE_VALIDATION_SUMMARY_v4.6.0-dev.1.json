@@ -1,0 +1,783 @@
+{
+  "result": "PASS_NEXT_MILESTONE_AUTHORING_REFERENCE_CHECKS",
+  "version": "4.6.0-dev.1",
+  "based_on": "4.5.4",
+  "release_status": "development_candidate",
+  "tests": {
+    "observations/TEST_RESULT.json": {
+      "result": "PASS_NATIVE_OBSERVATION_REFERENCE",
+      "fixture_count": 60,
+      "real_pubchem_rows_preserved": 57,
+      "native_nodes": 28,
+      "official_historical_EPA_adapter_rows_preserved": 74,
+      "official_EPA_OPERA_experimental_records_not_called_predicted": 3,
+      "official_EPA_original_log_scale_provider_molar_unit_separation": true,
+      "escaped_original_condition_discrepancies_unreconciled": true,
+      "blank_first_source_String_does_not_label_provider_midpoint_original": true,
+      "legacy_columns_unchanged": 27,
+      "appended_string_fields": 26,
+      "saved_Java_expression_nodes_compiled": [
+        3,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "native_Expression_nodes_reference_evaluated": [
+        7,
+        12,
+        30,
+        34
+      ],
+      "native_nonempty_identifier_filter_group_count_left_join_present": true,
+      "distinct_observations_retained": true,
+      "OPERA_experimental_not_mislabeled_predicted": true,
+      "EPA_structured_and_original_condition_conflicts_retained": true,
+      "empty_table_supported": true,
+      "training_overlap_unknown_without_version_matched_data": true,
+      "native_KNIME_execution": false,
+      "scope": "Actual serialized Java expressions compiled; native Expression/JSON Path/filter/group/join semantics reference-evaluated. No installed KNIME runtime execution.",
+      "official_original_condition_field_fragments_retained": 13
+    },
+    "formatter/FORMATTER_TEST_RESULT.json": {
+      "result": "PASS_STRUCTURED_QUALIFICATION_FORMATTER_REFERENCE_TESTS",
+      "actual_saved_expression_fixture_cases": 32,
+      "actual_saved_section_fixture_cases": 18,
+      "actual_saved_request_fixture_cases": 10,
+      "compiled_current_expression_nodes": [
+        9,
+        10,
+        27,
+        32,
+        43,
+        44
+      ],
+      "observation_field_carry_through": 26,
+      "legacy_grouping_keys_unchanged": true,
+      "OPERA_experimental_reference_source_not_misclassified_predicted": true,
+      "OPERA_source_name_alone_not_misclassified_derived": true,
+      "explicit_unclear_overrides_legacy_observation_wording": true,
+      "generic_model_linked_requires_review_not_automatically_derived": true,
+      "explicit_model_derived_not_independent_validation": true,
+      "unverified_work_identifiers_and_shared_record_count_not_study_counts": true,
+      "source_text_excerpt_and_numeric_literals_preserved": true,
+      "existing_PV_citation_IDs_unchanged_CTX_namespace_separate": true,
+      "source_citations_full_terms_and_URLs_preserved": true,
+      "fixed_link_labels_nonbreaking_only": true,
+      "old_renderer_regression_cases": 21,
+      "old_renderer_assertion_adaptation": "Only fixed full-source-terms hyperlink label assertion changed to its nonbreaking HTML entities; saved expressions and all other assertions retained.",
+      "old_selection_cases": 29,
+      "old_selection_rendered_entries": 532,
+      "old_selection_membership_fixtures": 531,
+      "strict_modified_nodes": [
+        4,
+        7,
+        9,
+        10,
+        20,
+        27,
+        30,
+        31,
+        32,
+        43,
+        44
+      ],
+      "request_outcome_detail_and_no_persistent_CTX_cache_disclosed": true,
+      "disabled_not_requested_and_not_evidence_of_absence": true,
+      "untouched_selection_and_publication_nodes": [
+        5,
+        6,
+        8,
+        11,
+        12,
+        13,
+        14,
+        15,
+        25,
+        28,
+        51
+      ],
+      "formatter_graph_unchanged": true,
+      "native_KNIME_executed": false,
+      "native_PDF_pagination_verified": false,
+      "scope": "Saved native Java-expression and qualification/selection regressions.\n\nNo KNIME, live service, CEF or browser execution is claimed.",
+      "initial_fixture_observation_schema_fields": 23,
+      "final_schema_expansion_validation": {
+        "result": "PASS_FINAL_26_FIELD_FORMATTER_CARRY_CONTRACT",
+        "observation_field_count": 26,
+        "new_fidelity_fields": [
+          "obs_provider_value_raw",
+          "obs_provider_unit_raw",
+          "obs_value_representation"
+        ],
+        "original_legacy_prefixes_and_dedup_keys_unchanged": true,
+        "all_added_fields_First_aggregation_String_type": true,
+        "previously_passed_expression_hashes_unchanged": true,
+        "new_fidelity_fields_not_read_or_reinterpreted_by_formatter": true,
+        "native_KNIME_executed": false,
+        "scope": "Recheck the final 26-field serialized carry contract after schema expansion.\n\nThe three added fidelity fields are not read by formatter expressions. Their\nprojection/First/String settings and unchanged expression hashes are checked;\nno duplicate full Java/selection run or native execution is claimed."
+      }
+    },
+    "formatter/FINAL_CARRY_CONTRACT_RESULT.json": {
+      "result": "PASS_FINAL_26_FIELD_FORMATTER_CARRY_CONTRACT",
+      "observation_field_count": 26,
+      "new_fidelity_fields": [
+        "obs_provider_value_raw",
+        "obs_provider_unit_raw",
+        "obs_value_representation"
+      ],
+      "original_legacy_prefixes_and_dedup_keys_unchanged": true,
+      "all_added_fields_First_aggregation_String_type": true,
+      "previously_passed_expression_hashes_unchanged": true,
+      "new_fidelity_fields_not_read_or_reinterpreted_by_formatter": true,
+      "native_KNIME_executed": false,
+      "scope": "Recheck the final 26-field serialized carry contract after schema expansion.\n\nThe three added fidelity fields are not read by formatter expressions. Their\nprojection/First/String settings and unchanged expression hashes are checked;\nno duplicate full Java/selection run or native execution is claimed."
+    },
+    "ctx/CTX_TEST_RESULT.json": {
+      "result": "PASS_CTX_ADAPTER_REFERENCE_AND_STATIC_CONTRACT_TESTS",
+      "prerequisite_cases": 12,
+      "acquisition_failure_cases": 45,
+      "real_experimental_records_mapped": 74,
+      "real_valid_records_accepted": 74,
+      "real_identity_record_path_and_exact_key_confirmation_cases": 1,
+      "identity_record_projection_claim": "Official recorded object from another projection; chemicaldetailall response not claimed.",
+      "real_predicted_records_rejected": 43,
+      "synthetic_record_cases": 17,
+      "actual_saved_Java_expression_nodes_compiled": [
+        25,
+        36
+      ],
+      "actual_saved_native_Expression_nodes_reference_evaluated": [
+        3,
+        9,
+        14,
+        19,
+        24,
+        38,
+        43,
+        46
+      ],
+      "typed_legacy_schemas": {
+        "evidence": 27,
+        "sources": 15,
+        "status": 13
+      },
+      "native_credential_value_read": false,
+      "HTTP_requests_performed": 0,
+      "native_KNIME_execution": false,
+      "native_JSONPath_provider_executed": false,
+      "fresh_only_no_persistent_CTX_cache": true,
+      "outcome_cases": [
+        {
+          "case": "search_zero",
+          "status": "ctx_search_no_match"
+        },
+        {
+          "case": "search_multiple",
+          "status": "ctx_search_ambiguous"
+        },
+        {
+          "case": "search_invalid_identifier",
+          "status": "ctx_search_invalid_response"
+        },
+        {
+          "case": "search_missing_identifier",
+          "status": "ctx_search_invalid_response"
+        },
+        {
+          "case": "search_object",
+          "status": "ctx_search_invalid_response"
+        },
+        {
+          "case": "search_null",
+          "status": "ctx_search_invalid_response"
+        },
+        {
+          "case": "search_malformed",
+          "status": "ctx_search_invalid_response"
+        },
+        {
+          "case": "detail_wrong_key",
+          "status": "ctx_detail_identity_mismatch"
+        },
+        {
+          "case": "detail_key_lowercase",
+          "status": "ctx_detail_identity_mismatch"
+        },
+        {
+          "case": "detail_connectivity_only",
+          "status": "ctx_detail_identity_mismatch"
+        },
+        {
+          "case": "detail_wrong_dtxsid",
+          "status": "ctx_detail_identity_mismatch"
+        },
+        {
+          "case": "detail_missing_key",
+          "status": "ctx_detail_identity_mismatch"
+        },
+        {
+          "case": "detail_array",
+          "status": "ctx_detail_identity_mismatch"
+        },
+        {
+          "case": "detail_malformed",
+          "status": "ctx_detail_identity_mismatch"
+        },
+        {
+          "case": "search_http_None",
+          "status": "ctx_transport_unavailable"
+        },
+        {
+          "case": "search_http_401",
+          "status": "ctx_http_401"
+        },
+        {
+          "case": "search_http_403",
+          "status": "ctx_http_403"
+        },
+        {
+          "case": "search_http_404",
+          "status": "ctx_http_404"
+        },
+        {
+          "case": "search_http_429",
+          "status": "ctx_http_429"
+        },
+        {
+          "case": "search_http_500",
+          "status": "ctx_http_500"
+        },
+        {
+          "case": "search_wrong_content_type",
+          "status": "ctx_invalid_content_type"
+        },
+        {
+          "case": "search_missing_content_type",
+          "status": "ctx_invalid_content_type"
+        },
+        {
+          "case": "search_empty_body",
+          "status": "ctx_empty_response_body"
+        },
+        {
+          "case": "detail_http_None",
+          "status": "ctx_transport_unavailable"
+        },
+        {
+          "case": "detail_http_401",
+          "status": "ctx_http_401"
+        },
+        {
+          "case": "detail_http_403",
+          "status": "ctx_http_403"
+        },
+        {
+          "case": "detail_http_404",
+          "status": "ctx_http_404"
+        },
+        {
+          "case": "detail_http_429",
+          "status": "ctx_http_429"
+        },
+        {
+          "case": "detail_http_500",
+          "status": "ctx_http_500"
+        },
+        {
+          "case": "detail_wrong_content_type",
+          "status": "ctx_invalid_content_type"
+        },
+        {
+          "case": "detail_missing_content_type",
+          "status": "ctx_invalid_content_type"
+        },
+        {
+          "case": "detail_empty_body",
+          "status": "ctx_empty_response_body"
+        },
+        {
+          "case": "property_http_None",
+          "status": "ctx_transport_unavailable"
+        },
+        {
+          "case": "property_http_401",
+          "status": "ctx_http_401"
+        },
+        {
+          "case": "property_http_403",
+          "status": "ctx_http_403"
+        },
+        {
+          "case": "property_http_404",
+          "status": "ctx_http_404"
+        },
+        {
+          "case": "property_http_429",
+          "status": "ctx_http_429"
+        },
+        {
+          "case": "property_http_500",
+          "status": "ctx_http_500"
+        },
+        {
+          "case": "property_wrong_content_type",
+          "status": "ctx_invalid_content_type"
+        },
+        {
+          "case": "property_missing_content_type",
+          "status": "ctx_invalid_content_type"
+        },
+        {
+          "case": "property_empty_body",
+          "status": "ctx_empty_response_body"
+        },
+        {
+          "case": "property_malformed",
+          "status": "ctx_invalid_experimental_array"
+        },
+        {
+          "case": "property_object",
+          "status": "ctx_invalid_experimental_array"
+        },
+        {
+          "case": "property_null",
+          "status": "ctx_invalid_experimental_array"
+        },
+        {
+          "case": "property_scalar",
+          "status": "ctx_invalid_experimental_array"
+        }
+      ],
+      "limits": [
+        "Saved native Expression grammar is evaluated by an independent reference interpreter; String Manipulation expressions are compiled with lightweight Java string stubs.",
+        "JSONPath paths are traversed by the explicit fixture helper; actual KNIME/Jayway execution is not established.",
+        "Native workflow credential resolution, missing-key Try/Catch behavior, transport, native schema joins and report rendering still require a local KNIME run.",
+        "The real EPA fixtures are historical BPA responses, not current caffeine observations or an authenticated live integration test.",
+        "The real identity object confirms lowercase inchikey/dtxsid/dtxcid and exercises saved paths/qualification, but its specific projection is not claimed to be chemicaldetailall; that projection contract is supported separately by official client/domain schema.",
+        "The adapter intentionally supplies no persistent CTX cache and does not claim independent validation or reconcile source-normalized values with original text."
+      ]
+    },
+    "INTEGRATION_TEST_RESULT.json": {
+      "result": "PASS_SAVED_INTEGRATION_REFERENCE_CHECKS",
+      "provider_union_fixtures": 48,
+      "actual_saved_expression_evaluations": 550,
+      "schemas_preserved": {
+        "evidence": 27,
+        "sources": 15,
+        "requests": 13
+      },
+      "HTTP_status_Integer_preserved": true,
+      "raw_source_strings_and_empty_values_preserved": true,
+      "optional_CTX_disabled_by_default": true,
+      "native_offline_short_path_preserved": true,
+      "audit_CSV_dependencies_verified": true,
+      "frozen_baseline_files_byte_identical": 297,
+      "native_KNIME_execution": false,
+      "limits": [
+        "Reference expression execution and serialized graph/settings checks only.",
+        "Native Joiner, writer, CredentialPassword and CEF behavior still need a KNIME 5.4 run."
+      ]
+    },
+    "auth/AUTH_AUDIT_RESULT.json": {
+      "result": "PASS_NATIVE_CTX_AUTH_STATIC_AUDIT",
+      "issues": [],
+      "new_authenticated_GETs": [
+        {
+          "path": "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Retrieve EPA experimental data records only (#21)/settings.xml",
+          "URI_column": "ctx_property_url",
+          "header_names": [
+            "x-api-key"
+          ],
+          "credential_reference": "EPA_CTX_API_KEY",
+          "credential_value_read": false
+        },
+        {
+          "path": "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/EPA exact reference InChIKey search (#11)/settings.xml",
+          "URI_column": "ctx_search_url",
+          "header_names": [
+            "x-api-key"
+          ],
+          "credential_reference": "EPA_CTX_API_KEY",
+          "credential_value_read": false
+        },
+        {
+          "path": "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Confirm EPA substance identity details (#16)/settings.xml",
+          "URI_column": "ctx_detail_url",
+          "header_names": [
+            "x-api-key"
+          ],
+          "credential_reference": "EPA_CTX_API_KEY",
+          "credential_value_read": false
+        }
+      ],
+      "possible_nonempty_secret_settings": [],
+      "serialized_credential_reference_occurrences": [
+        [
+          "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Retrieve EPA experimental data records only (#21)/settings.xml",
+          "0"
+        ],
+        [
+          "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/EPA exact reference InChIKey search (#11)/settings.xml",
+          "0"
+        ],
+        [
+          "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Confirm EPA substance identity details (#16)/settings.xml",
+          "0"
+        ]
+      ],
+      "component_boundaries": {
+        "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Retrieve EPA experimental data records only (#21)/settings.xml": [],
+        "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/EPA exact reference InChIKey search (#11)/settings.xml": [],
+        "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Confirm EPA substance identity details (#16)/settings.xml": []
+      },
+      "real_credential_store_inspected": false,
+      "actual_credential_or_key_used": false,
+      "workflow_mutated": false,
+      "native_KNIME_executed": false,
+      "limits": [
+        "Verifies shipped settings and absence of obvious secret-valued settings, not external credential-store contents.",
+        "Branch gating, missing-credential Try/Catch behavior and authenticated success need native KNIME acceptance tests.",
+        "Enabling network DEBUG/header logging can reveal credentials outside this workflow's output controls."
+      ]
+    },
+    "auth/AUTH_ROUTING_REVIEW.json": {
+      "result": "PASS_CTX_AUTH_ROUTING_READ_ONLY_REVIEW",
+      "workflow_mutated": false,
+      "native_KNIME_executed": false,
+      "checks": {
+        "CTX_default_disabled": true,
+        "online_gate_inactivates_HTTP_and_both_audit_writers_offline": true,
+        "disabled_CTX_bypasses_authenticated_GET_chain": true,
+        "Try_GET_Catch_data_scope_correct": true,
+        "GETs_have_no_component_ancestor": true,
+        "invalid_identity_uses_empty_URL_and_native_MISSING_policy": true,
+        "request_audit_public_columns": [
+          "pc_request_url",
+          "pc_requested_cid",
+          "pv_request_group",
+          "pv_request_heading",
+          "pc_cid",
+          "pc_evidence_cid",
+          "pc_retrieved",
+          "pc_cache_source",
+          "pc_status",
+          "pc_evidence_request_status",
+          "pc_http_code",
+          "pc_content_type",
+          "pc_cached_retrieved"
+        ],
+        "raw_HTTP_bodies_and_exception_messages_removed_from_request_outputs": true,
+        "writers_have_flow_variable_filename_bindings": true,
+        "writer_completion_hidden_flow_output_0_to_filter_hidden_input_0": true,
+        "table_dependency_uses_filter_input_1_output_1": true,
+        "formatter_waits_for_both_audit_CSV_writes": true
+      },
+      "evidence": {
+        "outer_required_edges": [
+          [
+            3,
+            1,
+            14510,
+            0
+          ],
+          [
+            3,
+            1,
+            14540,
+            0
+          ],
+          [
+            3,
+            2,
+            4,
+            1
+          ],
+          [
+            14530,
+            0,
+            14703,
+            1
+          ],
+          [
+            14530,
+            0,
+            14705,
+            1
+          ],
+          [
+            14623,
+            1,
+            14704,
+            1
+          ],
+          [
+            14702,
+            1,
+            14703,
+            0
+          ],
+          [
+            14702,
+            1,
+            14704,
+            0
+          ],
+          [
+            14703,
+            0,
+            14705,
+            0
+          ],
+          [
+            14704,
+            0,
+            14706,
+            0
+          ],
+          [
+            14705,
+            1,
+            14706,
+            1
+          ],
+          [
+            14706,
+            1,
+            14520,
+            1
+          ]
+        ],
+        "CTX_required_edges": [
+          [
+            6,
+            1,
+            10,
+            1
+          ],
+          [
+            6,
+            1,
+            42,
+            1
+          ],
+          [
+            6,
+            2,
+            8,
+            1
+          ],
+          [
+            10,
+            1,
+            11,
+            1
+          ],
+          [
+            27,
+            1,
+            28,
+            1
+          ],
+          [
+            28,
+            1,
+            29,
+            1
+          ],
+          [
+            41,
+            1,
+            29,
+            2
+          ],
+          [
+            45,
+            1,
+            28,
+            2
+          ]
+        ]
+      },
+      "limits": [
+        "Native5.4credential resolution, missingcredentialTryCatch behavior and realnetwork success remain unexecuted.",
+        "InvalididentityinactivatesHTTPrequests through emptyURL handling; GETnode itself can still execute on emptyURLs.",
+        "No actualkey was supplied or read; static absenceofsecret fields is not a testofoutsideKNIMEdebuglogging."
+      ]
+    },
+    "review/READ_ONLY_REVIEW_RESULT.json": {
+      "result": "PASS_INDEPENDENT_EPA_OBSERVATION_FIDELITY_REVIEW",
+      "official_recorded_rows": 74,
+      "retained_structured_rows": 74,
+      "raw_original_fields_preserved": true,
+      "original_and_service_normalized_values_units_separated": true,
+      "original_bounded_range_not_replaced_by_service_midpoint": true,
+      "original_vs_structured_condition_discrepancies_retained": true,
+      "original_quoted_condition_field_values_checked": 12,
+      "OPERA_linked_experimental_rows_preserved_as_unverified_reference": 3,
+      "unknown_endpoint_rows_retained_in_audit": 16,
+      "explicit_unclear_basis_overrides_legacy_observation_header": true,
+      "native_execution": false,
+      "live_API_query": false,
+      "limits": "Actual saved expressions reference-evaluated; native node/JSONPath/HTTP/pagination behavior requires the local KNIME run.",
+      "reviewed_findings": [
+        "Source StringWithMarkup text takes precedence over a coexisting numeric field.",
+        "Versioned OPERA provider names remain provenance-linked with training overlap unknown.",
+        "Original EPA values and service-normalized scalars/units are separate.",
+        "Quoted/escaped original condition fields retain precision differences and corrupted units verbatim.",
+        "Unknown property headings remain in the structured audit without invented endpoint mapping.",
+        "Explicit unclear evidence basis overrides an older observation-wording flag in the formatter."
+      ]
+    }
+  },
+  "preservation": {
+    "result": "PASS_BOUNDED_NATIVE_PACKAGE_PRESERVATION",
+    "graphs": 35,
+    "native_nodes": 809,
+    "connections": 1038,
+    "byte_identical_QMRFs": 14,
+    "byte_identical_CSV_assets": 25,
+    "byte_identical_GUI_files": 20,
+    "new_factory_classes": [],
+    "runtime_changed_files": [
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Attach target CID annotation rows (#4)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Create record-local source citation key (#9)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Deduplicate exact annotation and source identity (#7)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Deduplicate exact target annotation request outcomes (#31)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Keep exact source metadata from selected target evidence (#20)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Publish identical target-common sources for combined reports (#44)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Publish model-specific qualified evidence without changing OPERA values (#43)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Render attributed source and license provenance (#27)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Render one closed source-qualified evidence entry (#10)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Render request availability without inventing evidence (#32)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Format source-qualified target evidence (#14520)/Retain annotation request outcomes (#30)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Project the target model key contract (#1)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/workflow.knime",
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 3 (#6003)/settings.xml",
+      "workflow.knime"
+    ],
+    "runtime_added_files": [
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Coalesce exact evidence field types (#14602)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Coalesce exact requests field types (#14622)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Coalesce exact sources field types (#14612)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Attach typed missing status to disabled rows (#8)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Catch EPA failures without exposing credential or exception text (#28)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Choose explicitly enabled EPA lane (#5)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Close enabled or disabled EPA acquisition (#29)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Confirm EPA substance identity details (#16)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Disclose disabled EPA acquisition (#9)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Disclose retrieval or local credential failure (#43)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Drop inherited statuses before creating EPA request outcomes (#4)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/EPA exact reference InChIKey search (#11)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Escape record display text and retain safe source links (#46)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Exclude unsupported identity incomplete or predicted schema records (#39)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Extract exact candidate count and first substance identifier (#13)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Extract exact experimental schema including original provenance (#37)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Inactivate all EPA HTTP nodes unless enabled (#6)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Map source records conservatively without conversions (#38)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/One EPA lookup per exact accepted reference key (#2)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/One source property record per evidence row (#35)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Order EPA evidence columns (#48)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Order EPA request status columns (#31)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Order EPA source columns (#50)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Parse records only from accepted nonempty responses (#32)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Prepare fail soft fallback without exposing exception text (#42)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Preserve original EPA record JSON without numeric inference (#36)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Project accepted external reference identity only (#1)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Publish EPA legacy compatible evidence columns (#47)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Publish EPA legacy compatible source columns (#49)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Publish EPA request status schema (#30)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Publish disabled request result contract (#41)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Publish failed request result contract (#45)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Publish live request result contract (#27)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Publish qualified EPA acquisition outcome and linking keys (#24)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Read EPA substance and full InChIKey confirmation (#18)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Read returned experimental array size (#23)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Record EPA request completion or attempt time (#25)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Reopen accepted array for typed record traversal (#33)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Require exact detail DTXSID and full InChIKey match (#19)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Require one strict DTXSID from an array search result (#14)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Retain complete typed EPA property objects (#34)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Retain missing HTTP status for disabled lane (#40)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Retain missing HTTP status for failed lane (#44)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Retain the first failed HTTP code or property status (#26)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Retrieve EPA experimental data records only (#21)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Try EPA credential resolution and acquisition (#10)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Type EPA experimental array safely (#22)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Type EPA identity detail JSON safely (#17)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Type EPA search JSON without raising parse errors (#12)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Typed missing HTTP status for unattempted requests (#7)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/Validate strict reference prerequisites before URL construction (#3)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/EPA CTX experimental property evidence (#14540)/workflow.knime",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Publish provider-neutral evidence schema (#14603)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Publish provider-neutral requests schema (#14623)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Publish provider-neutral sources schema (#14613)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Collect literal citation identifier candidates (#8)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Count retained records sharing explicit publication identifier (#32)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Disclose shared publication records and preserve unknown independence (#34)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Do not group empty or ambiguous source-work keys (#31)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Gate publication grouping to explicit identifier and accepted CID (#30)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Keep only primitive retained evidence and supplied scalar helpers (#6)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Left join shared-publication counts without discarding observations (#33)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Preserve EPA provider numeric token separately from original text (#14)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Preserve any nonempty original source String before numeric fallback (#15)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Preserve explicit Number token spelling without arithmetic (#13)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Publish candidate identifiers without claiming study verification (#12)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Publish original primitive evidence unchanged plus structured qualification (#35)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Qualify supplied values basis lineage and unresolved correspondence (#7)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Read exact PubChem names and EPA structured source fields (#5)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Read explicit source Number array as native JSON (#2)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Read first explicit DOI token without punctuation rewriting (#9)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Read first explicitly labelled PMID (#10)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Read retained raw Information for supplied scalar fields (#4)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Read retained raw Value JSON without changing source fields (#1)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Require one unambiguous explicit source-work identifier (#11)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Retain exact medium mentions without association inference (#27)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Retain exact method mentions without association inference (#24)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Retain exact ph mentions without association inference (#23)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Retain exact pressure mentions without association inference (#22)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Retain exact route mentions without association inference (#26)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Retain exact species mentions without association inference (#25)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Retain exact temperature mentions without association inference (#21)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/Serialize explicit Number without numeric conversion (#3)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Qualify structured target observations (#14530)/workflow.knime",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Release evidence after observation CSV completion (#14705)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Release evidence after request audit completion (#14706)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Resolve evidence request audit CSV filename (#14702)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Resolve structured observation CSV filename (#14701)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Union PubChem and EPA evidence (#14601)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Union PubChem and EPA requests (#14621)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Union PubChem and EPA sources (#14611)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Write complete structured source observations (#14703)/settings.xml",
+      "13_Chemical_and_response_rationale (#10013)/Shared target annotation evidence (#14500)/Write provider request outcomes without credentials (#14704)/settings.xml"
+    ],
+    "no_runtime_scripts_or_fixture_seed": true,
+    "original_core_graphs_and_port_contracts_preserved": true,
+    "native_KNIME_execution": false
+  },
+  "new_structured_string_fields": 26,
+  "native_execution_current_version": false,
+  "live_authenticated_CTX_test": false,
+  "remaining_limits": [
+    "Native KNIME 5.4 execution and authenticated live EPA access have not been performed.",
+    "Native credential scope, Try/Catch behavior, JSONPath, writers, CEF pagination and timing need a local run.",
+    "No persistent EPA CTX cache is implemented; enabled EPA acquisition is fresh-only.",
+    "Conditions and source-normalized representations are retained, not automatically reconciled or converted.",
+    "DOI/PMID format and shared identifiers do not establish source-study quality or independent experiments.",
+    "No version-matched training-reference dataset was supplied; training overlap remains unknown.",
+    "The official historical BPA recordings are reference tests, not current observations for the user's chemical.",
+    "Assay sources, neighbor enrichment and PubMed/AOP retrieval are not part of this milestone."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

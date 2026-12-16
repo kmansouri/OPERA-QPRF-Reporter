@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<component-metadata xmlns="http://www.knime.org/core/node/workflow/metadata/v1.0" content-type="text/plain">
+    <last-modified>2026-11-23T16:59:04.974227+00:00</last-modified>
+    <description>Cached HTTP retrieval: online-only native response caching; original scientific evidence is unchanged.</description>
+    <component-type>Visualizer</component-type>
+    <in-ports>
+        <port name="Unique online requests">Unique online requests</port>
+    </in-ports>
+    <out-ports>
+        <port name="HTTP rows with cache provenance">HTTP rows with cache provenance</port>
+        <port name="Valid prior cache records">Valid prior cache records</port>
+    </out-ports>
+</component-metadata>

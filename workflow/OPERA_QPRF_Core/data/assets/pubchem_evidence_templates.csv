@@ -1,0 +1,20 @@
+﻿template_id,text
+section6_title,Source-qualified target annotations
+section6_intro,"The following target-only PubChem annotations supplement the offline interpretation. They are source-reported evidence or context, not new OPERA calculations. Placement under Experimental Properties does not guarantee a measured value. Identity, material, method and conditions must be considered before comparison; no annotation automatically validates the prediction or identifies its causal mechanism."
+section6_columns,"[""Heading and source-reported annotation"", ""Evidence basis and relevance"", ""Source""]"
+row_template_html,<tr><td><strong>{heading}</strong><br>{escaped_annotation_excerpt}{truncation_notice}</td><td><strong>{basis_label}</strong><br>{basis_qualification}{condition_notices}<br>{role_label}</td><td>{citation_link}<br>{source_name}<br>Retrieved {retrieved}; {delivery_label}</td></tr>
+primary_role,Endpoint-related annotation; comparability has not been established.
+context_role,Contextual annotation; it is not a direct measurement of the modeled endpoint.
+section6_no_annotations,"No matching source-qualified annotation was returned in the requested sections. This is an availability result for this lookup, not evidence that relevant studies or mechanisms do not exist."
+section6_failed,Annotation lookup was unavailable or unaccepted. The complete offline interpretation is retained; unavailable online evidence is not inferred.
+section6_ambiguous_identity,Annotations are not interpreted for this target because accepted reference identity/material correspondence was not established by the lookup gate.
+section6_truncated,[Excerpt shortened; consult the source. Qualifiers were assessed on the full returned annotation.]
+section6_cap_notice,"Showing {displayed_count} of {matching_count} matching annotations (maximum 10 per model). Selection follows configured heading order and original source order, not a study-quality ranking. Additional source material may be available at the linked record."
+section8_reference_template,"[{citation_id}] PubChem CID {cid}, {heading}. {source_name}; source ID {source_id}. {citation}. {source_url_or_record_url}. Retrieved {retrieved}; {delivery_label}. License/attribution: {license_note_or_unstated} {license_url}."
+section8_reference_missing,"[{citation_id}] PubChem CID {cid}, {heading}, local reference {reference_number}. The source reference could not be fully resolved; source details and measurement status remain unverified. {record_url}. Retrieved {retrieved}."
+section8_license_unstated,No specific license/attribution text was returned for this source. PubChem availability is not a blanket reuse license.
+independence_notice,Repeated annotations or providers can cite the same underlying study. These rows are not counted as independent validation studies.
+citation_id_rule,"PV-{CID}-R{ReferenceNumber}; append source/request discriminator if one response maps the same local number differently. Never interpret in-text (1), (2), etc. as PubChem Record.Reference.ReferenceNumber."
+provenance_limit,PubChem aggregates source annotations. The workflow reports the supplied source attribution; it has not independently appraised the underlying studies.
+numeric_policy,"Preserve source notation, units, inequalities, ranges, conditions and text. Do not calculate residuals, agreement percentages, calibrated intervals, classification, unit/log conversions, Henry inversion or model validation from these annotations."
+copyright_display_policy,Preserve attribution and supplied license metadata. Keep source-linked excerpts short; retain full response in the user cache/audit rather than reproducing long passages. Restrictive or unclear reuse terms are not silently waived.

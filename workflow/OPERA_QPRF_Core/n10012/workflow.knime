@@ -1,0 +1,421 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" key="workflow.knime">
+    <entry key="created_by" type="xstring" value="5.4.0" />
+    <entry key="created_by_nightly" type="xboolean" value="false" />
+    <entry key="version" type="xstring" value="5.1.0" />
+    <entry key="name" type="xstring" value="12 Assessment and evidence figures" />
+    <entry key="customDescription" type="xstring" value="Build integrated domain/accuracy assessment and both evidence-figure inputs from the shared facts." />
+    <entry key="state" type="xstring" value="IDLE" />
+    <config key="workflow_credentials" />
+    <config key="nodes">
+        <config key="node_313">
+            <entry key="id" type="xint" value="313" />
+            <entry key="node_settings_file" type="xstring" value="n313/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="180" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="100" />
+                    <entry key="3" type="xint" value="80" />
+                </config>
+            </config>
+        </config>
+        <config key="node_314">
+            <entry key="id" type="xint" value="314" />
+            <entry key="node_settings_file" type="xstring" value="n314/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="480" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="100" />
+                    <entry key="3" type="xint" value="80" />
+                </config>
+            </config>
+        </config>
+        <config key="node_336">
+            <entry key="id" type="xint" value="336" />
+            <entry key="node_settings_file" type="xstring" value="n336/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="780" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="100" />
+                    <entry key="3" type="xint" value="80" />
+                </config>
+            </config>
+        </config>
+        <config key="node_13101">
+            <entry key="id" type="xint" value="13101" />
+            <entry key="node_settings_file" type="xstring" value="n13101/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="1450" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="-1" />
+                    <entry key="3" type="xint" value="-1" />
+                </config>
+            </config>
+        </config>
+        <config key="node_13102">
+            <entry key="id" type="xint" value="13102" />
+            <entry key="node_settings_file" type="xstring" value="n13102/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="1750" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="-1" />
+                    <entry key="3" type="xint" value="-1" />
+                </config>
+            </config>
+        </config>
+        <config key="node_13103">
+            <entry key="id" type="xint" value="13103" />
+            <entry key="node_settings_file" type="xstring" value="n13103/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="2050" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="-1" />
+                    <entry key="3" type="xint" value="-1" />
+                </config>
+            </config>
+        </config>
+        <config key="node_13104">
+            <entry key="id" type="xint" value="13104" />
+            <entry key="node_settings_file" type="xstring" value="n13104/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="2350" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="-1" />
+                    <entry key="3" type="xint" value="-1" />
+                </config>
+            </config>
+        </config>
+        <config key="node_13105">
+            <entry key="id" type="xint" value="13105" />
+            <entry key="node_settings_file" type="xstring" value="n13105/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="2650" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="-1" />
+                    <entry key="3" type="xint" value="-1" />
+                </config>
+            </config>
+        </config>
+        <config key="node_13106">
+            <entry key="id" type="xint" value="13106" />
+            <entry key="node_settings_file" type="xstring" value="n13106/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="2950" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="-1" />
+                    <entry key="3" type="xint" value="-1" />
+                </config>
+            </config>
+        </config>
+        <config key="node_13107">
+            <entry key="id" type="xint" value="13107" />
+            <entry key="node_settings_file" type="xstring" value="n13107/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="3250" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="-1" />
+                    <entry key="3" type="xint" value="-1" />
+                </config>
+            </config>
+        </config>
+        <config key="node_13108">
+            <entry key="id" type="xint" value="13108" />
+            <entry key="node_settings_file" type="xstring" value="n13108/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="3550" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="-1" />
+                    <entry key="3" type="xint" value="-1" />
+                </config>
+            </config>
+        </config>
+        <config key="node_337">
+            <entry key="id" type="xint" value="337" />
+            <entry key="node_settings_file" type="xstring" value="n337/settings.xml" />
+            <entry key="node_is_meta" type="xboolean" value="false" />
+            <entry key="node_type" type="xstring" value="NativeNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="3850" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="-1" />
+                    <entry key="3" type="xint" value="-1" />
+                </config>
+            </config>
+        </config>
+        <config key="node_13470">
+            <entry key="id" type="xint" value="13470" />
+            <entry key="node_settings_file" type="xstring" value="n13470/workflow.knime" />
+            <entry key="node_is_meta" type="xboolean" value="true" />
+            <entry key="node_type" type="xstring" value="MetaNode" />
+            <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+            <config key="ui_settings">
+                <config key="extrainfo.node.bounds">
+                    <entry key="array-size" type="xint" value="4" />
+                    <entry key="0" type="xint" value="4685" />
+                    <entry key="1" type="xint" value="250" />
+                    <entry key="2" type="xint" value="100" />
+                    <entry key="3" type="xint" value="80" />
+                </config>
+            </config>
+        </config>
+    </config>
+    <config key="meta_in_ports">
+        <config key="port_enum">
+            <config key="inport_0">
+                <entry key="index" type="xint" value="0" />
+                <entry key="name" type="xstring" value="Shared evidence:0" />
+                <config key="type">
+                    <entry key="object_class" type="xstring" value="org.knime.core.node.BufferedDataTable" />
+                </config>
+            </config>
+            <config key="inport_1">
+                <entry key="index" type="xint" value="1" />
+                <entry key="name" type="xstring" value="Unique SVG structure cache" />
+                <config key="type">
+                    <entry key="object_class" type="xstring" value="org.knime.core.node.BufferedDataTable" />
+                </config>
+            </config>
+            <config key="inport_2">
+                <entry key="index" type="xint" value="2" />
+                <entry key="name" type="xstring" value="Target SMILES by source row" />
+                <config key="type">
+                    <entry key="object_class" type="xstring" value="org.knime.core.node.BufferedDataTable" />
+                </config>
+            </config>
+        </config>
+        <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+        <config key="ui_settings">
+            <config key="extrainfo.node.bounds">
+                <entry key="array-size" type="xint" value="4" />
+                <entry key="0" type="xint" value="20" />
+                <entry key="1" type="xint" value="230" />
+                <entry key="2" type="xint" value="50" />
+                <entry key="3" type="xint" value="140" />
+            </config>
+        </config>
+    </config>
+    <config key="meta_out_ports">
+        <config key="port_enum">
+            <config key="outport_0">
+                <entry key="index" type="xint" value="0" />
+                <entry key="name" type="xstring" value="Build shared evidence figure 2:1" />
+                <config key="type">
+                    <entry key="object_class" type="xstring" value="org.knime.core.node.BufferedDataTable" />
+                </config>
+            </config>
+        </config>
+        <entry key="ui_classname" type="xstring" value="org.knime.core.node.workflow.NodeUIInformation" />
+        <config key="ui_settings">
+            <config key="extrainfo.node.bounds">
+                <entry key="array-size" type="xint" value="4" />
+                <entry key="0" type="xint" value="1310" />
+                <entry key="1" type="xint" value="230" />
+                <entry key="2" type="xint" value="50" />
+                <entry key="3" type="xint" value="140" />
+            </config>
+        </config>
+    </config>
+    <config key="annotations">
+        <config key="annotation_0">
+            <entry key="text" type="xstring" value="&lt;p&gt;&lt;strong&gt;12 Assessment and evidence figures&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Build integrated domain/accuracy assessment and both evidence-figure inputs from the shared facts.&lt;/p&gt;&lt;p&gt;Only the explicit data/flow wires control execution; the canvas groups are for navigation.&lt;/p&gt;" />
+            <entry key="contentType" type="xstring" value="text/html" />
+            <entry key="bgcolor" type="xint" value="15985658" />
+            <entry key="x-coordinate" type="xint" value="80" />
+            <entry key="y-coordinate" type="xint" value="25" />
+            <entry key="width" type="xint" value="1900" />
+            <entry key="height" type="xint" value="145" />
+            <entry key="alignment" type="xstring" value="LEFT" />
+            <entry key="borderSize" type="xint" value="1" />
+            <entry key="borderColor" type="xint" value="15985658" />
+            <entry key="defFontSize" type="xint" value="11" />
+            <entry key="annotation-version" type="xint" value="20230412" />
+            <config key="styles" />
+        </config>
+    </config>
+    <config key="connections">
+        <config key="connection_0">
+            <entry key="sourceID" type="xint" value="-1" />
+            <entry key="destID" type="xint" value="313" />
+            <entry key="sourcePort" type="xint" value="0" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_1">
+            <entry key="sourceID" type="xint" value="313" />
+            <entry key="destID" type="xint" value="314" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_2">
+            <entry key="sourceID" type="xint" value="314" />
+            <entry key="destID" type="xint" value="336" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_3">
+            <entry key="sourceID" type="xint" value="13470" />
+            <entry key="destID" type="xint" value="-1" />
+            <entry key="sourcePort" type="xint" value="0" />
+            <entry key="destPort" type="xint" value="0" />
+        </config>
+        <config key="connection_4">
+            <entry key="sourceID" type="xint" value="336" />
+            <entry key="destID" type="xint" value="13101" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_5">
+            <entry key="sourceID" type="xint" value="-1" />
+            <entry key="destID" type="xint" value="13101" />
+            <entry key="sourcePort" type="xint" value="2" />
+            <entry key="destPort" type="xint" value="2" />
+        </config>
+        <config key="connection_6">
+            <entry key="sourceID" type="xint" value="13101" />
+            <entry key="destID" type="xint" value="13102" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_7">
+            <entry key="sourceID" type="xint" value="13102" />
+            <entry key="destID" type="xint" value="13103" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_8">
+            <entry key="sourceID" type="xint" value="-1" />
+            <entry key="destID" type="xint" value="13103" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="2" />
+        </config>
+        <config key="connection_9">
+            <entry key="sourceID" type="xint" value="13103" />
+            <entry key="destID" type="xint" value="13104" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_10">
+            <entry key="sourceID" type="xint" value="-1" />
+            <entry key="destID" type="xint" value="13104" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="2" />
+        </config>
+        <config key="connection_11">
+            <entry key="sourceID" type="xint" value="13104" />
+            <entry key="destID" type="xint" value="13105" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_12">
+            <entry key="sourceID" type="xint" value="-1" />
+            <entry key="destID" type="xint" value="13105" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="2" />
+        </config>
+        <config key="connection_13">
+            <entry key="sourceID" type="xint" value="13105" />
+            <entry key="destID" type="xint" value="13106" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_14">
+            <entry key="sourceID" type="xint" value="-1" />
+            <entry key="destID" type="xint" value="13106" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="2" />
+        </config>
+        <config key="connection_15">
+            <entry key="sourceID" type="xint" value="13106" />
+            <entry key="destID" type="xint" value="13107" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_16">
+            <entry key="sourceID" type="xint" value="-1" />
+            <entry key="destID" type="xint" value="13107" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="2" />
+        </config>
+        <config key="connection_17">
+            <entry key="sourceID" type="xint" value="13107" />
+            <entry key="destID" type="xint" value="13108" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_18">
+            <entry key="sourceID" type="xint" value="-1" />
+            <entry key="destID" type="xint" value="13108" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="2" />
+        </config>
+        <config key="connection_19">
+            <entry key="sourceID" type="xint" value="13108" />
+            <entry key="destID" type="xint" value="337" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="1" />
+        </config>
+        <config key="connection_20">
+            <entry key="sourceID" type="xint" value="337" />
+            <entry key="destID" type="xint" value="13470" />
+            <entry key="sourcePort" type="xint" value="1" />
+            <entry key="destPort" type="xint" value="0" />
+        </config>
+    </config>
+</config>

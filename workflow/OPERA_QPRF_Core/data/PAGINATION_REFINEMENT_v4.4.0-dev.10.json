@@ -1,0 +1,83 @@
+{
+  "result": "PASS_REFERENCE_AND_SERIALIZED_INTEGRATION",
+  "version": "4.4.0-dev.10",
+  "baseline": "4.4.0-dev.9",
+  "patch": {
+    "result": "PASS_PATCH_APPLIED",
+    "changed_files": [
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Prepare all report narrative fragments (#247)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/Shared domain table (#66)/settings.xml",
+      "16_Native_report_views_and_files (#10016)/Native PDF QPRF layout (#460)/settings.xml"
+    ],
+    "canonical_heading_pattern_before": "(?is)<h3\\b[^>]*>(Neighbor [1-5] \\| structural and evidential context)</h3>\\s*<p\\b([^>]*)>",
+    "canonical_heading_pattern_after": "(?is)<h3\\b[^>]*>(Neighbor [1-5] \\| structural and evidential context|Neighbor identity coverage and sensitivity)</h3>\\s*<p\\b([^>]*)>",
+    "replacement": "<p$2><strong>$1</strong>: ",
+    "native_fragment_domain_heading_removed": "(?is)<h3\\b[^>]*>\\s*What the domain and accuracy evidence support\\s*</h3>",
+    "native_prefix_heading_grouping": "(?is)<h3\\b[^>]*>(Integrated interpretation|Interpretation of the outputs together)</h3>\\s*<p\\b([^>]*)>",
+    "native_domain_table_title": "What the domain and accuracy evidence support",
+    "native_title_schema_evidence": "Existing TableView269 and supplied native HTML h4.table-title.",
+    "layout_changes": {
+      "50": {
+        "break-inside:avoid": "break-inside:auto",
+        "page-break-inside:avoid": "page-break-inside:auto",
+        "break-after:avoid": "break-after:auto",
+        "page-break-after:avoid": "page-break-after:auto"
+      },
+      "66": {
+        "break-before:avoid": "break-before:auto",
+        "page-break-before:avoid": "page-break-before:auto"
+      }
+    },
+    "domain_table_keep_together_retained": true,
+    "new_nodes_views_captures": 0,
+    "scientific_and_cache_logic_changed": false,
+    "native_KNIME_executed": false,
+    "native_pagination_verified": false,
+    "limits": [
+      "Less prefix/table chaining; no guarantee of zero whitespace or a specific page count.",
+      "Native table title uses the existing native title styling.",
+      "Combined tables longer than a page still require native renderer fallback."
+    ]
+  },
+  "reference_tests": {
+    "result": "PASS_NATIVE_REFERENCE_AND_JAVA_REFINEMENT_CHECKS",
+    "actual_saved_canonical_and_notice_expressions_executed": true,
+    "all_14_models_online_offline_5_variants": 140,
+    "actual_VP_styled_HTML_fixture": 1,
+    "actual_five_PDF_first_coverage_paragraph_fixtures": 5,
+    "canonical_reference_and_Java_fixtures": 146,
+    "native_prefix_reference_and_Java_fixtures": 11,
+    "total_actual_expression_and_Java_fixtures": 157,
+    "all_scientific_notices_identifiers_values_links_and_existing_neighbor_leads_preserved": true,
+    "zero_missing_combined_prefix_cases_pass": true,
+    "non_target_headings_model_markers_and_figure_content_preserved": true,
+    "native_title_schema_and_rendered_Table269_proof_verified": true,
+    "native_table66_title_setting_only_changed": true,
+    "native_layout_only_six_declared_styles_changed": true,
+    "all_other_6002_and_247_expressions_identical": true,
+    "native_table_keep_together_retained": true,
+    "native_KNIME_executed": false,
+    "native_PDF_reflow_verified": false,
+    "scope": "Actual saved Expression strings reference-executed; actual regex chains independently run in Java. These checks do not establish native rendering, page count, whitespace or combined-table pagination."
+  },
+  "graphs": 27,
+  "native_nodes": 553,
+  "connections": 714,
+  "unchanged_runtime_files": 589,
+  "all_graph_nodes_connections_and_variables_unchanged": true,
+  "input_component_byte_identical": true,
+  "cache_engine_and_scientific_assets_byte_identical": true,
+  "prior_neighbor_rank_fix_preserved": true,
+  "native_KNIME_executed": false,
+  "native_PDF_pagination_verified": false,
+  "performance_measured_for_current_build": false,
+  "new_nodes_views_captures": 0,
+  "remaining_limits": [
+    "Native reflow and combined long-table fallback require a run.",
+    "The domain matrix may still move when it cannot fit remaining space; zero whitespace or a specific page count is not guaranteed.",
+    "Native table titles use their existing12pt styling instead of the prior10.5pt Text View heading.",
+    "Display-only SMILES wrapping remains pending its native formatter template."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

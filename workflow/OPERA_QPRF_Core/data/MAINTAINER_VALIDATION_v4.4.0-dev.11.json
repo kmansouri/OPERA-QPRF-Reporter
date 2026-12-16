@@ -1,0 +1,31 @@
+{
+  "version": "4.4.0-dev.11",
+  "evidence_date": "2026-11-24",
+  "scope": "Five user-generated separate online-mode PDFs and one native timing CSV.",
+  "pages": {
+    "BP": 20,
+    "MP": 20,
+    "LogP": 20,
+    "VP": 20,
+    "CATMoS": 22
+  },
+  "layout": "102 pages visually reviewed: no blank pages, clipped tables, off-page text or vertical letter splitting observed. Figures retained in Section4.",
+  "content": "Exported values/AD/confidence preserved; new endpoint context present once/model. All reports used cached records and November23 source dates.",
+  "corrected_in_current_build": [
+    "LogP auxiliary band comparison described a displayed lower-boundary match as outside.",
+    "New context repeated some existing explanations."
+  ],
+  "GUI_Refresh_selection_reported_by_user": true,
+  "actual_GUI_policy_parameter_not_recorded_in_baseline_artifacts": true,
+  "refresh_discrepancy": "Cached delivery is not evidence of successful Refresh. No definite static plumbing defect was found; control activation/saved values/execution state are not observable in the supplied artifacts.",
+  "timing_ms": {
+    "rationale_Expression6001": 334,
+    "mechanism_String362": 9,
+    "canonical_Expression6002": 4903,
+    "five_PDF_writes_accumulated": 4541,
+    "narrative_captures_accumulated": 18615
+  },
+  "timing_limit": "Recorded overlapping/session node durations are not a wall-clock benchmark.",
+  "full_cache_policy_matrix_and_batch_acceptance_not_claimed": true,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ns0:component-metadata xmlns:ns0="http://www.knime.org/core/node/workflow/metadata/v1.0" content-type="text/plain">
+    <ns0:last-modified>2026-11-05T16:19:46.598+00:00</ns0:last-modified>
+    <ns0:description>Native detailed OPERA QPRF layout for the Report PDF Writer.</ns0:description>
+    <ns0:component-type>Visualizer</ns0:component-type>
+    <ns0:in-ports>
+        <ns0:port name="QPRF data and variables">Per-query report data and section variables</ns0:port>
+        <ns0:port name="Report template">A4 report template</ns0:port>
+    </ns0:in-ports>
+    <ns0:out-ports>
+        <ns0:port name="QPRF report">Detailed native report for the Report PDF Writer</ns0:port>
+    </ns0:out-ports>
+</ns0:component-metadata>

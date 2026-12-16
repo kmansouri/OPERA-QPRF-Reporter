@@ -1,0 +1,23 @@
+{
+  "version": "4.3.9",
+  "source_release_url": "https://github.com/NIEHS/OPERA/releases/tag/v2.9.5",
+  "source_code_url": "https://raw.githubusercontent.com/kmansouri/OPERA/v2.9.6/OPERA_Source_code/OPERA.m",
+  "source_scope": "Version-pinned OPERA2.9.6 implementation; release2.9.5 describes improved salt/counterion handling. Do not infer use for a particular archived input.",
+  "known_prediction_inputs": [
+    "LogP",
+    "MP",
+    "BP",
+    "VP",
+    "WS",
+    "CATMoS"
+  ],
+  "runtime_policy": "Embedded native Expression helpers in12#13470 generate the displayed policy/evidence panel. The companion CSV is the versioned authoring/provenance snapshot, not a separately reread runtime lookup.",
+  "editing": "Edit the named _qprf439_salt_* native Expressions in KNIME and keep this policy snapshot synchronized when updating source evidence.",
+  "missing_zero": "Missing is unavailable. Zero without explicit verified status is unresolved; zero can initialize an unmatched lookup path.",
+  "verified_status_whitelist": "(?i)^(?:verified|confirmed|matched|verified[_ -](?:zero|provided|retrieved|standardized|standardised|no[_ -]salt))$",
+  "bounded_alias_parser": "At most two fields per priority group are compared. Three or more same-priority aliases are flagged conflicting_aliases for review, with all raw fields retained in audits.",
+  "normalization": "Finite numeric2 and2.0 compare equal; no salt-name decoding, causal coefficient or identity equivalence is inferred.",
+  "field_mapping": "Global salt metadata is preserved for all14 detected models. Documented runtime capability is established only for the six source-verified endpoints.",
+  "native_execution": false,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

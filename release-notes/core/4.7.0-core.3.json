@@ -1,0 +1,113 @@
+{
+  "edition": "Core",
+  "version": "4.7.0-core.3",
+  "core_source_commit": "8c3a7575457c6bfd0ab640be0f225b794b9829af",
+  "base_version": "4.7.0-core.2",
+  "base_commit": "cab117435bab9b2a652780df41ff093adbd3a61c",
+  "archive": "OPERA_QPRF_Core_KNIME54_v4.7.0-core.3.knwf",
+  "archive_sha256": "067dc0a68eb358818a693e9cb2b34149968d825aa16054379578d2677d9dd096",
+  "workflow_files": 1069,
+  "native_nodes": 768,
+  "scientific_reference_files_identical_to_core_2": 41,
+  "target": "KNIME Analytics Platform 5.4",
+  "network_mode": "offline",
+  "trigger": "readybiodeg_class_disagreement",
+  "caffeine_example_input": "examples/core-selected-findings/caffeine_ReadyBiodeg_input.csv",
+  "caffeine_example_input_sha256": "328c9858112fe963affb5e3d17a7e4b45163edb175bfe357e907f062310dc55c",
+  "caffeine_example_output": "examples/core-selected-findings/caffeine_ReadyBiodeg.tsv",
+  "caffeine_example_output_sha256": "f50f9140a83edfde23b091fd983e3dae585488e54888751ec9a1e21d4ce2a985",
+  "model_reference": "workflow/OPERA_QPRF_Reporter/data/assets/qmrfs/RBiodeg.pdf",
+  "native_validation_folder": "knime-workspace/validation/qprf-core-readybiodeg",
+  "validation_receipts": [
+    "run-2/native-verification.json",
+    "compact-example/caffeine/verification.json"
+  ],
+  "cases": {
+    "caffeine": {
+      "records": 2,
+      "distinct_findings": 1,
+      "tsv_sha256": "f50f9140a83edfde23b091fd983e3dae585488e54888751ec9a1e21d4ce2a985",
+      "question_text_matched_html_and_pdf": true,
+      "selected_questions": [
+        "For neighbor rank 1 (CAS 1025-15-6) [observed class 0, stored predicted class 1] and neighbor rank 5 (CAS 6375-47-9) [observed class 0, stored predicted class 1], which original study supports each exported observed class, and what test guideline, pass criterion and assessment time window did it use?"
+      ],
+      "selected_records": [
+        {
+          "neighbor_rank": "1",
+          "casrn": "1025-15-6",
+          "dtxsid": "DTXSID0026175",
+          "observed_value": "0",
+          "stored_value": "1",
+          "record_role": "discordant_neighbor"
+        },
+        {
+          "neighbor_rank": "5",
+          "casrn": "6375-47-9",
+          "dtxsid": "DTXSID2027620",
+          "observed_value": "0",
+          "stored_value": "1",
+          "record_role": "discordant_neighbor"
+        }
+      ],
+      "original_scientific_content_matches_core2": true,
+      "input_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+      "input_rows": 1,
+      "endpoint": "ReadyBiodeg",
+      "exit_code": 0,
+      "pdfs_verified": 1
+    },
+    "edges": {
+      "records": 3,
+      "distinct_findings": 3,
+      "tsv_sha256": "a9e50cdbb8288ac5aa15ac257a560f9d905a20942c2532419856dfd182ceea49",
+      "question_text_matched_html_and_pdf": true,
+      "synthetic_cases": [
+        "agreement",
+        "missing/nonbinary",
+        "target and repeated exclusions",
+        "observed 1 and stored 0",
+        "multiple identifiers ambiguous"
+      ],
+      "selected_source_row_and_rank": [
+        [
+          "3",
+          "2"
+        ],
+        [
+          "4",
+          "3"
+        ],
+        [
+          "5",
+          "3"
+        ]
+      ],
+      "input_sha256": "5e78fc0d53d54ded0d2e7259c6067b53927018050d396890569d14e3940afa84",
+      "input_rows": 5,
+      "endpoint": "ReadyBiodeg",
+      "exit_code": 0,
+      "pdfs_verified": 5
+    },
+    "compat": {
+      "records": 4,
+      "distinct_findings": 2,
+      "tsv_sha256": "0b88d2ae4c0e16762b7fe6fd9ce949b65372dba695dab70b76623c8414bdfd24",
+      "question_text_matched_html_and_pdf": true,
+      "LogP_byte_identical_to_core2": true,
+      "entire_scientific_text_and_links_match_core2": true,
+      "other_classifier": "CATMoS_VT",
+      "input_sha256": "9d0e3128644c1ea4b764f596d334601076a1991395ab16fa228138f51f8b783b",
+      "input_rows": 1,
+      "endpoint": "auto (LogP and CATMoS_VT)",
+      "exit_code": 0,
+      "pdfs_verified": 1
+    },
+    "compact_example": {
+      "input_sha256": "328c9858112fe963affb5e3d17a7e4b45163edb175bfe357e907f062310dc55c",
+      "tsv_sha256": "f50f9140a83edfde23b091fd983e3dae585488e54888751ec9a1e21d4ce2a985",
+      "exit_code": 0,
+      "byte_identical_to_full_caffeine_export": true,
+      "question_matched_html_and_pdf": true
+    }
+  }
+}

@@ -1,5 +1,21 @@
 # Changelog
 
+## v4.7.0-core.4
+
+Section 7 selects CATMoS target-study questions using the model's VT, NT, EPA and GHS class definitions. Core and the optional AI workflow now have independent source directories and can be packaged separately.
+
+## v4.7.0-core.3
+
+When experimental and stored ReadyBiodeg classes disagree among retained neighbors, section 7 asks one question identifying the affected records. Each contributes one row to the selected-findings TSV.
+
+## v4.7.0-core.2
+
+Core exports the section 7 questions and their source records to a UTF-8 TSV alongside each run's reports. Each finding carries the source row, endpoint, record identifiers and the observed and stored comparison roles.
+
+## v4.7.0-core.1
+
+The first key-free Core development build branches from v4.6.0. Section 7 calculates retained-neighbor error summaries for eligible continuous endpoints and selects record-specific follow-up questions. The supplied OPERA predictions and scientific reference library retain their original provenance.
+
 ## v4.3.16 - Current cumulative release
 
 This is the intended next regular release after public v4.2.1. Intermediate 4.3.x builds were development versions, not implied public releases or upgrade requirements. The actual publication date is assigned by GitHub when published.
