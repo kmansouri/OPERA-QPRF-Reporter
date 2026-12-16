@@ -1,0 +1,23 @@
+{
+  "result": "PASS",
+  "baseline": "4.4.0-dev.4",
+  "changed_files": [
+    "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+    "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 1 (#369)/settings.xml",
+    "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 2 (#370)/settings.xml",
+    "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 3 (#371)/settings.xml",
+    "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 4 (#372)/settings.xml",
+    "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 5 (#373)/settings.xml"
+  ],
+  "online_intro_characters": 227,
+  "prior_intro_characters": 225,
+  "intro_mode_expression": "if($$[\"qprf_internet_mode\"] = \"online\", \"<p>Observed and modeled entries are distinct. Rank is export order, not a similarity score; target matches are not independent evidence. PubChem: MW g/mol; TPSA Å²; XLogP unitless. Δ = neighbor reference - target reference.</p>\", \"<p>The compact evidence table separates experimental entries from modeled reference responses. Rank is the exported order, not a whole-molecule similarity score. A repeated target identifier is not independent validation.</p>\")",
+  "new_nodes": 0,
+  "new_views": 0,
+  "new_captures": 0,
+  "cache_or_calculations_changed": false,
+  "scope": "One online-conditional intro literal in6002 and online-only small heading/identity wrappers in369–373; no other logic changes.",
+  "native_KNIME_executed": false,
+  "native_pagination_verified": false,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

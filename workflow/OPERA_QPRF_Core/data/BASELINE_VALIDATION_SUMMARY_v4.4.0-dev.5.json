@@ -1,0 +1,383 @@
+{
+  "result": "PASS",
+  "version": "4.4.0-dev.5",
+  "baseline": "4.4.0-dev.4",
+  "kind": "Serialized/reference validation only for current patch",
+  "GUI_changes": {
+    "result": "BUILT_FOR_NATIVE_GUI_TEST",
+    "new_GUI_controls": [
+      "online_cache_policy",
+      "online_cache_max_age_days",
+      "online_cache_file"
+    ],
+    "age_presets": [
+      30,
+      0,
+      1,
+      7,
+      14,
+      60,
+      90,
+      180,
+      365
+    ],
+    "cache_policy_default": "reuse",
+    "age_default": 30,
+    "new_nodes": 5,
+    "custom_cache_file_GUI_field": "Native String Input QuickForm; defaultValue.string is inferred, not source-verified.",
+    "CLI_root_variables_unchanged": true,
+    "offline_ignored_by_existing_online_gate": true,
+    "original_seven_output_names_retained": [
+      "qprf_opera_csv",
+      "qprf_output_dir",
+      "qprf_endpoints",
+      "qprf_internet_mode",
+      "qprf_row_start",
+      "qprf_row_end",
+      "qprf_report_layout"
+    ],
+    "new_native_factories": [
+      "org.knime.js.base.node.quickform.input.string.StringInputQuickFormNodeFactory"
+    ],
+    "native_KNIME_executed": false,
+    "changed_files": [
+      "Choose OPERA file and options (#3)/Read optional cache control choices (#12)/settings.xml",
+      "Choose OPERA file and options (#3)/Advanced online - cache policy (#13)/settings.xml",
+      "Choose OPERA file and options (#3)/Advanced online - cache maximum age (days) (#14)/settings.xml",
+      "Choose OPERA file and options (#3)/Convert cache maximum age to integer (#15)/settings.xml",
+      "Choose OPERA file and options (#3)/workflow.knime",
+      "Choose OPERA file and options (#3)/Component Output (#10)/settings.xml",
+      "data/cache_UI_options.csv",
+      "Choose OPERA file and options (#3)/Optional custom cache filename (#16)/settings.xml",
+      "Choose OPERA file and options (#3)/settings.xml",
+      "Choose OPERA file and options (#3)/component-metadata.xml"
+    ],
+    "String_Input_defaultValue_key_verified": false,
+    "new_string_field_native_import_verified": false,
+    "conditional_visibility_implemented": false,
+    "grouping": "Visible labels prefixed Advanced online; fields ignored in offline mode."
+  },
+  "GUI_contract_tests": {
+    "result": "PASS",
+    "scope": "Serialized GUI options, defaults, export and flow contracts only; no KNIME UI execution.",
+    "input_component_nodes": 16,
+    "input_component_connections": 20,
+    "acyclic": true,
+    "all_original_controls_and_resolution_nodes_unchanged": true,
+    "GUI_policy_age_path_exports_present": true,
+    "original_seven_exports_preserved": true,
+    "custom_path_optional_and_blank_by_default": true,
+    "age_export_integer_literals": true,
+    "age_presets": [
+      30,
+      0,
+      1,
+      7,
+      14,
+      60,
+      90,
+      180,
+      365
+    ],
+    "CLI_route_root_defaults_and_graph_connections_unchanged": true,
+    "online_cache_engine_files_identical": true,
+    "relative_options_file": "knime.workflow.data/cache_UI_options.csv",
+    "conditional_visibility": false,
+    "native_KNIME_executed": false,
+    "String_Input_defaultValue_string_verified": false,
+    "native_GUI_risk": "String Input factory identity is verified, but the minimal defaultValue.string saved key remains inferred. Native import/dialog validation is required."
+  },
+  "independent_UI_CLI_and_protected_stage_checks": {
+    "result": "PASS",
+    "protected_files_byte_identical": 577,
+    "root_graph_and_CLI_variables_identical_before_version_labels": true,
+    "original_GUI_controls_byte_identical": true,
+    "GUI_output_variable_names": [
+      "qprf_opera_csv",
+      "qprf_output_dir",
+      "qprf_endpoints",
+      "qprf_internet_mode",
+      "qprf_row_start",
+      "qprf_row_end",
+      "qprf_report_layout",
+      "online_cache_policy",
+      "online_cache_max_age_days",
+      "online_cache_file"
+    ],
+    "GUI_policy_age_combinations_checked": 27,
+    "invalid_GUI_age_choice_defaults_to_Integer30": true,
+    "options_reader_fixed_comma_and_forced_String": true,
+    "GUI_custom_path_default_blank_and_optional": true,
+    "custom_path_not_a_FileUpload": true,
+    "new_controls_all_connected_to_component_output": true,
+    "graph_files": 27,
+    "all_hierarchy_nodes": 578,
+    "connections": 713,
+    "native_KNIME_executed": false,
+    "String_Input_defaultValue_key_native_verified": false,
+    "native_GUI_and_pagination_validation_required": true
+  },
+  "pagination_patch": {
+    "result": "PASS",
+    "baseline": "4.4.0-dev.4",
+    "changed_files": [
+      "15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+      "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 1 (#369)/settings.xml",
+      "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 2 (#370)/settings.xml",
+      "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 3 (#371)/settings.xml",
+      "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 4 (#372)/settings.xml",
+      "14_Per_neighbor_relevance (#10014)/Interpret neighbor relevance 5 (#373)/settings.xml"
+    ],
+    "online_intro_characters": 227,
+    "prior_intro_characters": 225,
+    "intro_mode_expression": "if($$[\"qprf_internet_mode\"] = \"online\", \"<p>Observed and modeled entries are distinct. Rank is export order, not a similarity score; target matches are not independent evidence. PubChem: MW g/mol; TPSA Å²; XLogP unitless. Δ = neighbor reference - target reference.</p>\", \"<p>The compact evidence table separates experimental entries from modeled reference responses. Rank is the exported order, not a whole-molecule similarity score. A repeated target identifier is not independent validation.</p>\")",
+    "new_nodes": 0,
+    "new_views": 0,
+    "new_captures": 0,
+    "cache_or_calculations_changed": false,
+    "scope": "One online-conditional intro literal in6002 and online-only small heading/identity wrappers in369–373; no other logic changes.",
+    "native_KNIME_executed": false,
+    "native_pagination_verified": false
+  },
+  "pagination_tests": {
+    "result": "PASS",
+    "compiled_actual_neighbor_expressions": 10,
+    "neighbor_cases": 155,
+    "canonical_intro_table_fixtures": 56,
+    "offline_output_exact_for_all14models": true,
+    "online_heading_first_paragraph_only": true,
+    "online_values_provenance_text_unchanged_after_removing_wrapper": true,
+    "legend_before_neighbor_table": true,
+    "6002_all_other_entries_and_scripts_identical": true,
+    "native_KNIME_executed": false,
+    "native_pdf_pagination_verified": false,
+    "scope": "Actual serialized neighbor String Manipulation expressions compiled with Java reference helpers; actual changed6204-character native Expression reference-executed with table fixtures."
+  },
+  "Expression6002_read_only_review": {
+    "result": "PASS_READ_ONLY_REVIEW",
+    "conclusion": "No clear newly introduced cause was found for the longer Expression6002 duration. Preserve its calculation logic in the current GUI/pagination update and validate the timing in warm repeats before refactoring.",
+    "source_versions": [
+      "4.4.0-dev.3",
+      "4.4.0-dev.4"
+    ],
+    "source_files": {
+      "v440dev3": {
+        "path": "analysis/v440dev3/fixed/OPERA_QPRF_Reporter/15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+        "bytes": 304120,
+        "sha256": "9a466ad5e28288a9d148c28c393a67a1d1cf9b968acb1aa89f455df85d8171a2"
+      },
+      "v440dev4": {
+        "path": "analysis/v440dev4/fixed/OPERA_QPRF_Reporter/15_Assemble_canonical_report_content (#10015)/Shared canonical report content calculations 2 (#6002)/settings.xml",
+        "bytes": 304120,
+        "sha256": "e6c396ad3c461e4768a46841a99b34fe7b021bb9e0f1fae6427c3f55bd7547df"
+      }
+    },
+    "semantic_parity": {
+      "all_ordered_expressions_identical_after_version_label_normalization": true,
+      "expressions": 162,
+      "total_script_characters": 187171,
+      "only_changed_expression": [
+        {
+          "index": 4,
+          "output": "_qprf434_provenance_html"
+        }
+      ],
+      "change_description": "Reporter/scientific-content-library label literals in _qprf434_provenance_html only; equal string length."
+    },
+    "placement": {
+      "pipeline": [
+        "Normalize optional Property records (#4004)",
+        "Expression6002",
+        "Collect shared section-first model evidence GroupBy438",
+        "Expression6003",
+        "Metanode output"
+      ],
+      "outside_native_report_writer_loop": true,
+      "node_executions_each_supplied_run": 1,
+      "expected_input": "One row per detected source-row/model after joins. The supplied run has one chemical and five detected endpoint reports. Actual intermediate row counts are not exported by TimerInfo.",
+      "group_438_keys": [
+        "source_row",
+        "MoleculeID",
+        "report_group"
+      ]
+    },
+    "observed_timings_ms": {
+      "fresh_dev3": {
+        "6002": {
+          "Name": "Expression",
+          "Execution Time": "6735",
+          "Execution Time since last Reset": "6735",
+          "Execution Time since Start": "6735",
+          "Nr of Executions since last Reset": "1",
+          "Nr of Executions since Start": "1",
+          "Node Comment": "Shared canonical report content calculations 2"
+        },
+        "438": {
+          "Name": "GroupBy",
+          "Execution Time": "126",
+          "Execution Time since last Reset": "126",
+          "Execution Time since Start": "126",
+          "Nr of Executions since last Reset": "1",
+          "Nr of Executions since Start": "1",
+          "Node Comment": "Collect shared section-first model evidence"
+        },
+        "6003": {
+          "Name": "Expression",
+          "Execution Time": "122",
+          "Execution Time since last Reset": "122",
+          "Execution Time since Start": "122",
+          "Nr of Executions since last Reset": "1",
+          "Nr of Executions since Start": "1",
+          "Node Comment": "Shared canonical report content calculations 3"
+        }
+      },
+      "cached_dev4": {
+        "6002": {
+          "Name": "Expression",
+          "Execution Time": "11630",
+          "Execution Time since last Reset": "11630",
+          "Execution Time since Start": "11630",
+          "Nr of Executions since last Reset": "1",
+          "Nr of Executions since Start": "1",
+          "Node Comment": "Shared canonical report content calculations 2"
+        },
+        "438": {
+          "Name": "GroupBy",
+          "Execution Time": "276",
+          "Execution Time since last Reset": "276",
+          "Execution Time since Start": "276",
+          "Nr of Executions since last Reset": "1",
+          "Nr of Executions since Start": "1",
+          "Node Comment": "Collect shared section-first model evidence"
+        },
+        "6003": {
+          "Name": "Expression",
+          "Execution Time": "265",
+          "Execution Time since last Reset": "265",
+          "Execution Time since Start": "265",
+          "Nr of Executions since last Reset": "1",
+          "Nr of Executions since Start": "1",
+          "Node Comment": "Shared canonical report content calculations 3"
+        }
+      }
+    },
+    "static_complexity": {
+      "warning": "These are static source occurrences, not executed call counts. Branches can skip work; compilation/evaluation costs are not separated by the supplied timers.",
+      "function_occurrences": {
+        "strip": 79,
+        "missing_to_empty": 399,
+        "regex_replace": 170,
+        "regex_extract": 13,
+        "if": 698,
+        "xml_encode": 36,
+        "replace": 215,
+        "regex_match": 255,
+        "or": 87,
+        "parse_float": 11,
+        "not": 13,
+        "is_nan": 22,
+        "and": 91,
+        "abs": 244,
+        "lower_case": 10,
+        "floor": 136,
+        "string": 288,
+        "round": 220,
+        "pow": 110,
+        "log": 132,
+        "min": 2,
+        "max": 2,
+        "length": 2
+      },
+      "largest_expressions": [
+        {
+          "output": "_qprf4312_fig_discrepancy_context_html",
+          "script_characters": 18157,
+          "static_regex_calls": 40
+        },
+        {
+          "output": "_qprf4312_fig_response_context_html",
+          "script_characters": 15124,
+          "static_regex_calls": 32
+        },
+        {
+          "output": "_qprf438_s3_v15_common",
+          "script_characters": 9033,
+          "static_regex_calls": 28
+        },
+        {
+          "output": "_qprf4311_neighbor_synthesis_html",
+          "script_characters": 8160,
+          "static_regex_calls": 16
+        },
+        {
+          "output": "pdf_section_4",
+          "script_characters": 5932,
+          "static_regex_calls": 0
+        },
+        {
+          "output": "pdf_section_6",
+          "script_characters": 5856,
+          "static_regex_calls": 0
+        }
+      ]
+    },
+    "work_done": [
+      "Parse and qualify exported target exact/interval/bounded experimental values; compare to prediction/range.",
+      "Apply phase and exported CATMoS-call consistency wording.",
+      "Build domain/confidence/neighbor/endpoint narratives from already calculated fields.",
+      "Format figure-response/error summaries.",
+      "Merge and label HTML report sections; extract and clean canonical table fragments."
+    ],
+    "work_not_present": [
+      "No HTTP requests or cache file reads/writes in this node.",
+      "No runtime LLM, RDKit, descriptor, fingerprint or salt-matrix computation.",
+      "No newly added per-model/per-neighbor loop; the five-rank scalar logic is the same as dev.3."
+    ],
+    "potential_future_hotspots": [
+      {
+        "area": "Repeated numeric display formatting",
+        "evidence": "Two figure-context expressions contain 18,157 and 15,124 characters. Formatting branches repeat round/log/pow/regex operations.",
+        "possible_later_action": "Materialize reused display tokens for min/max/error values once and reference them; require exact output equivalence before adopting.",
+        "current_cause_established": false
+      },
+      {
+        "area": "Repeated full-HTML matching and extraction",
+        "evidence": "Canonical fragments commonly test for a table then extract its prefix/table/suffix with separate regex calls; some prefixes repeat the same extraction to test for empty content.",
+        "possible_later_action": "Stage extracted fragments once if a native profile identifies this work as dominant.",
+        "current_cause_established": false
+      },
+      {
+        "area": "Large multi-expression schema/compile workload",
+        "evidence": "162 sequential expressions and 187,171 script characters are serialized in one node.",
+        "possible_later_action": "If warm delay persists, profile independent logical chunks with existing native Expression nodes before selecting an optimization.",
+        "current_cause_established": false
+      }
+    ],
+    "already_guarded": {
+      "combined_report_common_paragraph_extraction": "Gated by _qprf438_is_combined, so those branches are not an obvious explanation for this separate-report comparison.",
+      "full_target_InChIKey_neighbor_extraction": "Gated by a full-InChIKey target identifier; the supplied target identifier is CAS58-08-2."
+    },
+    "recommendation": {
+      "change_6002_calculation_logic_now": false,
+      "next_measurement": "Reset and rerun the SAME imported workflow with the same input, model/row/group settings and reusable cache, without reimporting or restarting KNIME. Compare Expression6002 Execution Time since last Reset with execution count1. Preserve full exports for cumulative loop totals.",
+      "if_repeated": "Collect two or three warm runs and inspect for load/memory/compile messages. If the delay remains material, instrument logical chunks or reusable formatting/extraction tokens, then change only the measured hotspot.",
+      "timing_cautions": [
+        "No native KNIME profiling was performed by this audit.",
+        "A single fresh-versus-cached comparison cannot separate compilation/startup, machine load, GC or data-dependent costs.",
+        "The report GroupBy438 and downstream6003 also rose from126→276ms and122→265ms respectively, so node6002 is not the only slower item in this part of the pipeline.",
+        "Cache raw JSON is filtered before report assembly; this node does not newly process the cache payload column.",
+        "Parent/child durations overlap; report-loop cumulative counters need per-run deltas."
+      ]
+    },
+    "workflow_modified": false,
+    "native_KNIME_executed": false
+  },
+  "native_KNIME_executed": false,
+  "new_String_Input_saved_value_key_verified": false,
+  "native_GUI_verified": false,
+  "native_PDF_pagination_verified": false,
+  "current_timing_benchmark_performed": false,
+  "native_baseline_evidence": "MAINTAINER_VALIDATION_v4.4.0-dev.4.json",
+  "runtime_scripting_nodes": false,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

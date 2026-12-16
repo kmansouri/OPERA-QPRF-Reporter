@@ -1,0 +1,59 @@
+{
+  "reporter_version": "4.4.0-dev.3",
+  "kind": "User-supplied KNIME GUI outputs reviewed in this conversation; not assistant-run KNIME.",
+  "models": [
+    "BP",
+    "CATMoS",
+    "LogP",
+    "MP",
+    "VP"
+  ],
+  "input_rows": 1,
+  "mode": "online/separate, fresh retrieval",
+  "PDFs": 5,
+  "pages": 106,
+  "review_scope": "All106pages as rendered overviews, 14selectedpages at full resolution, full text/numeric/property/cache checks.",
+  "cache_rows": 34,
+  "unique_request_URLs": 34,
+  "unique_CIDs": 17,
+  "JSON_response_normalization_native_ms": 2,
+  "exact_pair_errors_checked": 21,
+  "neighbor_property_and_delta_packets_checked": 25,
+  "cache_reuse_verified": false,
+  "failure_recovery_verified": false,
+  "HTML_supplied": false,
+  "CLI_verified": false,
+  "files": [
+    {
+      "model": "LogP",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_LogP(20261123-182349).pdf",
+      "sha256": "581f03eef747e7d38d8589ef65245ffe6710d15d2dbe9c31dfb84c9b846ad3bf"
+    },
+    {
+      "model": "MP",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_MP(20261123-182349).pdf",
+      "sha256": "c519dd29e9595ed8fc2696c017c18eb81095634658051eb6747db8de8a18f9a5"
+    },
+    {
+      "model": "CATMoS",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_CATMoS(20261123-182349).pdf",
+      "sha256": "3a30cbb0507c0a46df795bcbc1df4f2852f37c2dfd49f1d8bddeda37db1d65a0"
+    },
+    {
+      "model": "VP",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_VP(20261123-182351).pdf",
+      "sha256": "fb8af29ae6a31a0f68bf11bd9e5b3340555add7533769464092f1690d4050444"
+    },
+    {
+      "model": "BP",
+      "file": "test_txt-smi_OPERA2.9Pred_with_SMILES_QPRF_row_1_BP(20261123-182350).pdf",
+      "sha256": "8c4ac6b69352f6219531873ecea379a9e779347c071659a6e9143ccfa403d830"
+    }
+  ],
+  "presentation_findings_corrected_by_current_candidate": [
+    "Clipped visible API URL text despite complete hyperlink targets",
+    "Overloaded neighbor overview status cells",
+    "Difference direction not explicitly defined"
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

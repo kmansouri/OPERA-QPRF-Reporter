@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<config xmlns="http://www.knime.org/2008/09/XMLConfig" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" key="settings.xml" xsi:schemaLocation="http://www.knime.org/2008/09/XMLConfig http://www.knime.org/XMLConfig_2008_09.xsd">
+    <entry key="node_file" type="xstring" value="settings.xml" />
+    <config key="flow_stack" />
+    <config key="internal_node_subsettings">
+        <entry key="memory_policy" type="xstring" value="CacheSmallInMemory" />
+    </config>
+    <config key="model">
+        <entry key="duplicateHandling" type="xstring" value="AppendSuffix" />
+        <entry key="compositionMode" type="xstring" value="MatchAll" />
+        <entry key="joinMode" type="xstring" value="LeftOuterJoin" />
+        <entry key="suffix" type="xstring" value="_diag" />
+        <entry key="rowKeySeparator" type="xstring" value="_" />
+        <entry key="version" type="xstring" value="version_3" />
+        <entry key="leftIncludeAll" type="xboolean" value="true" />
+        <entry key="rightIncludeAll" type="xboolean" value="false" />
+        <entry key="rmLeftJoinCols" type="xboolean" value="false" />
+        <entry key="rmRightJoinCols" type="xboolean" value="true" />
+        <entry key="enableHiLite" type="xboolean" value="false" />
+        <entry key="maxOpenFiles" type="xint" value="200" />
+        <config key="leftTableJoinPredicate">
+            <entry key="array-size" type="xint" value="1" />
+            <entry key="0" type="xstring" value="_qprf4315_diag_uid" />
+        </config>
+        <config key="rightTableJoinPredicate">
+            <entry key="array-size" type="xint" value="1" />
+            <entry key="0" type="xstring" value="_qprf4315_diag_uid" />
+        </config>
+        <config key="leftIncludeCols">
+            <entry key="array-size" type="xint" value="0" />
+        </config>
+        <config key="rightIncludeCols">
+            <entry key="array-size" type="xint" value="99" />
+            <entry key="0" type="xstring" value="_qprf434_nn_target_id" />
+            <entry key="1" type="xstring" value="_qprf434_nn_target_smiles" />
+            <entry key="2" type="xstring" value="_qprf4310_nn_dtxsid_1" />
+            <entry key="3" type="xstring" value="_qprf434_nn_id_1" />
+            <entry key="4" type="xstring" value="_qprf434_nn_smiles_1" />
+            <entry key="5" type="xstring" value="_qprf434_nn_observed_1" />
+            <entry key="6" type="xstring" value="_qprf434_nn_predicted_1" />
+            <entry key="7" type="xstring" value="_qprf434_nn_active_1" />
+            <entry key="8" type="xstring" value="_qprf434_nn_key_1" />
+            <entry key="9" type="xstring" value="_qprf434_nn_target_1" />
+            <entry key="10" type="xstring" value="_qprf434_nn_repeat_key_1" />
+            <entry key="11" type="xstring" value="_qprf434_nn_repeat_record_1" />
+            <entry key="12" type="xstring" value="_qprf434_nn_pair_1" />
+            <entry key="13" type="xstring" value="_qprf434_nn_delta_1" />
+            <entry key="14" type="xstring" value="_qprf434_nn_eligible_1" />
+            <entry key="15" type="xstring" value="_qprf434_nn_keep_1" />
+            <entry key="16" type="xstring" value="_qprf434_nn_constraint_1" />
+            <entry key="17" type="xstring" value="_qprf4310_nn_dtxsid_2" />
+            <entry key="18" type="xstring" value="_qprf434_nn_id_2" />
+            <entry key="19" type="xstring" value="_qprf434_nn_smiles_2" />
+            <entry key="20" type="xstring" value="_qprf434_nn_observed_2" />
+            <entry key="21" type="xstring" value="_qprf434_nn_predicted_2" />
+            <entry key="22" type="xstring" value="_qprf434_nn_active_2" />
+            <entry key="23" type="xstring" value="_qprf434_nn_key_2" />
+            <entry key="24" type="xstring" value="_qprf434_nn_target_2" />
+            <entry key="25" type="xstring" value="_qprf434_nn_repeat_key_2" />
+            <entry key="26" type="xstring" value="_qprf434_nn_repeat_record_2" />
+            <entry key="27" type="xstring" value="_qprf434_nn_pair_2" />
+            <entry key="28" type="xstring" value="_qprf434_nn_delta_2" />
+            <entry key="29" type="xstring" value="_qprf434_nn_eligible_2" />
+            <entry key="30" type="xstring" value="_qprf434_nn_keep_2" />
+            <entry key="31" type="xstring" value="_qprf434_nn_constraint_2" />
+            <entry key="32" type="xstring" value="_qprf4310_nn_dtxsid_3" />
+            <entry key="33" type="xstring" value="_qprf434_nn_id_3" />
+            <entry key="34" type="xstring" value="_qprf434_nn_smiles_3" />
+            <entry key="35" type="xstring" value="_qprf434_nn_observed_3" />
+            <entry key="36" type="xstring" value="_qprf434_nn_predicted_3" />
+            <entry key="37" type="xstring" value="_qprf434_nn_active_3" />
+            <entry key="38" type="xstring" value="_qprf434_nn_key_3" />
+            <entry key="39" type="xstring" value="_qprf434_nn_target_3" />
+            <entry key="40" type="xstring" value="_qprf434_nn_repeat_key_3" />
+            <entry key="41" type="xstring" value="_qprf434_nn_repeat_record_3" />
+            <entry key="42" type="xstring" value="_qprf434_nn_pair_3" />
+            <entry key="43" type="xstring" value="_qprf434_nn_delta_3" />
+            <entry key="44" type="xstring" value="_qprf434_nn_eligible_3" />
+            <entry key="45" type="xstring" value="_qprf434_nn_keep_3" />
+            <entry key="46" type="xstring" value="_qprf434_nn_constraint_3" />
+            <entry key="47" type="xstring" value="_qprf4310_nn_dtxsid_4" />
+            <entry key="48" type="xstring" value="_qprf434_nn_id_4" />
+            <entry key="49" type="xstring" value="_qprf434_nn_smiles_4" />
+            <entry key="50" type="xstring" value="_qprf434_nn_observed_4" />
+            <entry key="51" type="xstring" value="_qprf434_nn_predicted_4" />
+            <entry key="52" type="xstring" value="_qprf434_nn_active_4" />
+            <entry key="53" type="xstring" value="_qprf434_nn_key_4" />
+            <entry key="54" type="xstring" value="_qprf434_nn_target_4" />
+            <entry key="55" type="xstring" value="_qprf434_nn_repeat_key_4" />
+            <entry key="56" type="xstring" value="_qprf434_nn_repeat_record_4" />
+            <entry key="57" type="xstring" value="_qprf434_nn_pair_4" />
+            <entry key="58" type="xstring" value="_qprf434_nn_delta_4" />
+            <entry key="59" type="xstring" value="_qprf434_nn_eligible_4" />
+            <entry key="60" type="xstring" value="_qprf434_nn_keep_4" />
+            <entry key="61" type="xstring" value="_qprf434_nn_constraint_4" />
+            <entry key="62" type="xstring" value="_qprf4310_nn_dtxsid_5" />
+            <entry key="63" type="xstring" value="_qprf434_nn_id_5" />
+            <entry key="64" type="xstring" value="_qprf434_nn_smiles_5" />
+            <entry key="65" type="xstring" value="_qprf434_nn_observed_5" />
+            <entry key="66" type="xstring" value="_qprf434_nn_predicted_5" />
+            <entry key="67" type="xstring" value="_qprf434_nn_active_5" />
+            <entry key="68" type="xstring" value="_qprf434_nn_key_5" />
+            <entry key="69" type="xstring" value="_qprf434_nn_target_5" />
+            <entry key="70" type="xstring" value="_qprf434_nn_repeat_key_5" />
+            <entry key="71" type="xstring" value="_qprf434_nn_repeat_record_5" />
+            <entry key="72" type="xstring" value="_qprf434_nn_pair_5" />
+            <entry key="73" type="xstring" value="_qprf434_nn_delta_5" />
+            <entry key="74" type="xstring" value="_qprf434_nn_eligible_5" />
+            <entry key="75" type="xstring" value="_qprf434_nn_keep_5" />
+            <entry key="76" type="xstring" value="_qprf434_nn_constraint_5" />
+            <entry key="77" type="xstring" value="_qprf434_nn_records" />
+            <entry key="78" type="xstring" value="_qprf434_nn_identified" />
+            <entry key="79" type="xstring" value="_qprf434_nn_unique" />
+            <entry key="80" type="xstring" value="_qprf434_nn_target_matches" />
+            <entry key="81" type="xstring" value="_qprf434_nn_repeat_records" />
+            <entry key="82" type="xstring" value="_qprf434_nn_exact_pairs" />
+            <entry key="83" type="xstring" value="_qprf434_nn_constraints" />
+            <entry key="84" type="xstring" value="_qprf434_nn_missing_experiments" />
+            <entry key="85" type="xstring" value="_qprf434_nn_sensitivity_n" />
+            <entry key="86" type="xstring" value="_qprf434_nn_unknown_identity" />
+            <entry key="87" type="xstring" value="_qprf434_nn_min_delta" />
+            <entry key="88" type="xstring" value="_qprf434_nn_max_delta" />
+            <entry key="89" type="xstring" value="_qprf434_nn_sensitivity_bias" />
+            <entry key="90" type="xstring" value="_qprf434_nn_sensitivity_mae" />
+            <entry key="91" type="xstring" value="_qprf434_nn_sensitivity_scale" />
+            <entry key="92" type="xstring" value="_qprf434_nn_sensitivity_rmse" />
+            <entry key="93" type="xstring" value="_qprf434_nn_class_matches" />
+            <entry key="94" type="xstring" value="_qprf434_nn_sensitivity_class_matches" />
+            <entry key="95" type="xstring" value="_qprf434_nn_target_response_differences" />
+            <entry key="96" type="xstring" value="_qprf434_nn_unit" />
+            <entry key="97" type="xstring" value="qprf434_neighbor_summary_html" />
+            <entry key="98" type="xstring" value="qprf434_neighbor_quality_html" />
+        </config>
+    </config>
+    <config key="variables" />
+    <entry key="customDescription" type="xstring" value="Reattach diagnostics to unchanged source row" />
+    <entry key="state" type="xstring" value="CONFIGURED" />
+    <entry key="factory" type="xstring" value="org.knime.base.node.preproc.joiner.Joiner2NodeFactory" />
+    <entry key="node-name" type="xstring" value="Joiner" />
+    <entry key="node-bundle-name" type="xstring" isnull="true" value="" />
+    <entry key="node-bundle-symbolic-name" type="xstring" value="org.knime.base" />
+    <entry key="node-bundle-vendor" type="xstring" isnull="true" value="" />
+    <entry key="node-bundle-version" type="xstring" value="" />
+    <entry key="node-feature-name" type="xstring" isnull="true" value="" />
+    <entry key="node-feature-symbolic-name" type="xstring" isnull="true" value="" />
+    <entry key="node-feature-vendor" type="xstring" isnull="true" value="" />
+    <entry key="node-feature-version" type="xstring" value="" />
+    <config key="factory_settings" />
+    <entry key="isInactive" type="xboolean" value="false" />
+    <config key="ports">
+        <config key="port_1">
+            <entry key="index" type="xint" value="1" />
+            <entry key="port_dir_location" type="xstring" isnull="true" value="" />
+        </config>
+    </config>
+    <config key="filestores">
+        <entry key="file_store_location" type="xstring" isnull="true" value="" />
+        <entry key="file_store_id" type="xstring" isnull="true" value="" />
+    </config>
+    <config key="nodeAnnotation">
+        <entry key="text" type="xstring" value="Reattach diagnostics to unchanged source row" />
+        <entry key="contentType" type="xstring" value="text/plain" />
+        <entry key="bgcolor" type="xint" value="16777215" />
+        <entry key="x-coordinate" type="xint" value="3240" />
+        <entry key="y-coordinate" type="xint" value="350" />
+        <entry key="width" type="xint" value="245" />
+        <entry key="height" type="xint" value="100" />
+        <entry key="alignment" type="xstring" value="CENTER" />
+        <entry key="borderSize" type="xint" value="0" />
+        <entry key="borderColor" type="xint" value="16777215" />
+        <entry key="defFontSize" type="xint" value="9" />
+        <entry key="annotation-version" type="xint" value="20230412" />
+        <config key="styles" />
+    </config>
+    <entry key="hasContent" type="xboolean" value="false" />
+</config>

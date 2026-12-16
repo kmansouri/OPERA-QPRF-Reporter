@@ -1,0 +1,194 @@
+{
+  "result": "PASS_SERIALIZED_ROUTING_AND_REFERENCE_CHECKS",
+  "version": "4.4.1",
+  "based_on": "4.4.0",
+  "targeted_tests": {
+    "result": "PASS_SERIALIZED_EFFECTIVE_CACHE_CONTRACT",
+    "route_fixtures": 42,
+    "cache_decision_fixtures": 168,
+    "actual_Java_expressions_compiled": 7,
+    "previous_scientific_fixtures_reused_by_byte_identity": 309,
+    "previous_canonical_fixtures_reused_by_byte_identity": 56,
+    "scientific_nodes_byte_identical_to_v4400": [
+      6001,
+      362,
+      6002
+    ],
+    "report379_only_effective_policy_operand_changed": true,
+    "GUI_refresh_over_conflicting_public_reuse_proven_in_reference_contract": true,
+    "public_roots_not_mutated_by_GUI_or_CLI_aliases": true,
+    "GUI_parameter_IDs_labels_defaults_and_layout_unchanged": true,
+    "graphs": 27,
+    "native_nodes": 556,
+    "connections": 717,
+    "unchanged_other_graphs": 26,
+    "only_public_operand_uses_are_three_CLI_aliases_and_GUI_file_fallback": true,
+    "native_KNIME_or_GUI_executed": false,
+    "live_HTTP_requests": 0,
+    "native_Windows_path_semantics_tested": false,
+    "scope": "Authoring/reference validation of effective cache-variable isolation.\n\nSerialized GUI producers, Rule Engine Variable rules, output whitelist and CLI\naliases are reference-evaluated. Actual Java normalizers/report379 are compiled;\nactual native cache-decision Expression18 is reference-evaluated. This is not a\nnative KNIME GUI, flow-stack, HTTP, cache-I/O or PDF-rendering execution."
+  },
+  "independent_routing_review": {
+    "result": "PASS_STATIC_INDEPENDENT_REVIEW",
+    "blocking_findings": [],
+    "baseline": "<build-workspace>/analysis/v4400/fixed/OPERA_QPRF_Reporter",
+    "fixed": "<build-workspace>/analysis/v441/fixed/OPERA_QPRF_Reporter",
+    "added_files": [
+      "CLI cache filename (#21)/settings.xml",
+      "CLI cache maximum age (#20)/settings.xml",
+      "CLI cache policy (#19)/settings.xml"
+    ],
+    "changed_files": [
+      "04_Optional_online_query_context (#10004)/Online query lookup (#7101)/Cached HTTP retrieval (#71)/Decide cached reuse or live retrieval (#18)/settings.xml",
+      "04_Optional_online_query_context (#10004)/Online query lookup (#7101)/Cached HTTP retrieval (#71)/Normalize cache policy (#3)/settings.xml",
+      "04_Optional_online_query_context (#10004)/Online query lookup (#7101)/Cached HTTP retrieval (#71)/Resolve persistent cache filename (#4)/settings.xml",
+      "04_Optional_online_query_context (#10004)/Online query lookup (#7101)/Persist accepted cache (#7200)/Normalize cache policy (#3)/settings.xml",
+      "04_Optional_online_query_context (#10004)/Online query lookup (#7101)/Persist accepted cache (#7200)/Resolve persistent cache filename (#4)/settings.xml",
+      "15_Assemble_canonical_report_content (#10015)/PDF section 1 content (#379)/settings.xml",
+      "Choose OPERA file and options (#3)/Advanced online - cache policy (#13)/settings.xml",
+      "Choose OPERA file and options (#3)/Component Output (#10)/settings.xml",
+      "Choose OPERA file and options (#3)/Convert cache maximum age to integer (#15)/settings.xml",
+      "Choose OPERA file and options (#3)/Resolve optional cache filename (#17)/settings.xml",
+      "workflow.knime"
+    ],
+    "removed_files": [],
+    "baseline_counts": {
+      "graphs": 27,
+      "nodes_by_type": {
+        "NativeNode": 553,
+        "SubNode": 7,
+        "MetaNode": 19
+      },
+      "connections": 714
+    },
+    "fixed_counts": {
+      "graphs": 27,
+      "nodes_by_type": {
+        "NativeNode": 556,
+        "SubNode": 7,
+        "MetaNode": 19
+      },
+      "connections": 717
+    },
+    "removed_root_edges": [
+      [
+        10,
+        1,
+        11,
+        1
+      ]
+    ],
+    "added_root_edges": [
+      [
+        10,
+        1,
+        19,
+        1
+      ],
+      [
+        19,
+        1,
+        20,
+        1
+      ],
+      [
+        20,
+        1,
+        21,
+        1
+      ],
+      [
+        21,
+        1,
+        11,
+        1
+      ]
+    ],
+    "unchanged_root_GUI_edge": [
+      3,
+      1,
+      11,
+      2
+    ],
+    "root_public_variables_unchanged": true,
+    "aliases_not_root_variables": true,
+    "existing_root_nodes_unchanged": true,
+    "GUI_labels_defaults_parameter_IDs_layout_unchanged": true,
+    "GUI_file_blank_root_fallback_unchanged": true,
+    "all_six_consumer_expressions_equivalent_after_operand_rename": true,
+    "public_cache_runtime_references": [
+      {
+        "file": "CLI cache policy (#19)/settings.xml",
+        "path": "/model/rules/0",
+        "text": "TRUE => $${Sonline_cache_policy}$$"
+      },
+      {
+        "file": "CLI cache filename (#21)/settings.xml",
+        "path": "/model/rules/0",
+        "text": "TRUE => $${Sonline_cache_file}$$"
+      },
+      {
+        "file": "CLI cache maximum age (#20)/settings.xml",
+        "path": "/model/rules/0",
+        "text": "TRUE => $${Ionline_cache_max_age_days}$$"
+      },
+      {
+        "file": "Choose OPERA file and options (#3)/Resolve optional cache filename (#17)/settings.xml",
+        "path": "/model/rules/0",
+        "text": "$${Sgui_cache_file}$$ = \"\" => $${Sonline_cache_file}$$"
+      }
+    ],
+    "native_31_expression_scientific_node_byte_identical": "13_Chemical_and_response_rationale (#10013)/Shared chemical and response rationale calculations 1 (#6001)/settings.xml",
+    "native_KNIME_execution": false,
+    "limitation": "The patch is structurally and semantically consistent. This review does not prove the exact KNIME scope overwrite mechanism or execute a GUI Refresh run."
+  },
+  "second_independent_review": {
+    "result": "PASS_READ_ONLY_TARGETED_ROUTING_REVIEW",
+    "CLI_alias_templates_and_ports_match": true,
+    "CLI_alias_types": [
+      "String",
+      "Integer",
+      "String"
+    ],
+    "both_routes_produce": [
+      "qprf_online_cache_policy",
+      "qprf_online_cache_max_age_days",
+      "qprf_online_cache_file"
+    ],
+    "root_public_defaults_unchanged": true,
+    "effective_names_not_declared_at_root": true,
+    "GUI_age_integer_rules_preserved": true,
+    "GUI_blank_file_public_root_fallback_preserved": true,
+    "all_six_runtime_consumer_files_use_effective_names": true,
+    "offline_route_configuration_contract_available": true,
+    "namespace_collision_structurally_removed": true,
+    "exact_previous_runtime_overwrite_mechanism_proven": false,
+    "native_KNIME_execution": false,
+    "GUI_Refresh_runtime_fix_verified": false,
+    "issues": []
+  },
+  "graphs": 27,
+  "native_community_nodes": 556,
+  "connections": 717,
+  "unchanged_QMRFs": 14,
+  "public_CLI_arguments_root_defaults_and_GUI_parameter_IDs_unchanged": true,
+  "effective_cache_variables_distinct_from_root_defaults": {
+    "online_cache_policy": "qprf_online_cache_policy",
+    "online_cache_max_age_days": "qprf_online_cache_max_age_days",
+    "online_cache_file": "qprf_online_cache_file"
+  },
+  "cache_algorithm_unchanged_after_operand_renames": true,
+  "scientific_content_and_structure_calculations_unchanged": true,
+  "added_nodes": "Three native Rule Engine Variable aliases on the CLI branch only.",
+  "additional_GUI_HTTP_molecular_or_rendering_work": 0,
+  "native_execution_for_current_build": false,
+  "native_Refresh_fix_confirmed": false,
+  "exact_previous_overwrite_mechanism_traced": false,
+  "native_baseline_review": "MAINTAINER_VALIDATION_v4.4.0.json",
+  "remaining_limits": [
+    "The routing correction is structurally and reference tested, but this build has not been executed in KNIME here.",
+    "A new GUI Refresh run must confirm resolved policy refresh and live retrieval provenance (or an explicit failed lookup).",
+    "No new PDF pagination, timing, full cache matrix or command-line rendering acceptance is claimed for v4.4.1."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

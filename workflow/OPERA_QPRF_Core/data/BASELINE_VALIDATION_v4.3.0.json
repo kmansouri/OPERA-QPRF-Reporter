@@ -1,0 +1,15 @@
+{
+  "package_version": "4.3.0",
+  "baseline_version": "4.2.1",
+  "baseline_validation": "BASELINE_VALIDATION_v4.2.1.json",
+  "figure_expression_engine": "Actual supplied KNIME 5.4 Expression evaluator",
+  "figure_input_cases": 40,
+  "figure_edge_cases": 18,
+  "figure_tests": "STRUCTURE_FIGURE_EXPRESSION_TESTS.json",
+  "svg_settings_source": "User-supplied org.knime.ext.svg_5.4.0.v202408221003.jar",
+  "rdkit_parser_settings_source": "User-supplied QSAR-ready export; SPLIT_ROWS mode",
+  "archive_checks": "Genuine KNIME XML loader, native-node/settings inventory, keyed-join/cardinality reference checks, report-component/loop port inspection",
+  "full_knime_gui_batch_rdkit_cef_pdf_execution": false,
+  "limitation": "Full KNIME platform, Linux RDKit backend and CEF were unavailable in the development environment. Test this exact archive in KNIME5.4 before production use.",
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

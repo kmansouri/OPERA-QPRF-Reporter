@@ -1,0 +1,12 @@
+﻿flag_id,pattern,notice
+censored,(?i)(?:[<>≤≥]|\b(?:less than|greater than|at least|at most|up to|below detection|detection limit)\b),Censored or qualified value: preserve the comparator; do not use it as an exact value.
+decomposition,(?i)\b(?:decompos\w*|dec\.|sublim\w*|soften\w*)\b,Thermal/decomposition qualification present; do not treat it automatically as the modeled equilibrium transition.
+temperature,(?i)(?:°\s*[CFK]|\b(?:celsius|fahrenheit|kelvin|temperature)\b|\b[0-9]+(?:\.[0-9]+)?\s*K\b),Temperature information present: retain it; this workflow does not verify matching conditions or extrapolate.
+pressure,(?i)\b(?:mm\s*Hg|mmHg|kPa|Pa|atm|torr|pressure)\b,Pressure or pressure units present: preserve the quantity/conditions; normal boiling pressure is not assumed.
+ph,(?i)\bpH\s*(?:[=<>≤≥:]|[0-9]),pH information present: retain it; neutral/ionized fractions are not inferred.
+species,(?i)\b(?:rat|rats|mouse|mice|human|humans|fish|trout|carp|guppy|guppies|rabbit|rabbits|species|organism)\b,Organism information present: do not transfer conclusions across species without review.
+route,(?i)\b(?:oral|orally|intravenous|inhalation|dermal|intraperitoneal|subcutaneous|route)\b,Exposure-route information present: preserve it; it does not automatically match the modeled endpoint.
+matrix_test,(?i)\b(?:aerobic|anaerobic|sludge|inoculum|sediment|soil|BOD|COD|OECD|MITI|flow[ -]through|steady[ -]state|lipid|kinetic)\b,"Matrix, test or endpoint-basis information present: do not combine distinct study types as equivalent observations."
+log_scale,(?i)\b(?:log10|log\s*(?:Kow|Koc|Koa|BCF|P|D)|logarithm\w*)\b,Logarithmic notation present: preserve the exact definition; no automatic raw/log or reciprocal conversion is made.
+solvent,(?i)\b(?:water|aqueous|ethanol|methanol|acetone|DMSO|dimethyl sulfoxide|chloroform|solvent)\b,Solvent information present: the Solubility heading alone does not establish water solubility.
+negative_or_absent,(?i)\b(?:no (?:experimental |measured )?data|not available|unavailable|not determined|not detected|no evidence)\b,"An absence statement is a source claim about its scope; it does not establish universal absence of the property, process or evidence."

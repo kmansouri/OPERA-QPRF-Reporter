@@ -1,0 +1,221 @@
+{
+  "schema": "QPRF_structured_observations_v1",
+  "component_id": 14530,
+  "legacy_columns_unchanged": true,
+  "additional_fields": [
+    "obs_provider",
+    "obs_endpoint",
+    "obs_value_raw",
+    "obs_unit_raw",
+    "obs_value_shape",
+    "obs_basis_status",
+    "obs_condition_temperature_mention_raw",
+    "obs_condition_pressure_mention_raw",
+    "obs_condition_ph_mention_raw",
+    "obs_condition_method_mention_raw",
+    "obs_condition_species_mention_raw",
+    "obs_condition_route_mention_raw",
+    "obs_condition_medium_mention_raw",
+    "obs_lineage_status",
+    "obs_doi",
+    "obs_pmid",
+    "obs_identifier_status",
+    "obs_study_key",
+    "obs_training_overlap",
+    "obs_independence",
+    "obs_condition_correspondence",
+    "obs_shared_publication_record_count",
+    "obs_shared_publication_status",
+    "obs_provider_value_raw",
+    "obs_provider_unit_raw",
+    "obs_value_representation"
+  ],
+  "field_count": 26,
+  "field_types": {
+    "obs_provider": "String",
+    "obs_endpoint": "String",
+    "obs_value_raw": "String",
+    "obs_unit_raw": "String",
+    "obs_value_shape": "String",
+    "obs_basis_status": "String",
+    "obs_condition_temperature_mention_raw": "String",
+    "obs_condition_pressure_mention_raw": "String",
+    "obs_condition_ph_mention_raw": "String",
+    "obs_condition_method_mention_raw": "String",
+    "obs_condition_species_mention_raw": "String",
+    "obs_condition_route_mention_raw": "String",
+    "obs_condition_medium_mention_raw": "String",
+    "obs_lineage_status": "String",
+    "obs_doi": "String",
+    "obs_pmid": "String",
+    "obs_identifier_status": "String",
+    "obs_study_key": "String",
+    "obs_training_overlap": "String",
+    "obs_independence": "String",
+    "obs_condition_correspondence": "String",
+    "obs_shared_publication_record_count": "String",
+    "obs_shared_publication_status": "String",
+    "obs_provider_value_raw": "String",
+    "obs_provider_unit_raw": "String",
+    "obs_value_representation": "String"
+  },
+  "definitions": {
+    "obs_provider": {
+      "values": [
+        "pubchem_pug_view",
+        "epa_ctx"
+      ],
+      "meaning": "EPA only when legacy pc_evidence_reference_number begins CTX-; otherwise PubChem lane."
+    },
+    "obs_endpoint": {
+      "values": [
+        "MP",
+        "BP",
+        "VP",
+        "WS",
+        "LogP",
+        "HL",
+        "LD50",
+        "context_or_unmapped"
+      ],
+      "meaning": "Exact recognized source heading only; LD50 does not itself establish species or route."
+    },
+    "obs_value_raw": {
+      "meaning": "Preferred original source text, preserving source notation/ranges/censoring; otherwise explicit provider numeric token(s), then source text fallback. See obs_value_representation. Never pair an API-normalized unit with original source text by assumption. For source_text_collection_json, the field is an unmodified serialized array of the original StringWithMarkup String values, not a selected or inferred point."
+    },
+    "obs_unit_raw": {
+      "meaning": "Unit for obs_value_raw only when value_representation is provider_numeric_value; blank for unparsed original/source text. The supplied provider unit is retained independently in obs_provider_unit_raw."
+    },
+    "obs_value_shape": {
+      "values": [
+        "json_number_single",
+        "json_number_list",
+        "text_only",
+        "unavailable"
+      ],
+      "meaning": "Shape of an explicit Number field when present, otherwise text/unavailable; does not assert obs_value_raw is a bare numeric value."
+    },
+    "obs_basis_status": {
+      "values": [
+        "observation_wording_unverified",
+        "estimated_or_computed",
+        "mixed_wording",
+        "unclear"
+      ],
+      "meaning": "Compiled runtime source-wording cues, never verified measurement or study appraisal."
+    },
+    "obs_condition_temperature_mention_raw": {
+      "meaning": "Exact source snippet mentioning temperature; empty if absent. Association with a particular value is unverified."
+    },
+    "obs_condition_pressure_mention_raw": {
+      "meaning": "Exact source snippet mentioning pressure; empty if absent. Association with a particular value is unverified."
+    },
+    "obs_condition_ph_mention_raw": {
+      "meaning": "Exact source snippet mentioning ph; empty if absent. Association with a particular value is unverified."
+    },
+    "obs_condition_method_mention_raw": {
+      "meaning": "Exact source snippet mentioning method; empty if absent. Association with a particular value is unverified."
+    },
+    "obs_condition_species_mention_raw": {
+      "meaning": "Exact source snippet mentioning species; empty if absent. Association with a particular value is unverified."
+    },
+    "obs_condition_route_mention_raw": {
+      "meaning": "Exact source snippet mentioning route; empty if absent. Association with a particular value is unverified."
+    },
+    "obs_condition_medium_mention_raw": {
+      "meaning": "Exact source snippet mentioning medium; empty if absent. Association with a particular value is unverified."
+    },
+    "obs_lineage_status": {
+      "values": [
+        "opera_explicit",
+        "other_model_explicit",
+        "opera_linked_possible_training_overlap",
+        "opera_mentioned_review",
+        "model_linked_review_required",
+        "estimated_origin_unverified",
+        "unclear"
+      ],
+      "meaning": "opera_explicit requires explicit model-derived evidence cues; an OPERA provider/reference mention alone is opera_linked_possible_training_overlap and may supply experimental training/reference data. Never infer predicted from OPERA name alone. Generic non-OPERA model/QSAR references or prediction-paper titles without a derived-value cue are model_linked_review_required, not predicted values. Generic estimation/extrapolation/calculation alone is estimated_origin_unverified. Explicit model-derived lineage requires a positive value-level QSAR/QSPR/model-derived or named-model prediction cue; provider names and citation titles alone cannot establish model origin."
+    },
+    "obs_doi": {
+      "meaning": "Single explicit DOI candidate, using all structured DOI anchors when supplied. Matching citation punctuation may be an alias of one anchor; different anchors remain ambiguous. Only recognized DOI/publisher URL query routing is removed. Raw source cells remain unchanged; identifier existence is not verified."
+    },
+    "obs_pmid": {
+      "meaning": "Single explicit PMID candidate, using all structured PMID anchors when supplied. Conflicting explicit identifiers remain ambiguous. Raw source cells remain unchanged; identifier existence is not verified."
+    },
+    "obs_identifier_status": {
+      "values": [
+        "single_explicit_doi",
+        "single_explicit_pmid",
+        "single_explicit_doi_and_pmid",
+        "multiple_or_ambiguous",
+        "none"
+      ],
+      "meaning": "Explicit source-work identifiers; no inference from PubChem local reference numbers or provider IDs."
+    },
+    "obs_study_key": {
+      "meaning": "doi:<candidate> or pmid:<candidate> only if explicit and unambiguous; DOI preferred if both single. Empty otherwise. A cited work can contain multiple experiments."
+    },
+    "obs_training_overlap": {
+      "values": [
+        "unknown_no_version_matched_reference"
+      ],
+      "meaning": "No version-matched training/reference dataset supplied; no overlap check is claimed."
+    },
+    "obs_independence": {
+      "values": [
+        "ineligible_model_derived",
+        "not_established_opera_linked",
+        "not_established"
+      ],
+      "meaning": "Model-derived cues are ineligible for independent experimental validation. All remaining cases unestablished."
+    },
+    "obs_condition_correspondence": {
+      "values": [
+        "not_established",
+        "not_established_sublimation_reported",
+        "not_established_source_unit_unsupplied",
+        "not_established_sublimation_and_unit_unsupplied"
+      ],
+      "meaning": "No compatible-condition claim; preserves known sublimation and missing-unit flags."
+    },
+    "obs_shared_publication_record_count": {
+      "meaning": "String count of current evidence records for same accepted CID and explicit study key; empty when no usable identifier. Not an independent-study count."
+    },
+    "obs_shared_publication_status": {
+      "values": [
+        "shared_publication_records",
+        "one_record_in_current_evidence",
+        "identifier_unavailable"
+      ],
+      "meaning": "Native grouping and left join retain distinct observations; matching DOI/PMID does not discard a row."
+    },
+    "obs_provider_value_raw": {
+      "meaning": "Exact explicit Number or EPA propValue numeric source token(s), preserving scientific notation and zero; separate from original source text. Empty when unavailable. No conversion."
+    },
+    "obs_provider_unit_raw": {
+      "meaning": "Supplied Value.Unit or EPA propUnit for the provider numeric representation; does not assert this unit belongs to original source text."
+    },
+    "obs_value_representation": {
+      "values": [
+        "original_source_text",
+        "provider_numeric_value",
+        "source_text_only",
+        "source_text_collection_json"
+      ],
+      "meaning": "obs_value_raw uses original source text when explicitly supplied (EPA propValueOriginal preferred then propValueText; PubChem StringWithMarkup), otherwise explicit provider numeric representation or source text fallback. obs_unit_raw is blank for original/source text unless separately verified, and uses provider unit only for provider_numeric_value. Provider numeric value/unit remain separate fields. If the chosen legacy text cannot be identified with the first supplied source String (including first-blank/later-source-String cases), source_text_collection_json stores the exact serialized StringWithMarkup String values array in obs_value_raw. This collection is not asserted to be one exact observation; provider midpoint/value remains separate and all legacy rows stay unchanged."
+    }
+  },
+  "native_grouping_keys": [
+    "pc_evidence_cid",
+    "obs_study_key"
+  ],
+  "all_input_rows_retained": true,
+  "independent_experiment_count": false,
+  "source_text_cache_modified": false,
+  "column_order_contract": "Use the CSV header names. The native projection preserves incoming physical column order; additional_fields is a field inventory, not an output-order promise.",
+  "active_retrieval_providers": [
+    "pubchem_pug_view"
+  ],
+  "legacy_compatibility_note": "Dormant provider parsing remains for schema compatibility; no EPA API acquisition, credential or toggle is configured."
+}

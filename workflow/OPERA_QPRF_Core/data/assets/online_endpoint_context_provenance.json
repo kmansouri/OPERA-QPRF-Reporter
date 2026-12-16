@@ -1,0 +1,150 @@
+{
+  "authoring_date": "2026-11-24",
+  "model_count": 14,
+  "sources": [
+    {
+      "id": "PC-PUG",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/docs/pug-rest",
+      "verified_date": "2026-11-24",
+      "retrieval_ref": "turn694667801search2",
+      "scope": "Exact property definitions; XLogP computational, TPSA topological, charge/count definitions. Open endpoint requiresJavaScript; searchable officialpageprovidedfullpropertytable."
+    },
+    {
+      "id": "PC-GLOSSARY",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/docs/glossary",
+      "verified_date": "2026-11-24",
+      "retrieval_ref": "turn694667801search4",
+      "scope": "Computed properties and standardized compound-record meaning. Official searchablepage; dynamicopenrequiresJavaScript."
+    },
+    {
+      "id": "OPERA2018",
+      "url": "https://link.springer.com/article/10.1186/s13321-018-0263-1",
+      "doi": "10.1186/s13321-018-0263-1",
+      "verified_date": "2026-11-24",
+      "retrieval_ref": "turn1599view0",
+      "scope": "General modeling/descriptor provenance and historical standardization only; individual chemical/process rationale is grounded in bundledQMRFs."
+    },
+    {
+      "id": "OPERA-REL296",
+      "url": "https://github.com/NIEHS/OPERA/releases/tag/v2.9.6",
+      "verified_date": "2026-11-24",
+      "retrieval_ref": "turn1598view3",
+      "scope": "Release2.9.5notes preservedunder2.9.6 explicitly document improved salt/counterion/solvent handling forCATMoS andLogP/MP/BP/VP/WS. Does not identify the executedversionofuserfile."
+    },
+    {
+      "id": "OECD305",
+      "url": "https://www.oecd.org/en/publications/test-no-305-bioaccumulation-in-fish-aqueous-and-dietary-exposure_9789264185296-en.html",
+      "doi": "10.1787/9789264185296-en",
+      "verified_date": "2026-11-24",
+      "retrieval_ref": "turn694667801search0",
+      "scope": "BCF aqueousuptake/depuration versusdietaryBMF; species/exposure/normalization context."
+    },
+    {
+      "id": "CATMOS2021",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8086800/",
+      "doi": "10.1289/EHP8495",
+      "verified_date": "2026-11-24",
+      "retrieval_ref": "turn694667801search6",
+      "scope": "Consensus acuteoralendpoints anddistinct LD50/categoricalcalls. Searchprovidedprimaryfulltext; subsequentdirectopenencounteredcaptcha."
+    }
+  ],
+  "bundled_qmrf_files_verified": [
+    {
+      "endpoint": "AOH",
+      "qmrf_filename": "AOH.pdf",
+      "qmrf_sha256": "fd09d4d4ac445fff61d334228ae6379d4931076131ba70d4562a4f77d9d74851",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "BCF",
+      "qmrf_filename": "BCF.pdf",
+      "qmrf_sha256": "216f07886481ed63ad19408bab116e35ad12123ac119a61be2efeacdf6986f9a",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "BioDeg",
+      "qmrf_filename": "BiodegHL.pdf",
+      "qmrf_sha256": "c0d43f062468e76d216a44b6053e02f97e5ac1b72cc9f79f1eb3a72b27ce7195",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "BP",
+      "qmrf_filename": "BP.pdf",
+      "qmrf_sha256": "a6f756993fde5efdf163f446fe21467dc81d6f58c17ced2af69e7b7e096e863b",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "HL",
+      "qmrf_filename": "HL.pdf",
+      "qmrf_sha256": "ec31b3530e37af2a1564a8c8c6d3a2c69d63094583e901a97acb690cb10598af",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "KM",
+      "qmrf_filename": "KM.pdf",
+      "qmrf_sha256": "5d8915b0b67fb3fcde078447b174478dbbe83ede827d1c4c1865cd13f277f9eb",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "KOA",
+      "qmrf_filename": "KOA.pdf",
+      "qmrf_sha256": "7f44d5d6801e06ab9df9879bf8a78ac8cf27902e258356ba9be1595fe0745641",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "Koc",
+      "qmrf_filename": "KOC.pdf",
+      "qmrf_sha256": "e8695328159edbcff364d39d887dd52ad17de83f13a176edd0e8c6983092589a",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "LogP",
+      "qmrf_filename": "LogP.pdf",
+      "qmrf_sha256": "073c5d1f4c9b22ed904ac94d87ecc63b45b82fdc5b76c405613bee56105a5e65",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "MP",
+      "qmrf_filename": "MP.pdf",
+      "qmrf_sha256": "78f79db9d0c7ef5e4f08c9d2e2328b718bac1e4983ca8f27a0cb3924161f6e81",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "ReadyBiodeg",
+      "qmrf_filename": "RBiodeg.pdf",
+      "qmrf_sha256": "b0a543c1ffbe7e9f113e5dffc20ddec59e8bcf6c5b11b1abd3a31a126ee00154",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "VP",
+      "qmrf_filename": "VP.pdf",
+      "qmrf_sha256": "96b83df86114d1c19349bc1ad0fa7a653b8d500453f9e92adf1864571f34f6aa",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "WS",
+      "qmrf_filename": "WS.pdf",
+      "qmrf_sha256": "7030dff51e5b43d200bb803cb27d86ea3dbf93a0541852e781145f274d574059",
+      "qmrf_sections": "4.3;8.1-8.3"
+    },
+    {
+      "endpoint": "CATMoS",
+      "qmrf_filename": "CATMoS.pdf",
+      "qmrf_sha256": "5a8d8bd5bc0d2defb8c05e05e964329254b0e54083f93401987438f3c15df689",
+      "qmrf_sections": "4.3;8.1-8.3"
+    }
+  ],
+  "source_scope": "PropertydefinitionsarePubChem;processinterpretationsgroundedinhistoricalbundledQMRFswithcautiousinference,notcurrentmodelvalidation.",
+  "no_numeric_thresholds_or_endpoint_recalculations": true,
+  "runtimeLLM": false,
+  "additional_runtimeHTTP": false,
+  "runtime_rule_fields": [
+    "online_endpoint_context",
+    "online_endpoint_limits",
+    "online_endpoint_sources_html"
+  ],
+  "runtime_asset": "assets/model_metadata.csv",
+  "curation_asset": "assets/mechanism_library.csv",
+  "model_context_used_at_runtime": true,
+  "new_endpoint_measurements_retrieved": false
+}

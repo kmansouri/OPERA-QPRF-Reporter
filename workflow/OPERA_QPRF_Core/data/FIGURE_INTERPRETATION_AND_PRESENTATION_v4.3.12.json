@@ -1,0 +1,32 @@
+{
+  "package_version": "4.3.12",
+  "baseline": "4.3.11",
+  "changes": [
+    "Interpret the target/nearest-neighbor structure-response figure with actual available response positions, dominant discrepancies and opposing error signs.",
+    "Keep missing, censored, interval, classification and nonpositive CATMoS entries distinct from exact responses.",
+    "Clarify all exported exact-pair statistics versus retained-identity sensitivity statistics.",
+    "State CATMoS experimental-interval boundary crossings when supported by the actual exported bounds.",
+    "Consolidate repeated neighbor caveats and endpoint comparability guidance once per model.",
+    "Use the same canonical width-controlled domain evidence table in styled HTML and the existing native Text View.",
+    "Refine chart layout and heading cohesion without altering report capture order."
+  ],
+  "new_molecular_calculations": 0,
+  "new_network_requests": 0,
+  "new_readers": 0,
+  "new_joins": 0,
+  "new_loops": 0,
+  "new_report_captures": 0,
+  "compact_neighbor_diagnostic_expressions": 99,
+  "structure_depiction_cache_unchanged": true,
+  "runtime_salt_analysis": false,
+  "runtime_LLM": false,
+  "structural_interpretation_limit": "Depictions and supplied-representation correspondence provide visual context. No new structure canonicalization, descriptor, fingerprint or similarity calculation is performed; endpoint mechanisms are conditional and no signed molecular contribution is inferred.",
+  "known_layout_limits": [
+    "Native rendering/pagination for this exact build requires a user KNIME run.",
+    "Global PDF page numbering is not introduced: the existing report engine captures and concatenates multiple parts. No unsupported counter settings or fake page numbers are inserted.",
+    "Contents anchors remain in styled HTML; cross-component native PDF link preservation is not claimed."
+  ],
+  "native_KNIME_executed": false,
+  "native_benchmark_performed": false,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

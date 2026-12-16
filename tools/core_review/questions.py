@@ -97,7 +97,7 @@ def update_snippet(check=False):
     from xml.sax.saxutils import escape
 
     repo = Path(__file__).resolve().parents[2]
-    settings = repo / "workflow/OPERA_QPRF_Reporter/n10015/n16001/settings.xml"
+    settings = repo / "workflow/OPERA_QPRF_Core/n10015/n16001/settings.xml"
     begin = b"// BEGIN RECORD QUESTIONS"
     end = b"// END RECORD QUESTIONS"
     original = settings.read_bytes()

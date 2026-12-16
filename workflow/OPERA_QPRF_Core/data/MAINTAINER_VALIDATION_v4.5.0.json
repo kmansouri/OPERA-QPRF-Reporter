@@ -1,0 +1,29 @@
+{
+  "version": "4.5.0",
+  "date": "2026-11-24",
+  "scope": "Five separate user-generated online Refresh PDFs (100 pages) and timing CSV.",
+  "result": "RENDERED_WITH_PRESERVED_EXISTING_CONTENT_BUT_NEW_ANNOTATION_TEXT_ABSENT",
+  "pages": {
+    "BP": 20,
+    "MP": 20,
+    "LogP": 19,
+    "VP": 20,
+    "CATMoS": 21
+  },
+  "existing_scientific_content": "Exact text parity with v4.4.1 after timestamps/version/new-feature notice normalization.",
+  "new_annotation_blocks_displayed": 0,
+  "new_annotation_source_catalogues_displayed": 0,
+  "layout": "No new clipping, stacked letters, blank pages or missing figures in supplied reports. New annotation pagination cannot be assessed because that text is absent.",
+  "timing_ms": {
+    "existing_property_GET": 35751,
+    "new_annotation_GET": 1850,
+    "annotation_parser_native_node_duration_sum": 1352,
+    "annotation_formatter_native_node_duration_sum": 471,
+    "five_sections1to4_capture_accumulated": 29212,
+    "five_PDF_writes_accumulated": 6351
+  },
+  "limits": "Overlapping node durations are not wall-clock runtime; PDF/timing evidence cannot establish which annotations or cache records were accepted.",
+  "confirmed_static_defect": "Optional missing table cells can short-circuit new String Manipulation expressions before guarded fallback evaluation.",
+  "precise_first_missing_cell_in_native_run_observed": false,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

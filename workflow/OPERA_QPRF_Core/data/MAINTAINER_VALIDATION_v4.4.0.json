@@ -1,0 +1,31 @@
+{
+  "version": "4.4.0",
+  "evidence_date": "2026-11-24",
+  "scope": "Five unique separate online PDFs, one exact duplicate LogP PDF, native timing CSV and GUI settings screenshot supplied by the user.",
+  "pages": {
+    "BP": 20,
+    "MP": 20,
+    "LogP": 19,
+    "VP": 20,
+    "CATMoS": 21
+  },
+  "unique_pages_reviewed": 100,
+  "content": "Exported values, ranges, AD/confidence, eligible pairs and neighbor interpretation preserved. Corrected LogP displayed-boundary wording and concise endpoint context present.",
+  "layout": "No blocking clipping, stacked letters, empty tables, blank pages or missing figures observed in the supplied sample. Minor sparse pages remain.",
+  "cache_delivery": "All five models report reuse and cached PubChem records with November 23 retrieval dates.",
+  "GUI_screenshot": "Online and Refresh selected; cache policy Change checked. The screenshot confirms the requested GUI configuration.",
+  "discrepancy": "GUI Refresh selection differs from the resolved reuse policy in the output. Shared root/GUI names are confirmed structurally; the exact native runtime overwrite mechanism is not traced.",
+  "timing_ms": {
+    "input_component": 96,
+    "cached_HTTP_component": 256,
+    "rationale_Expression6001": 195,
+    "mechanism_String362": 4,
+    "canonical_Expression6002": 4208,
+    "policy_String379": 4,
+    "five_PDF_writes_accumulated": 3982,
+    "narrative_captures_accumulated": 14393
+  },
+  "timing_limit": "Overlapping/session node durations are not a wall-clock benchmark. No new performance rewrite is indicated by this snapshot.",
+  "current_v441_native_execution_verified": false,
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

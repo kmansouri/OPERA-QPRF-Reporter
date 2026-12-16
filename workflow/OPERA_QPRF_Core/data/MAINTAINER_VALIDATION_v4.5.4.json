@@ -1,0 +1,26 @@
+{
+  "version": "4.5.4",
+  "supplied_report_date": "2026-11-27",
+  "scope": "Five supplied separate caffeine Online + Reuse reports and timing CSV.",
+  "result": "NATIVE_V454_MAIN_PRESENTATION_FIXES_CONFIRMED",
+  "query": "CAS 58-08-2; external reference PubChem CID 2519",
+  "pages": {
+    "BP": 22,
+    "MP": 22,
+    "VP": 22,
+    "LogP": 21,
+    "CATMoS": 24
+  },
+  "total_pages": 111,
+  "unique_shared_citation_IDs": 21,
+  "core_scientific_text_and_exported_values_preserved": true,
+  "main_citation_model_label_Markdown_and_excerpt_fixes_confirmed": true,
+  "remaining_polish": [
+    "VP21–22 and LogP20–21 split a short source-link label across pages."
+  ],
+  "limits": [
+    "One chemical and five models; not a native test of the current development candidate.",
+    "Source attribution and visual checks do not establish measurement quality or independence."
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

@@ -1,0 +1,35 @@
+{
+  "result": "PRIMARY_HEADING_AND_REQUEST_CONTRACT_VERIFIED_WITH_NEW_RESPONSE_LIMIT",
+  "sources": [
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/docs/pug-view",
+      "ref": "turn665259097search0",
+      "supports": "heading restricts a subcategory; broadExperimentalProperties and singleMeltingPoint examples; CIDrecordrequest and503HTML behavior."
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/pcfe/docs/markdown/pug-view.md",
+      "ref": "turn665259097search3",
+      "supports": "Official underlying markdown mirror ofheading-specificrequestcontract."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6688265/",
+      "refs": [
+        "turn665259097search1",
+        "turn665259097search32"
+      ],
+      "supports": "PUG-Viewannotationparameters andmultipleheadingsrequireseparaterequestsunlessfullrecordretrieved."
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/caffeine",
+      "refs": [
+        "turn862799105view1",
+        "turn862799105view2",
+        "turn862799105view3"
+      ],
+      "supports": "Exactthreeenvironmentalheadingsandpeerpagepositions."
+    }
+  ],
+  "new_response_JSON_verified": false,
+  "direct_request_failure": "Environment403 Calls to this URL are not allowed; not a PubChem API response. Permitted web retrieval of new API URLs inaccessible.",
+  "current_live_or_native_acceptance_pending": true
+}

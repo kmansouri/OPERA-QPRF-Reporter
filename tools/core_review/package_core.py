@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[2]
-WORKFLOW = ROOT / "workflow" / "OPERA_QPRF_Reporter"
+WORKFLOW = ROOT / "workflow" / "OPERA_QPRF_Core"
 MANIFEST = "data/build_manifest.json"
 
 

@@ -1,0 +1,24 @@
+{
+  "version": "4.4.0-dev.8",
+  "scope": "User-supplied one-chemical/five-model separate cached-online PDFs, VP HTML pair and timings.",
+  "native_input_String_Input16_and_resolver17_executed": true,
+  "each_new_input_node_recorded_ms": 0,
+  "input_component_seconds": 0.108,
+  "shared_lookup_seconds": 2.202,
+  "Expression6002_seconds": 4.086,
+  "scientific_report_regression_vs_dev7": "Full text identical after build/date normalization; all100renderedpages identical after masking only changed metadata.",
+  "new_native_cases_not_established": [
+    "Custom-path override combinations",
+    "Refresh",
+    "Bypass",
+    "Expiry",
+    "Offline",
+    "Combined mode"
+  ],
+  "known_presentation_issues": [
+    "Orphan neighbor headings",
+    "Domain table header orphan",
+    "Native raw audit display line wraps"
+  ],
+  "public_record_context": "Historical build-time record, retained for provenance. Pending/native-execution statements apply to the original record; see VALIDATION_SUMMARY.json for the accepted dev.6 runtime and public 4.6.0 packaging."
+}

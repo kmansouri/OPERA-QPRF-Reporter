@@ -1,0 +1,21 @@
+source_key,general_field
+moleculeid,MoleculeID
+molweight,MolWeight
+nbatoms,nbAtoms
+nbheavyatoms,nbHeavyAtoms
+nbc,nbC
+nbo,nbO
+nbn,nbN
+nbaromatom,nbAromAtom
+nbring,nbRing
+nbheteroring,nbHeteroRing
+sp3sp2hybratio,Sp3Sp2HybRatio
+nbrotbd,nbRotBd
+nbhbdacc,nbHBdAcc
+ndhbddon,ndHBdDon
+nblipinskifailures,nbLipinskiFailures
+topopolsurfair,TopoPolSurfAir
+molarrefract,MolarRefract
+combdipolpolariz,CombDipolPolariz
+bp_pred,Exported BP prediction (°C)
+mp_pred,Exported MP prediction (°C)
