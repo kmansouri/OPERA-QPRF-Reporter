@@ -28,7 +28,7 @@
         <entry key="nodeVersion" type="xint" value="1" />
         <config key="aggregationColumn">
             <config key="columnNames">
-                <entry key="array-size" type="xint" value="43" />
+                <entry key="array-size" type="xint" value="44" />
                 <entry key="0" type="xstring" value="model_names" />
                 <entry key="1" type="xstring" value="native_facts_html" />
                 <entry key="2" type="xstring" value="native_neighbors_html" />
@@ -72,9 +72,10 @@
                 <entry key="40" type="xstring" value="_qprf438_s8_common" />
                 <entry key="41" type="xstring" value="_qprf438_cover_summary_rows" />
                 <entry key="42" type="xstring" value="_qprf450_target_sources_html" />
+                <entry key="43" type="xstring" value="_core_result_interpretation" />
             </config>
             <config key="columnTypes">
-                <entry key="array-size" type="xint" value="43" />
+                <entry key="array-size" type="xint" value="44" />
                 <config key="0">
                     <entry key="cell_class" type="xstring" value="org.knime.core.data.def.StringCell" />
                     <entry key="is_null" type="xboolean" value="false" />
@@ -247,9 +248,13 @@
                     <entry key="cell_class" type="xstring" value="org.knime.core.data.def.StringCell" />
                     <entry key="is_null" type="xboolean" value="false" />
                 </config>
+                <config key="43">
+                    <entry key="cell_class" type="xstring" value="org.knime.core.data.def.StringCell" />
+                    <entry key="is_null" type="xboolean" value="false" />
+                </config>
             </config>
             <config key="aggregationMethod">
-                <entry key="array-size" type="xint" value="43" />
+                <entry key="array-size" type="xint" value="44" />
                 <entry key="0" type="xstring" value="Concatenate_V2.4" />
                 <entry key="1" type="xstring" value="Concatenate_V2.4" />
                 <entry key="2" type="xstring" value="Concatenate_V2.4" />
@@ -293,9 +298,10 @@
                 <entry key="40" type="xstring" value="First" />
                 <entry key="41" type="xstring" value="Concatenate_V2.4" />
                 <entry key="42" type="xstring" value="First" />
+                <entry key="43" type="xstring" value="Concatenate_V2.4" />
             </config>
             <config key="inclMissingVals">
-                <entry key="array-size" type="xint" value="43" />
+                <entry key="array-size" type="xint" value="44" />
                 <entry key="0" type="xboolean" value="false" />
                 <entry key="1" type="xboolean" value="false" />
                 <entry key="2" type="xboolean" value="false" />
@@ -339,6 +345,7 @@
                 <entry key="40" type="xboolean" value="false" />
                 <entry key="41" type="xboolean" value="false" />
                 <entry key="42" type="xboolean" value="false" />
+                <entry key="43" type="xboolean" value="false" />
             </config>
         </config>
         <config key="aggregationOperatorSettings" />
