@@ -1,0 +1,389 @@
+{
+  "schema": "qprf.core.offline.endpoint-matrix.1",
+  "archive_sha256": "657dd5712a26105981fcd64ef3593b8b42a459a5f48032d4c6aabfc18dba4ac2",
+  "runtime": "KNIME Analytics Platform 5.4 / offline",
+  "fixture": "Two distinct original rows of a local OPERA 2.9 export with populated target predictions and five neighbor ranks for each family. A separate synthetic target-only HL case tests empty findings.",
+  "checks": {
+    "target": "Source molecule ID appears in HTML and PDF. Source column and numeric prediction agree with the HTML field dictionary and native PDF, including all four CATMoS class codes. The cover scale, prediction, range and target experiment are checked against source values and the expected scale in both formats. Populated global AD, local AD and confidence fields are checked at displayed precision in the HTML dictionary.",
+    "response_bands": "For the 13 continuous families in both layouts, the Section 6 response-band paragraph must reproduce the source bounds in HTML and PDF. For the two original CATMoS rows, Section 2 and the validation narrative must name exactly the crossed coding threshold. A conflicting missing-band statement fails the check.",
+    "neighbors": "All five original CAS cells and observed/stored responses agree with the native HTML neighbor table. Qualified bounds and missing values are preserved.",
+    "findings": "Expected selected triggers and ordered ranks are calculated from the source values. All TSV source-row and record IDs, single-valued CAS/DTXSID, observed/stored data and differences are checked. Every distinct TSV question matches the HTML list and appears in the native PDF.",
+    "sparse": "A stale TSV was replaced by an 18-column, header-only export. The target prediction remains in the HTML and PDF."
+  },
+  "cases": [
+    {
+      "layout": "separate",
+      "fixture_type": "original OPERA 2.9 predictions",
+      "one_based_source_row": 1,
+      "source_sha256": "b743ea4c30bce74fcdd9d710b835ba851eeb25dfe790ab88eb88f1832792d97e",
+      "native_exit": 0,
+      "html_pdf_pairs": 14,
+      "unique_findings": 12,
+      "tsv_records": 23,
+      "selected_findings_tsv_sha256": "572c19ba19b21b1a58bfa0f0859b1d6bde9624a1eb83df7ee91017dd11bb8456",
+      "endpoints": {
+        "AOH": {
+          "source_prediction_column": "LogOH_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "BCF": {
+          "source_prediction_column": "LogBCF_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "BioDeg": {
+          "source_prediction_column": "BioDeg_LogHalfLife_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 2,
+          "selected_records": 3,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "BP": {
+          "source_prediction_column": "BP_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 0,
+          "selected_records": 0,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "CATMoS": {
+          "source_prediction_column": "CATMoS_LD50_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 0,
+          "selected_records": 0,
+          "distinct_multivalue_selected_neighbor_fields": {},
+          "html_pdf_response_band_validation_checked": true,
+          "html_pdf_section_2_threshold_and_section_6_response_band_checked": true,
+          "class_codes_checked": [
+            "VT",
+            "NT",
+            "EPA",
+            "GHS"
+          ]
+        },
+        "HL": {
+          "source_prediction_column": "LogHL_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "KM": {
+          "source_prediction_column": "LogKM_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "KOA": {
+          "source_prediction_column": "LogKOA_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "Koc": {
+          "source_prediction_column": "LogKoc_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "LogP": {
+          "source_prediction_column": "LogP_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "MP": {
+          "source_prediction_column": "MP_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "ReadyBiodeg": {
+          "source_prediction_column": "ReadyBiodeg_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": false,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 0,
+          "selected_records": 0,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "VP": {
+          "source_prediction_column": "LogVP_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "WS": {
+          "source_prediction_column": "LogWS_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        }
+      }
+    },
+    {
+      "layout": "combined",
+      "fixture_type": "original OPERA 2.9 predictions",
+      "one_based_source_row": 3,
+      "source_sha256": "b743ea4c30bce74fcdd9d710b835ba851eeb25dfe790ab88eb88f1832792d97e",
+      "native_exit": 0,
+      "html_pdf_pairs": 1,
+      "unique_findings": 13,
+      "tsv_records": 24,
+      "selected_findings_tsv_sha256": "eb93009eeefd139345a5c1ad091158177375dfb2b80f3c864681188bace8efd3",
+      "endpoints": {
+        "AOH": {
+          "source_prediction_column": "LogOH_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "BCF": {
+          "source_prediction_column": "LogBCF_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "BP": {
+          "source_prediction_column": "BP_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 0,
+          "selected_records": 0,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "BioDeg": {
+          "source_prediction_column": "BioDeg_LogHalfLife_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 2,
+          "selected_records": 3,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "CATMoS": {
+          "source_prediction_column": "CATMoS_LD50_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 0,
+          "selected_records": 0,
+          "distinct_multivalue_selected_neighbor_fields": {},
+          "html_pdf_response_band_validation_checked": true,
+          "html_pdf_section_2_threshold_and_section_6_response_band_checked": true,
+          "class_codes_checked": [
+            "VT",
+            "NT",
+            "EPA",
+            "GHS"
+          ]
+        },
+        "HL": {
+          "source_prediction_column": "LogHL_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "KM": {
+          "source_prediction_column": "LogKM_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "KOA": {
+          "source_prediction_column": "LogKOA_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "Koc": {
+          "source_prediction_column": "LogKoc_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "LogP": {
+          "source_prediction_column": "LogP_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "MP": {
+          "source_prediction_column": "MP_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "ReadyBiodeg": {
+          "source_prediction_column": "ReadyBiodeg_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": false,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 1,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "VP": {
+          "source_prediction_column": "LogVP_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        },
+        "WS": {
+          "source_prediction_column": "LogWS_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": true,
+          "neighbor_ranks_checked_html": 5,
+          "selected_findings": 1,
+          "selected_records": 2,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        }
+      }
+    },
+    {
+      "layout": "combined",
+      "fixture_type": "controlled target-only HL",
+      "one_based_source_row": 1,
+      "source_sha256": "1e80548255fcf6ef31817e79762686bcf8aee7131294c0b4ff69656161bfb4ec",
+      "native_exit": 0,
+      "html_pdf_pairs": 1,
+      "unique_findings": 0,
+      "tsv_records": 0,
+      "selected_findings_tsv_sha256": "711e83b1b4dd91a17b53c7c7111e4c238611bf6780eb08c5bdc1806fd591ed6d",
+      "endpoints": {
+        "HL": {
+          "source_prediction_column": "LogHL_pred",
+          "prediction_html_and_pdf": true,
+          "summary_scale_checked": true,
+          "summary_experiment_checked": true,
+          "summary_expected_numeric_range_checked": false,
+          "neighbor_ranks_checked_html": 0,
+          "selected_findings": 0,
+          "selected_records": 0,
+          "distinct_multivalue_selected_neighbor_fields": {}
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+{
+  "edition": "Core",
+  "version": "4.7.0-core.5",
+  "status": "development_build",
+  "core_source_commit": "bfe37f5b9734c7e3ded062726987bdadd80496bb",
+  "identifier_fix_commit": "d2c495aa08cc776c3e56c516477a3bd49ee1ee79",
+  "base_version": "4.7.0-core.4",
+  "base_commit": "b72b49907ef18a0bc9bff76b314abbe1c8a9d129",
+  "archive": "OPERA_QPRF_Core_KNIME54_v4.7.0-core.5.knwf",
+  "archive_sha256": "657dd5712a26105981fcd64ef3593b8b42a459a5f48032d4c6aabfc18dba4ac2",
+  "workflow_path": "workflow/OPERA_QPRF_Core",
+  "workflow_files": 1069,
+  "graphs": 34,
+  "native_nodes": 768,
+  "scientific_reference_files_identical_to_core_4": 41,
+  "platform": "KNIME Analytics Platform 5.4",
+  "network_mode": "offline",
+  "identifier_policy": {
+    "applies_to": "Selected retained neighbors in the single-valued casrn and dtxsid fields.",
+    "rule": "For each identifier type, ignore empty delimiter padding and allow repeats of the same valid value. Leave the field empty when values are missing, malformed or distinct. The other identifier type is evaluated independently.",
+    "upstream_biodeg_neighbor_lists": "https://github.com/kmansouri/OPERA/blob/01b07c769dd86eadb71843e057783a64a364c885/OPERA_Source_code/OPERA.m#L5188-L5189"
+  },
+  "caffeine_biodeg_output": "examples/core-selected-findings/caffeine_BioDeg.tsv",
+  "biodeg_identifier_runs": {
+    "full": {
+      "native_exit": 0,
+      "input_sha256": "237ec86c4c56bc6f356845442945651052ef995c26e8b4fcb808c92a840e0329",
+      "input_rows": 1,
+      "sections_checked_against_tsv": [
+        "styled HTML Section 7",
+        "PDF Section 7"
+      ],
+      "source_identifiers_preserved_in": [
+        "raw HTML",
+        "styled HTML source fields"
+      ],
+      "tsv_sha256": "571037e433a0ea33120f172e30b795681e618361a8cd0fbedf346d695f3dcabe",
+      "exported_records": 2,
+      "questions": 1,
+      "core_4_ranks_roles_values_and_direction_compared": true,
+      "question": "What BioDeg value does the original measurement record give for neighbor rank 5 (CAS 591-76-4), and how do its material form, method and test conditions compare with those for neighbor rank 1 (CAS 2213-23-2)?",
+      "comparison": {
+        "comparison_direction": "rank_1_minus_rank_5",
+        "observed_difference": "+0.3",
+        "stored_difference": "-0.32"
+      },
+      "selected_records": [
+        {
+          "rank": 1,
+          "casrn": "2213-23-2",
+          "dtxsid": "DTXSID10862873",
+          "observed": "0.78",
+          "stored": "0.52"
+        },
+        {
+          "rank": 5,
+          "casrn": "591-76-4",
+          "dtxsid": "DTXSID5052256",
+          "observed": "0.48",
+          "stored": "0.84"
+        }
+      ]
+    },
+    "matrix": {
+      "native_exit": 0,
+      "input_sha256": "43472ff8f2c0c10cc438376f111f8ea8736b9a06a8ad37041807b5c671d9f7cf",
+      "input_rows": 8,
+      "sections_checked_against_tsv": [
+        "styled HTML Section 7",
+        "PDF Section 7"
+      ],
+      "source_identifiers_preserved_in": [
+        "raw HTML",
+        "styled HTML source fields"
+      ],
+      "tsv_sha256": "aa689c1f5d6cf575f10006029f7999f63a4f567b961a2022e32e6bce814b394f",
+      "exported_records": 16,
+      "questions": 8,
+      "core_4_ranks_roles_values_and_direction_compared": true,
+      "fixture": "examples/core-selected-findings/BioDeg_synthetic_identifiers.csv",
+      "identifier_states_by_source_row": [
+        {
+          "row": 1,
+          "case": "padded",
+          "records": [
+            {
+              "rank": 1,
+              "casrn": "2213-23-2",
+              "dtxsid": "DTXSID10862873"
+            },
+            {
+              "rank": 5,
+              "casrn": "591-76-4",
+              "dtxsid": "DTXSID5052256"
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "case": "repeated",
+          "records": [
+            {
+              "rank": 1,
+              "casrn": "2213-23-2",
+              "dtxsid": "DTXSID10862873"
+            },
+            {
+              "rank": 5,
+              "casrn": "591-76-4",
+              "dtxsid": "DTXSID5052256"
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "case": "multi_cas",
+          "records": [
+            {
+              "rank": 1,
+              "casrn": "",
+              "dtxsid": "DTXSID10862873"
+            },
+            {
+              "rank": 5,
+              "casrn": "",
+              "dtxsid": "DTXSID5052256"
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "case": "multi_dtxsid",
+          "records": [
+            {
+              "rank": 1,
+              "casrn": "2213-23-2",
+              "dtxsid": ""
+            },
+            {
+              "rank": 5,
+              "casrn": "591-76-4",
+              "dtxsid": ""
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "case": "multi_both",
+          "records": [
+            {
+              "rank": 1,
+              "casrn": "",
+              "dtxsid": ""
+            },
+            {
+              "rank": 5,
+              "casrn": "",
+              "dtxsid": ""
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "case": "missing_one",
+          "records": [
+            {
+              "rank": 1,
+              "casrn": "",
+              "dtxsid": "DTXSID10862873"
+            },
+            {
+              "rank": 5,
+              "casrn": "591-76-4",
+              "dtxsid": ""
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "case": "invalid_mixed",
+          "records": [
+            {
+              "rank": 1,
+              "casrn": "",
+              "dtxsid": "DTXSID10862873"
+            },
+            {
+              "rank": 5,
+              "casrn": "591-76-4",
+              "dtxsid": ""
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "case": "missing_both",
+          "records": [
+            {
+              "rank": 3,
+              "casrn": "589-81-1",
+              "dtxsid": "DTXSID90862250"
+            },
+            {
+              "rank": 4,
+              "casrn": "2216-34-4",
+              "dtxsid": "DTXSID90862876"
+            }
+          ]
+        }
+      ],
+      "completely_missing_identifiers": "With the identifiers for both ranks 1 and 5 physically empty, the existing retention logic selects ranks 3 and 4. The control matched Core.4."
+    }
+  },
+  "all_14_endpoint_runs": {
+    "endpoints": [
+      "AOH",
+      "BCF",
+      "BP",
+      "BioDeg",
+      "CATMoS",
+      "HL",
+      "KM",
+      "KOA",
+      "Koc",
+      "LogP",
+      "MP",
+      "ReadyBiodeg",
+      "VP",
+      "WS"
+    ],
+    "source": "Two distinct original rows of a local OPERA 2.9 export with populated target predictions and five neighbor ranks for each family. A separate synthetic target-only HL case tests empty findings.",
+    "checks": {
+      "target": "Source molecule ID appears in HTML and PDF. Source column and numeric prediction agree with the HTML field dictionary and native PDF, including all four CATMoS class codes. The cover scale, prediction, range and target experiment are checked against source values and the expected scale in both formats. Populated global AD, local AD and confidence fields are checked at displayed precision in the HTML dictionary.",
+      "response_bands": "For the 13 continuous families in both layouts, the Section 6 response-band paragraph must reproduce the source bounds in HTML and PDF. For the two original CATMoS rows, Section 2 and the validation narrative must name exactly the crossed coding threshold. A conflicting missing-band statement fails the check.",
+      "neighbors": "All five original CAS cells and observed/stored responses agree with the native HTML neighbor table. Qualified bounds and missing values are preserved.",
+      "findings": "Expected selected triggers and ordered ranks are calculated from the source values. All TSV source-row and record IDs, single-valued CAS/DTXSID, observed/stored data and differences are checked. Every distinct TSV question matches the HTML list and appears in the native PDF.",
+      "sparse": "A stale TSV was replaced by an 18-column, header-only export. The target prediction remains in the HTML and PDF."
+    },
+    "native_cases": [
+      {
+        "layout": "separate",
+        "fixture_type": "original OPERA 2.9 predictions",
+        "one_based_source_row": 1,
+        "source_sha256": "b743ea4c30bce74fcdd9d710b835ba851eeb25dfe790ab88eb88f1832792d97e",
+        "native_exit": 0,
+        "html_pdf_pairs": 14,
+        "unique_findings": 12,
+        "tsv_records": 23,
+        "selected_findings_tsv_sha256": "572c19ba19b21b1a58bfa0f0859b1d6bde9624a1eb83df7ee91017dd11bb8456",
+        "selected_findings_by_endpoint": {
+          "AOH": 1,
+          "BCF": 1,
+          "BP": 0,
+          "BioDeg": 2,
+          "CATMoS": 0,
+          "HL": 1,
+          "KM": 1,
+          "KOA": 1,
+          "Koc": 1,
+          "LogP": 1,
+          "MP": 1,
+          "ReadyBiodeg": 0,
+          "VP": 1,
+          "WS": 1
+        }
+      },
+      {
+        "layout": "combined",
+        "fixture_type": "original OPERA 2.9 predictions",
+        "one_based_source_row": 3,
+        "source_sha256": "b743ea4c30bce74fcdd9d710b835ba851eeb25dfe790ab88eb88f1832792d97e",
+        "native_exit": 0,
+        "html_pdf_pairs": 1,
+        "unique_findings": 13,
+        "tsv_records": 24,
+        "selected_findings_tsv_sha256": "eb93009eeefd139345a5c1ad091158177375dfb2b80f3c864681188bace8efd3",
+        "selected_findings_by_endpoint": {
+          "AOH": 1,
+          "BCF": 1,
+          "BP": 0,
+          "BioDeg": 2,
+          "CATMoS": 0,
+          "HL": 1,
+          "KM": 1,
+          "KOA": 1,
+          "Koc": 1,
+          "LogP": 1,
+          "MP": 1,
+          "ReadyBiodeg": 1,
+          "VP": 1,
+          "WS": 1
+        }
+      },
+      {
+        "layout": "combined",
+        "fixture_type": "controlled target-only HL",
+        "one_based_source_row": 1,
+        "source_sha256": "1e80548255fcf6ef31817e79762686bcf8aee7131294c0b4ff69656161bfb4ec",
+        "native_exit": 0,
+        "html_pdf_pairs": 1,
+        "unique_findings": 0,
+        "tsv_records": 0,
+        "selected_findings_tsv_sha256": "711e83b1b4dd91a17b53c7c7111e4c238611bf6780eb08c5bdc1806fd591ed6d",
+        "selected_findings_by_endpoint": {
+          "HL": 0
+        }
+      }
+    ],
+    "per_endpoint_receipt": "release-notes/core/4.7.0-core.5-endpoint-matrix.json",
+    "per_endpoint_receipt_sha256": "4bda9d7dc9677c9d546b2fde61a437ab4e8046c85f3717dc24a895916f2ab11e"
+  },
+  "catmos_prediction_range_controls": {
+    "native_exit": 0,
+    "source_fixture": "caffeine_CATMoS_input.csv with controlled prediction-range variants",
+    "input_sha256": "655a727c9a4ccf73f76560dc59461eba476a789b21de352e10ab8fdf2cded7cd",
+    "fixed_prediction_mg_per_kg": 269,
+    "fixed_target_experiment_mg_per_kg": "280-368",
+    "upstream_format_reference": "https://github.com/kmansouri/OPERA/blob/01b07c769dd86eadb71843e057783a64a364c885/OPERA_Source_code/OPERA.m#L8615-L8619",
+    "checks": [
+      "Source interval retained in raw output",
+      "Cover and interval display in HTML and PDF",
+      "Section 2 class thresholds, Section 6 band narrative and validation comparison consistent in HTML and PDF"
+    ],
+    "cases": [
+      {
+        "case": "colon",
+        "source_range": "[150:480]",
+        "cover_range": "150.00 to 480.00",
+        "band_assessment": "The exported response band contains the complete experimental interval."
+      },
+      {
+        "case": "bracketed_hyphen",
+        "source_range": "[2300-7300]",
+        "cover_range": "2300.00 to 7300.00",
+        "band_assessment": "The exported response band is wholly above and disjoint from the experimental interval."
+      },
+      {
+        "case": "reversed",
+        "source_range": "[7300-2300]",
+        "cover_range": "N/A / invalid",
+        "band_assessment": "No eligible finite ordered exported response band is available for a band-versus-constraint comparison"
+      },
+      {
+        "case": "malformed",
+        "source_range": "[2300-other]",
+        "cover_range": "N/A / invalid",
+        "band_assessment": "No eligible finite ordered exported response band is available for a band-versus-constraint comparison"
+      },
+      {
+        "case": "missing",
+        "source_range": "",
+        "cover_range": "N/A / invalid",
+        "band_assessment": "No eligible finite ordered exported response band is available for a band-versus-constraint comparison"
+      }
+    ]
+  }
+}
