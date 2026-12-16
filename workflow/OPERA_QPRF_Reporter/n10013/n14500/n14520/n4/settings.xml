@@ -15,7 +15,7 @@
         <entry key="leftIncludeAll" type="xboolean" value="true" />
         <entry key="rightIncludeAll" type="xboolean" value="false" />
         <entry key="rmLeftJoinCols" type="xboolean" value="false" />
-        <entry key="rmRightJoinCols" type="xboolean" value="true" />
+        <entry key="rmRightJoinCols" type="xboolean" value="false" />
         <entry key="enableHiLite" type="xboolean" value="false" />
         <entry key="maxOpenFiles" type="xint" value="200" />
         <config key="leftTableJoinPredicate">

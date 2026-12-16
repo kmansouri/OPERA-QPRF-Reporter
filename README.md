@@ -2,6 +2,14 @@
 
 Generate QSAR Prediction Reporting Format (QPRF) reports from existing OPERA prediction CSV files in **KNIME Analytics Platform 5.4**.
 
+## AI development branch
+
+This checkout contains the tested **v4.7.0-dev.10** AI workflow. Its default mode produces the standard report. Choose `prepare` to inspect the evidence locally, or explicitly choose `online` for a provider-assisted draft with a masked key prompt. Section 7 labels an accepted draft. Cancelling the key prompt or rejecting a response preserves the standard report.
+
+The [source-document investigation pilot](tools/ai/investigation/README.md) uses an assessor-selected finding and excerpts. The [caffeine replay](examples/ai-investigation/caffeine/README.md) runs offline. To reproduce the dev.10 archive from this checkout, run `python tools/ai/dev10_baseline.py reproduce <new-output.knwf>` in a maintainer environment. The expected digest is recorded in the [baseline provenance](release-notes/ai/dev10-baseline.json).
+
+## Stable Core release
+
 **Version 4.6.0** combines imported predictions, applicability-domain and confidence fields, exported neighbors, bundled QMRFs and endpoint interpretation in PDF and HTML reports. Complete deterministic reporting works offline. Optional online mode adds source-qualified PubChem identity, property and annotation evidence without an individual API key.
 
 The workflow uses native KNIME and community-extension nodes. Routine reporting needs no separate Python or R environment, custom script nodes or runtime LLM service. It does not rerun the OPERA models.

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <ns0:workflow-metadata xmlns:ns0="http://www.knime.org/core/node/workflow/metadata/v1.0" content-type="text/plain">
-    <ns0:last-modified>2026-11-05T16:19:47.107+00:00</ns0:last-modified>
-    <ns0:description>OPERA prediction CSV to detailed QPRF HTML and PDF reports, with bundled model documentation and graphical or command-line input.</ns0:description>
+    <ns0:last-modified>2026-12-15T00:00:00+00:00</ns0:last-modified>
+    <ns0:description>OPERA prediction CSV to detailed QPRF HTML and PDF reports, with graphical or command-line input. Development 4.7.0-dev.10 uses a masked Groq API key for an optional assessor review. KNIME computes neighbor diagnostics and renders validated reviews in section 7.</ns0:description>
 </ns0:workflow-metadata>

@@ -30,7 +30,7 @@
             <entry key="array-size" type="xint" value="0" />
         </config>
         <config key="rightIncludeCols">
-            <entry key="array-size" type="xint" value="16" />
+            <entry key="array-size" type="xint" value="20" />
             <entry key="0" type="xstring" value="endpoint_label" />
             <entry key="1" type="xstring" value="endpoint_type" />
             <entry key="2" type="xstring" value="unit" />
@@ -47,6 +47,10 @@
             <entry key="13" type="xstring" value="online_endpoint_context" />
             <entry key="14" type="xstring" value="online_endpoint_limits" />
             <entry key="15" type="xstring" value="online_endpoint_sources_html" />
+            <entry key="16" type="xstring" value="transformation" />
+            <entry key="17" type="xstring" value="endpoint_scope" />
+            <entry key="18" type="xstring" value="mechanism_method" />
+            <entry key="19" type="xstring" value="mechanism_researched" />
         </config>
     </config>
     <config key="variables" />

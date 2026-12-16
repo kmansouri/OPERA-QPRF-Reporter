@@ -1,15 +1,6 @@
 {
-  "package_version": "4.6.0",
-  "based_on": "4.6.0-dev.6",
-  "layout_logic_changed": false,
-  "node_UI_labels_and_coordinates_preserved": true,
-  "folder_relocation": "Managed node directories use n<ID>; node_settings_file references updated.",
-  "native_layout_acceptance": {
-    "tested_build": "4.6.0-dev.6",
-    "combined_pages": 164,
-    "combined_models": 11,
-    "separate_additional_PDF_pages": 115,
-    "public_repackage_executed_separately": false
-  },
-  "equivalence_report": "RELEASE_RUNTIME_EQUIVALENCE.json"
+  "version": "4.7.0-dev.10",
+  "report_renderer_and_report_layout_changed": true,
+  "new_graph_UI_nodes": "Source-row join and endpoint-specific accepted review in section 7.",
+  "inherited_native_report_acceptance": "4.6.0 only; not acceptance of this development build"
 }

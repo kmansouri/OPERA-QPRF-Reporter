@@ -1,59 +1,7 @@
 {
-  "result": "PASS_TESTED_RUNTIME_NATIVE_ACCEPTANCE_AND_PUBLIC_PACKAGE_PARITY",
-  "version": "4.6.0",
-  "tested_runtime": {
-    "result": "PASS_AGREED_NATIVE_ACCEPTANCE",
-    "tested_build": "4.6.0-dev.6",
-    "tested_archive_sha256": "5ac3b360eb61a3931f5efc98c53a411dd8120fa595b0cfcf9320dd4f28ff9260",
-    "acceptance_date": "2026-12-14",
-    "current_native_scope": {
-      "chemical": "caffeine",
-      "source_row": 1,
-      "models": 11,
-      "combined_PDF_pages": 164,
-      "observations_rows": 93,
-      "observations_columns": 53,
-      "summary_input_fields_checked": 65,
-      "failed_summary_fields": 0,
-      "combined_displayed_citations": 97,
-      "unique_displayed_source_keys": 28,
-      "missing_citation_keys": 0,
-      "URI_annotations_checked": 301,
-      "combined_report_executions_added": 1
-    },
-    "live_new_fate_annotation_counts": {
-      "environmental_fate": 3,
-      "environmental_abiotic_degradation": 1,
-      "environmental_biodegradation": 2
-    },
-    "separate_additional_model_reports": {
-      "PDFs": 5,
-      "pages": 115
-    },
-    "source_qualification": "Raw values, units, references, literal condition mentions and unknown independence/training-overlap statuses are retained.",
-    "test_fixture": "Nearest-neighbor structures were intentionally approximate software-test fixtures.",
-    "separately_executed_public_repackage": false,
-    "release_relation": "Public version/path/metadata packaging only; runtime parity is recorded in RELEASE_RUNTIME_EQUIVALENCE.json.",
-    "no_further_native_run_required_for_agreed_scope": true,
-    "not_claimed": [
-      "new all-14-model validation",
-      "clean-install/cross-platform execution",
-      "current CLI/headless acceptance",
-      "scientific neighbor identity/model accuracy",
-      "independent source-study verification",
-      "shipped runtime LLM or OPERA GUI adapter"
-    ]
-  },
-  "graphs": 34,
-  "native_nodes": 762,
-  "connections": 980,
-  "runtime_feature_changes_from_dev6": false,
-  "remaining_publication_tasks": [
-    "Verify existing repository tag and license; preserve its history.",
-    "Apply the prepared overlay and publish the matching release assets."
-  ],
-  "nonblocking_cosmetics": [
-    "Sparse/continued pages",
-    "Empty categorical discrepancy header in separate ReadyBiodeg report"
-  ]
+  "version": "4.7.0-dev.10",
+  "provider": "GroqCloud",
+  "model": "openai/gpt-oss-120b",
+  "parent_archive_sha256": "bb89a07da3bf286fda076afd88709f1e4410bb2d6e1c508c6675b05561cee4df",
+  "scope": "Phase-bound maximum-error comparison for Section 7. The separate workspace live validation records the result for the tested archive."
 }

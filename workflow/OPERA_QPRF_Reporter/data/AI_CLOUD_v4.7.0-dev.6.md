@@ -1,0 +1,12 @@
+# Gemini cloud test for QPRF 4.7.0-dev.6
+
+Select **online** under Optional AI in Input and options, or set the public root variable `llm_mode` to `online`. This authorizes sending the projected evidence for each selected chemical to Google. **Off** is the default. **Prepare** retains the local inspection and file-replay path. Evidence retrieval uses the independent `internet_mode` setting. Begin with one approved public row and an offline evidence setting. Review the projected context in the prepare-mode preflight CSV first.
+
+The fixed provider is Google Gemini, model `gemini-3.5-flash-lite`, using the HTTPS generateContent endpoint on generativelanguage.googleapis.com. The KNIME process reads `QPRF_GEMINI_API_KEY` from its inherited process environment at request time and sends it only in the x-goog-api-key header. Supply it with a masked prompt or a session secret manager to a trusted KNIME process. Avoid user or machine environment storage, workflow/flow variables, CSV columns, command arguments, and pasted secrets in chat. Start a fresh KNIME process when supplying the key. Enable the Gemini API and grant the key access and quota for this model.
+
+A run makes at most one POST for each ready chemical row in online mode. It sends the bounded context, system instructions, response schema and prompt hash. The reporter disables redirects and uses a fixed-length POST, connect and read timeouts, a 64 KiB request and outer-response limit and a 16 KiB candidate limit. KNIME uses its bundled Java HTTPS client inside the existing prompt node, keeping header values and raw responses out of flow variables and intermediate tables. The JSON candidate passes the same citation, endpoint, hash, text and unit checks used by local replay. The response directory is only used in prepare mode.
+
+Inspect `ai_preflight_json.response` in the preflight CSV for the outcome. A validated response contains `status=accepted` and `validated_content`. Missing credentials, quota/HTTP errors, incomplete candidates, invalid references or sizes yield a specific fallback outcome and the standard reports. A blocked prompt is skipped. Generated text stays in the preflight CSV until the planned report-integration step. Scientific review and an authorized public-case live call remain acceptance gates.
+
+Model reference: https://ai.google.dev/gemini-api/docs/models/gemini-3.5-flash-lite
+API reference: https://ai.google.dev/api/generate-content

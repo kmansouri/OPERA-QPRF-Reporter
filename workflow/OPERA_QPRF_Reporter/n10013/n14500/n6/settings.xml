@@ -9,11 +9,12 @@
         <config key="column-filter">
             <entry key="filter-type" type="xstring" value="STANDARD" />
             <config key="included_names">
-                <entry key="array-size" type="xint" value="4" />
+                <entry key="array-size" type="xint" value="5" />
                 <entry key="0" type="xstring" value="source_row" />
                 <entry key="1" type="xstring" value="endpoint" />
                 <entry key="2" type="xstring" value="pva_evidence_html" />
                 <entry key="3" type="xstring" value="pva_sources_html" />
+                <entry key="4" type="xstring" value="ai_observations_json" />
             </config>
             <config key="excluded_names">
                 <entry key="array-size" type="xint" value="0" />
