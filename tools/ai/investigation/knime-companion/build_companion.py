@@ -11,6 +11,9 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 NAME = "QPRF_AI_Document_Investigation_Pilot_KNIME54_v0.2.0"
+ROOT = Path(__file__).resolve().parents[4]
+DEV10_COMMIT = "4e8f2689d290723a8c06c130e0379b808c009515"
+DEV10_WORKFLOW = "workflow/OPERA_QPRF_Reporter"
 PACKAGE = "org.opera.qprf.investigation"
 NS = "{http://www.knime.org/2008/09/XMLConfig}"
 ET.register_namespace("", NS[1:-1])
@@ -76,6 +79,13 @@ try {
 }
 """
 
+def template_bytes(baseline, name):
+    if baseline is not None:
+        return (baseline / name).read_bytes()
+    return subprocess.check_output(
+        ["git", "cat-file", "blob", f"{DEV10_COMMIT}:{DEV10_WORKFLOW}/{name}"], cwd=ROOT
+    )
+
 def build(baseline, source, target, javac):
     # Place stable provenance in the artifact only after checking the templates it consumes.
     baseline_blobs = {
@@ -83,17 +93,18 @@ def build(baseline, source, target, javac):
         "n10016/n455/settings.xml": "f45136b841bfaf778076f4bcf6521f31c07b4b0d178300d0519eff3260572e1f",
         "n10015/n47100/settings.xml": "5b63bf511776b365f8a9d09580800ee5bae5dc83359f5a041ee467d1dd7e8158",
     }
+    templates = {path: template_bytes(baseline, path) for path in baseline_blobs}
     for path, expected in baseline_blobs.items():
-        if digest((baseline / path).read_bytes()) != expected:
+        if digest(templates[path]) != expected:
             raise ValueError(f"Template differs from the verified AI baseline: {path}")
-    baseline_manifest = (baseline / "data/build_manifest.json").read_bytes()
+    baseline_manifest = template_bytes(baseline, "data/build_manifest.json")
     if digest(baseline_manifest) != "e16514ad3318f919fc0dae27ba936184a722be1cd2681a18b3502d41583f39ef":
         raise ValueError("Use the published QPRF AI dev.10 baseline for this companion")
     file_hashes = json.loads(baseline_manifest)["files"]
-    for name in ("workflow.knime", "n10016/n455/settings.xml", "n10015/n47100/settings.xml"):
-        if digest((baseline / name).read_bytes()) != file_hashes[name]:
+    for name, content in templates.items():
+        if digest(content) != file_hashes[name]:
             raise ValueError(f"Baseline template differs from dev.10: {name}")
-    workflow = ET.parse(baseline / "workflow.knime").getroot()
+    workflow = ET.fromstring(templates["workflow.knime"])
     nodes = part(workflow, "nodes")
     proto = copy.deepcopy(part(nodes, "node_1"))
     empty(nodes)
@@ -117,8 +128,8 @@ def build(baseline, source, target, javac):
     empty(part(workflow,"annotations"))
     set_value(workflow, "state", "IDLE"); set_value(workflow,"name",NAME)
     set_value(workflow,"customDescription","Select one exported Core finding by its stable ID, prepare an offline request, or validate a supplied response. Configure absolute paths in workflow variables.")
-    table = ET.parse(baseline / "n10016/n455/settings.xml").getroot()
-    snippet = ET.parse(baseline / "n10015/n47100/settings.xml").getroot()
+    table = ET.fromstring(templates["n10016/n455/settings.xml"])
+    snippet = ET.fromstring(templates["n10015/n47100/settings.xml"])
     for node,label in [(table,"One investigation"),(snippet,"Select finding, prepare request or validate response")]:
         annotation=part(node,"nodeAnnotation")
         set_value(annotation,"text",label)
@@ -142,7 +153,7 @@ def build(baseline, source, target, javac):
         "edition": "AI",
         "name": NAME,
         "core_baseline_revision": "4b65f5a02aaa1bb9716a5b72ee9285c6c63746f3",
-        "ai_baseline_revision": "4e8f2689d290723a8c06c130e0379b808c009515",
+        "ai_baseline_revision": DEV10_COMMIT,
         "ai_baseline_workflow": "4.7.0-dev.10",
         "tested_core_workflow": "4.7.0-core.2",
         "tested_core_source_revision": "da6f93a5dee39876d72b6c9058117f855665a21b",
@@ -159,7 +170,7 @@ def build(baseline, source, target, javac):
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--baseline",type=Path,required=True,help="Unpacked dev.10 workflow directory.")
+    parser.add_argument("--baseline", type=Path, help="Unpacked dev.10 directory. Defaults to the verified templates in Git.")
     parser.add_argument("--source",type=Path,required=True,help="Canonical DocumentInvestigation.java.")
     parser.add_argument("--output",type=Path,required=True)
     parser.add_argument("--javac",default="javac")

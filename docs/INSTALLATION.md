@@ -1,46 +1,22 @@
-# Installation
+# Install the AI workflows in KNIME 5.4
 
-## Platform and extensions
+| Workflow | Choose it for | KNIME archive |
+| --- | --- | --- |
+| AI reporter 4.7.0-dev.11 | Generate HTML and PDF reports from an OPERA prediction CSV, with optional AI interpretation in Section 7. | [Download reporter](../packages/ai/OPERA_QPRF_Reporter_KNIME54_v4.7.0-dev.11.knwf?raw=true) |
+| Document investigation companion 0.2.0 | Prepare an evidence request for a selected finding and validate a saved response against supplied document excerpts. | [Download companion](../packages/ai/QPRF_AI_Document_Investigation_Pilot_KNIME54_v0.2.0.knwf?raw=true) |
 
-The workflow targets **KNIME Analytics Platform 5.4**. Download KNIME from its official distribution and install extensions through the KNIME extension installer. Use extension versions compatible with the 5.4 installation rather than copying a Windows `plugins/` directory into another platform.
+Both archives are also in `packages/ai/` in a checkout of this branch. Compare the SHA-256 of your download with the [package checksums](../packages/ai/SHA256SUMS).
 
-The following dependencies are evidenced by node bundles in the workflow. Bundle names identify the node providers; they are not a complete environment lock file. Some functionality is installed with KNIME itself.
+1. Open KNIME Analytics Platform 5.4. Import the required `.knwf` as a new workflow. Use a separate workspace and output location for a companion investigation.
+2. If KNIME identifies missing nodes, install their compatible extensions and reimport the workflow. The complete reporter uses the providers listed in the [dependency inventory](DEPENDENCIES.md). The companion uses KNIME Base and Java Snippet.
+3. For the reporter, open **Input and options** on the main canvas. Select an OPERA prediction CSV, choose offline PubChem and leave **Optional AI interpretation** set to **off** for a first report. The output directory defaults to the CSV's folder. [Reporter usage](USAGE.md)
+4. For the companion, configure the input and output paths in the workflow variables. The caffeine example supplies a Core export, document excerpts and a hand-authored response for an offline run. [Companion instructions](../tools/ai/investigation/knime-companion/README.md) · [Caffeine replay](../examples/ai-investigation/caffeine/core-export/README.md)
 
-| Function | KNIME extension/provider | Evidenced bundle |
-|---|---|---|
-| Tables, grouping, joining, files, loops | KNIME core/base | `org.knime.core`, `org.knime.base` |
-| String Manipulation and Rule Engine | KNIME Java Snippet extension | `org.knime.jsnippets` |
-| Multi-output native Expression | KNIME Expressions | `org.knime.base.expressions` |
-| Text, Table and Bar Chart views | KNIME Views | `org.knime.base.views` |
-| Report template and PDF writer | KNIME Reporting | `org.knime.reporting2` |
-| JSON response parsing | KNIME JSON Processing | `org.knime.json` |
-| HTTP requests | KNIME REST Client | `org.knime.rest` |
-| Existing configuration controls | KNIME Quick Forms | `org.knime.js.quickforms` |
-| Flow-control helpers | Vernalis community extension | `com.vernalis.knime.flowcontrol` |
-
-All required node providers must be installed to import the complete workflow, including providers used only by the online branches. Offline mode prevents those branches' execution; it does not remove their node dependencies. The Java Snippet extension provides String Manipulation infrastructure, but the workflow contains no JavaSnippet script node.
-
-## Import the release archive
-
-1. Download the versioned `.knwf` asset from the GitHub release and optionally verify its supplied SHA-256.
-2. In KNIME, use the workflow import command and choose the archive file.
-3. Import as a fresh workflow with a distinct name. Do not reuse a previous partial import that skipped missing nodes.
-4. If KNIME offers to install missing extensions, install the compatible providers and import again if needed.
-5. Open the workflow. The input component should be visible at the beginning of the main canvas, followed by annotated metanodes.
-
-Alternatively, import the expanded source folder at `workflow/OPERA_QPRF_Reporter_NoPython/` as an existing workflow directory. Do not import the repository root itself as a KNIME workflow. Maintain the workflow's `data/` directory and its relative layout.
-
-## First execution
-
-Select the synthetic fixture or your OPERA prediction CSV, choose offline mode, and execute. Bundled readers use **Current workflow data area**. Output defaults to the input file's directory, so use a writable location.
-
-The synthetic fixture checks interface behavior only. Complete the [manual smoke checks](VALIDATION.md) using representative real OPERA output before relying on report content. Native PDF rendering still uses KNIME's browser/reporting installation in both GUI and batch operation.
+To edit the reporter, import the [expanded source folder](../workflow/OPERA_QPRF_AI) as an existing KNIME workflow. Keep its complete `data/` tree so the bundled QMRFs, mappings and reference material resolve.
 
 ## Troubleshooting
 
-- **Missing nodes:** inspect the missing factory/provider, install its matching extension and reimport. A plugin archive from another operating system is not an installation method.
-- **Bundled CSV/QMRF not found:** restore the complete workflow `data/` tree and retain paths relative to the workflow data area.
-- **HTML produced but no PDF:** inspect the report component and PDF Writer error. Confirm KNIME Reporting and its browser dependencies work with a minimal report in that installation.
-- **Unexpected output folder:** clear the optional `output_dir` override to use the prediction CSV's folder; use an absolute input path in batch mode.
-- **Slow Run all after manual XML edits:** keep the v4.2.x removal of empty legacy variable-binding blocks. Preserve real bindings and current flow-variable expression references. See [architecture](ARCHITECTURE.md).
-- **Online failure:** inspect the report's lookup/provenance status. Failed or ambiguous retrieval must not be treated as verified target structure or experimental evidence. Offline mode remains available.
+- **Missing structure drawings.** Check for supported target or neighbor SMILES and the chemistry, RDKit and SVG providers in the dependency inventory.
+- **HTML without PDF.** Inspect the PDF Writer error and test KNIME Reporting on the same installation.
+- **Unexpected output folder.** Check the `output_dir` workflow variable and write access to the destination.
+- **Provider outcome.** For AI preparation or an online review, inspect `*_QPRF_ai_preflight.csv`. The masked Groq key prompt requires the KNIME desktop workbench. [Reporter controls](../workflow/OPERA_QPRF_AI/data/README.md)

@@ -1,62 +1,40 @@
-# Usage
+# Run the AI reporter
 
-## Input contract
+Import the reporter into KNIME Analytics Platform 5.4. The prediction CSV is the only required user data file. Keep the exported identifiers and model field names intact. The workflow detects supported endpoints with populated predictions. It uses available domain, confidence, observation, neighbor and descriptor fields as evidence. Model profiles and QMRFs are bundled. [Installation](INSTALLATION.md)
 
-Supply an OPERA prediction CSV, with the exported identifier and supported model field names intact. The workflow detects supported populated models automatically. A file may contain one chemical or multiple rows and models. Nearest-neighbor, descriptor or experimental fields are optional evidence; their absence limits interpretation instead of authorizing reconstruction.
+## Desktop report
 
-Only the prediction CSV is mandatory user data. The model/QMRF profiles and supporting assets are included in the workflow. The synthetic fixture in `examples/` demonstrates a minimal file shape with invented values; it is not an OPERA prediction or validation dataset.
+1. Open **Input and options** and select your OPERA prediction CSV. Choose a writable output folder or use the CSV's folder.
+2. Choose the source rows and layout. **Combined** groups populated endpoints for a chemical. **Separate** creates a report for each chemical and endpoint.
+3. Choose the PubChem lookup mode. **Offline** uses bundled references. **Online** enables source-qualified PubChem lookup. Select the optional AI mode independently.
+4. Execute the workflow. Open the styled HTML or PDF and review the raw source-row audit when a value, bound or identifier needs checking.
 
-## Manual operation
+| Optional AI interpretation | What happens |
+| --- | --- |
+| **off** (default) | Writes the standard report. |
+| **prepare** | Prepares the evidence and prompt locally for inspection. Use offline PubChem for a wholly offline run. |
+| **online** | Prompts for a Groq key in the KNIME desktop workbench. Confirming sends selected evidence for the ready chemicals to Groq. An accepted draft appears in Section 7 for scientific review. Cancelling the prompt or rejecting the response preserves the standard assessment. |
 
-1. Open **Choose OPERA file and options**, the input component at the beginning of the main canvas.
-2. Select **OPERA prediction CSV (required)**.
-3. Select the PDF layout per chemical: `combined` combines detected supported models for a chemical, while `separate` creates a report per chemical/model.
-4. Set optional internet lookup to `offline` or `online`.
-5. Select all source chemicals or the first-chemical option as needed, then execute the workflow.
+Leave the root `llm_mode` blank to use the form setting. The preflight CSV records the provider outcome. [Packaged AI mode and response guide](../workflow/OPERA_QPRF_AI/data/README.md)
 
-Offline uses bundled model and reference context without executing the HTTP branches. Online activates PubChem reference requests with guarded identity acceptance, ambiguity/failure status and provenance. It does not call a live LLM or replace the exported OPERA prediction with a web value.
+## Batch preparation on Windows
 
-## Windows command line
-
-Use an absolute path to KNIME, the workflow and the input CSV. This is the same KNIME batch interface used by the manual workflow's root variables:
+This example uses a local clone, a KNIME 5.4 installation with the required extensions and an existing writable output folder. Adjust paths for the machine running KNIME. It prepares the AI evidence with PubChem offline.
 
 ```bat
-"C:\KNIME\knime.exe" -nosplash -application org.knime.product.KNIME_BATCH_APPLICATION -workflowFile="C:\workflows\OPERA_QPRF_Reporter_NoPython_KNIME54_v4.2.1.knwf" -reset -nosave -workflow.variable=opera_csv,"C:\data\example_OPERA2.9Pred.csv",String -workflow.variable=internet_mode,offline,String -workflow.variable=report_layout,combined,String
+"C:\KNIME\knime.exe" -nosplash -application org.knime.product.KNIME_BATCH_APPLICATION -workflowDir="C:\repos\OPERA-QPRF-Reporter\workflow\OPERA_QPRF_AI" -reset -nosave -workflow.variable=opera_csv,"C:\data\example_OPERA2.9Pred.csv",String -workflow.variable=output_dir,"C:\data\qprf-output",String -workflow.variable=internet_mode,offline,String -workflow.variable=llm_mode,prepare,String -workflow.variable=report_layout,combined,String
 ```
 
-For an imported or cloned expanded workflow, replace `-workflowFile=...` with:
-
-```text
--workflowDir="C:\repos\opera-qprf-reporter\workflow\OPERA_QPRF_Reporter_NoPython"
-```
-
-Use `internet_mode,online,String` for live enrichment or `report_layout,separate,String` for per-model reports. The mandatory data argument is `opera_csv`; the other shown flags make the intended mode explicit. The `-reset -nosave` options avoid retaining an executed workflow state during batch use. Batch execution still performs native report capture and PDF writing.
-
-## Available root variables
-
-| Variable | Stored type | Meaning/default |
-|---|---|---|
-| `opera_csv` | String | Prediction file; the initial `init` value selects the GUI route. |
-| `output_dir` | String | Blank uses the input folder. |
-| `endpoints` | String | Blank/initial value means automatic supported-model detection. |
-| `internet_mode` | String | Default `offline`; `online` enables live lookup. |
-| `report_layout` | String | Default `combined`; `separate` selects per-model files. |
-| `row_start` | Integer | Zero-based inclusive first row; initial sentinel resolves to `0`. |
-| `row_end` | Integer | Zero-based inclusive last row; default `-1` means all remaining rows. |
-| `csv_delimiter` | String | Comma by default. |
-
-Optional String variables `report_assessor`, `report_date`, `intended_use`, `executed_model_version`, `executed_structure_record` and `adequacy_review` supply report metadata. Blank values remain unspecified; supplying a name or statement does not itself perform a scientific assessment. The row labels printed in output filenames are one-based source-row labels, even though the advanced row filter is zero-based.
+`row_start` and `row_end` select zero-based inclusive source rows. Output filenames use one-based source-row numbers. Optional metadata variables include `report_assessor`, `report_date`, `intended_use`, `executed_model_version`, `executed_structure_record` and `adequacy_review`. Keep the desktop workbench available when choosing provider-assisted execution.
 
 ## Output files
 
-For an input stem such as `example_OPERA2.9Pred`, outputs default beside the CSV:
+| Output | Filename |
+| --- | --- |
+| Native HTML and PDF | `<stem>_QPRF_row_<row>_<endpoint-or-combined>.html` and `.pdf` |
+| Styled HTML | `<stem>_QPRF_row_<row>_<endpoint-or-combined>_styled.html` |
+| Source-row audit | `<stem>_OPERA_raw_row_<row>.html` |
+| Runtime diagnostics | `<stem>_QPRF_timings.csv` |
+| Optional AI preparation and provider status | `<stem>_QPRF_ai_evidence.csv` and `<stem>_QPRF_ai_preflight.csv` |
 
-| Output | Pattern |
-|---|---|
-| Native HTML | `<stem>_QPRF_row_<row>_<endpoint-or-combined>.html` |
-| PDF | `<stem>_QPRF_row_<row>_<endpoint-or-combined>.pdf` |
-| Authored-style HTML companion | `<stem>_QPRF_row_<row>_<endpoint-or-combined>_styled.html` |
-| Raw source-row audit | `<stem>_OPERA_raw_row_<row>.html` |
-| Recursive native timing table | `<stem>_QPRF_timings.csv` |
-
-Review the raw audit when precision, experimental censoring or field interpretation is in question. Displayed values use the existing two-decimal/scientific-notation policy; source text and calculation inputs are not replaced with rounded display values. Timing fields can include framework waits and overlapping work, so do not sum all node times as elapsed workflow time.
+For the separate document investigation, select a Core finding and the assessor-approved excerpts. The companion writes the request and validated response to new files chosen by the assessor. Its caffeine fixture includes each input for an offline replay. [Companion guide](../tools/ai/investigation/knime-companion/README.md) · [Caffeine fixture](../examples/ai-investigation/caffeine/core-export/README.md)

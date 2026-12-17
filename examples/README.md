@@ -1,8 +1,14 @@
-# Public report examples
+# AI branch examples
 
-The current collection contains five **v4.3.16 offline separate-model PDFs** for one input record, 58-08-2. These are supplied native KNIME outputs from the repeat run: BP, CATMoS, LogP, MP and VP, totaling **94 pages**. They illustrate the available evidence and do not establish native execution of every covered endpoint or mode.
+- **AI reporter dev.11.** Use the [three-row CATMoS input](core-result-interpretation/caffeine_CATMoS_observed_ranges.csv) to examine experimental LD50 ranges in Figure 2. The [native KNIME receipt](../release-notes/ai/dev11-catmos-figure.json) identifies the caffeine case and two synthetic controls.
+- **Investigation companion v0.2.0.** The [caffeine LogP example](ai-investigation/caffeine/core-export/README.md) uses the selected-finding export, assessor-selected source cells and a hand-authored response for a reproducible offline run.
+- **Released Core 4.7.0.** The [public report gallery](https://kmansouri.github.io/OPERA-QPRF-Reporter/) contains separate HTML and PDF reports for caffeine LogP, ReadyBiodeg and CATMoS.
 
-| Current report | Endpoint scale | Structure-response figure |
+## Historical reporter output
+
+The v4.3.16 collection contains five offline separate-model PDFs for caffeine (CAS 58-08-2). The native KNIME repeat run produced 94 pages across BP, CATMoS, LogP, MP and VP.
+
+| v4.3.16 report | Endpoint scale | Structure-response figure |
 | --- | --- | --- |
 | [BP](reports/v4.3.16/offline/BP.pdf) | degrees Celsius | Page 11 |
 | [CATMoS](reports/v4.3.16/offline/CATMoS.pdf) | linear LD50 mg/kg | Page 11 |

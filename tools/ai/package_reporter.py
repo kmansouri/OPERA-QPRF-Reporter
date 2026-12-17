@@ -6,7 +6,7 @@ import os
 import tempfile
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-WORKFLOW = Path(__file__).resolve().parents[2] / "workflow" / "OPERA_QPRF_Reporter"
+WORKFLOW = Path(__file__).resolve().parents[2] / "workflow" / "OPERA_QPRF_AI"
 MANIFEST = "data/build_manifest.json"
 
 

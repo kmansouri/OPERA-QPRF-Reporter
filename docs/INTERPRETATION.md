@@ -6,9 +6,9 @@ The workflow reads documented OPERA field families and combines the exported pre
 
 The fourteen profiles cover AOH, BCF, BioDeg, BP, HL, KM, KOA, Koc, LogP, MP, ReadyBiodeg, VP, WS and CATMoS. Model names and endpoint units must be kept distinct. In particular, negative values can be valid on logarithmic response scales and for some temperature endpoints; a blanket nonnegative-value rule is not appropriate. The KM profile explicitly retains a historical unit ambiguity rather than resolving it without evidence.
 
-## Case inventory
+## Historical case inventory for 4.2.1
 
-The [coverage CSV](../workflow/OPERA_QPRF_Reporter_NoPython/data/INTERPRETATION_COVERAGE.csv) and accompanying JSON/README contain 73 entries: 58 covered cases/profiles, six fixes in 4.2.1, eight documented limits and one deferred-scope entry. These are inventory entries, not a claim of 73 independent end-to-end tests or coverage of every possible chemical mechanism.
+The retained 4.2.1 inventory documents 73 entries across 58 covered cases or profiles, six fixes, eight limits and one deferred case. The validation records describe the tests performed for each version. [Coverage CSV](../workflow/OPERA_QPRF_AI/data/INTERPRETATION_COVERAGE.csv) · [Validation records](VALIDATION.md)
 
 | Status | Meaning |
 |---|---|
@@ -26,6 +26,8 @@ Local MAE/RMSE/bias are descriptive checks of eligible exact exported neighbor p
 A response band is not automatically a statistical confidence interval. Local/confidence indices are not probabilities, accuracy percentages or structural-similarity percentages. Historical validation statistics describe their documented model populations and versions, not the known error of the current target.
 
 ## CATMoS and cross-endpoint checks
+
+In the AI reporter 4.7.0-dev.11, Figure 2 shows a blue whisker for a reported experimental LD50 interval and a blue dot for an exact observation, for the target and up to five neighbors. The target prediction range is orange. One-sided values retain their printed qualifier and missing observations have no mark. [CATMoS figure acceptance](../release-notes/ai/dev11-catmos-figure.json)
 
 CATMoS code validity is checked independently of complete point/class concordance. Missing calls do not become zeros. Experimental intervals/bounds and the response band can imply different levels of support for point or categorical interpretations; the report preserves these distinctions and does not issue a formal hazard statement.
 

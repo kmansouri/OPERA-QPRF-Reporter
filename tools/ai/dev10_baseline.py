@@ -10,20 +10,15 @@ import tempfile
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[2]
-SOURCE = ROOT / "workflow/OPERA_QPRF_Reporter"
 PROVENANCE = ROOT / "release-notes/ai/dev10-baseline.json"
 
 BASELINE_COMMIT = "4e8f2689d290723a8c06c130e0379b808c009515"
 
 
 def baseline_files(meta):
-    manifest = json.loads((SOURCE / "data/build_manifest.json").read_bytes())
-    if manifest["package_version"] == meta["package_version"]:
-        print("Using dev.10 workflow files from the checkout")
-        return {p.relative_to(SOURCE).as_posix(): p.read_bytes() for p in SOURCE.rglob("*") if p.is_file()}
-    # Later editions edit the same workflow directory. Use the frozen sources for this command.
+    # The receipt records the source directory at this historical commit.
     print(f"Using dev.10 workflow files from Git commit {BASELINE_COMMIT}")
-    directory = SOURCE.relative_to(ROOT).as_posix()
+    directory = meta["workflow_path"]
     archive = subprocess.check_output(["git", "archive", "--format=zip", BASELINE_COMMIT, "--", directory], cwd=ROOT)
     with ZipFile(io.BytesIO(archive)) as snapshot:
         return {item.filename.removeprefix(directory + "/"): snapshot.read(item)

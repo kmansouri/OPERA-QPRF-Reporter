@@ -1,10 +1,16 @@
 # Changelog
 
-## v4.3.16 - Current cumulative release
+## AI development edition 4.7.0-dev.11
+
+CATMoS Figure 2 now draws reported target and neighbor experimental LD50 ranges. The optional Groq workflow carries forward from dev.10. The investigation companion has its own 0.2.0 version. [Edition notes](RELEASE_NOTES.md) · [Native figure test](release-notes/ai/dev11-catmos-figure.json)
+
+For the key-free edition, see the [Core 4.7.0 release](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0). The [4.6.0 release](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.6.0) records the historical reporter baseline.
+
+## Historical v4.3.16 cumulative release
 
 This is the intended next regular release after public v4.2.1. Intermediate 4.3.x builds were development versions, not implied public releases or upgrade requirements. The actual publication date is assigned by GitHub when published.
 
-See the [complete release notes](docs/RELEASE_NOTES_v4.3.16.md) for current behavior, final wording corrections, recorded native runs and limitations.
+See the [complete release notes](release-notes/RELEASE_NOTES_v4.3.16.md) for current behavior, final wording corrections, recorded native runs and limitations.
 
 Highlights since v4.2.1: offline supplied-SMILES target/neighbor structure-response figures; model-specific AD/confidence, descriptor and mechanism interpretation; retained-pair diagnostics; clearer provenance and combined reporting; gated PubChem context; accessible annotated workflow organization; staged native diagnostics and improved report-capture stability.
 

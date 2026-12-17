@@ -1,26 +1,21 @@
-# Verified dependencies
+# AI workflow dependencies
 
-Derived from the saved workflow factories/bundle headers. All are required even offline.490 native nodes plus4components=494settings. Historical header versions are not an installer lockfile.
+## Reporter 4.7.0-dev.11
 
-| Extension | Exact bundle(s) | Native nodes | Purpose |
-|---|---|---:|---|
-| KNIME Analytics Platform core and Base nodes | `org.knime.core; org.knime.base` | 170 | CSV I/O, transformations, joins, loops, component I/O, formatting, timing |
-| KNIME Java Snippet / String Manipulation and Rule Engine nodes | `org.knime.jsnippets` | 234 | 207 data String Manipulation, 4 variable String Manipulation, 23 Rule Engine nodes; no Java Snippet script node |
-| KNIME Expressions | `org.knime.base.expressions` | 40 | Native multi-output Expression nodes |
-| KNIME Views | `org.knime.base.views` | 31 | 20 Text Views, 9 Table Views, 2 Bar Charts |
-| KNIME Reporting | `org.knime.reporting2` | 3 | Report Template Creator, Report HTML Writer, Report PDF Writer |
-| KNIME JSON-Processing | `org.knime.json` | 4 | String to JSON and JSON Path inside optional online branches |
-| KNIME REST Client Extension | `org.knime.rest` | 2 | GET Request inside optional online components |
-| KNIME Quick Forms | `org.knime.js.quickforms` | 4 | Legacy File Upload and Value Selection input nodes |
-| Vernalis KNIME Nodes (Flow Control) | `com.vernalis.knime.flowcontrol` | 2 | Flow Variable Value IF Switch and End IF for GUI/CLI routing |
+The saved reporter contains 792 native node settings and nine component settings. Its node headers identify the following providers. KNIME needs these providers when importing the complete workflow, including nodes whose execution depends on the selected mode. The machine-readable inventory gives the node counts and feature IDs present in those headers. [Dependency CSV](dependencies.csv)
 
-Feature-group IDs are exact where present in the saved headers:
+| Function | Provider bundle |
+| --- | --- |
+| Tables, files, loops and component I/O | `org.knime.base`, `org.knime.core` |
+| Expressions | `org.knime.base.expressions` |
+| String Manipulation, Rule Engine and the two Java Snippets for AI validation and rendering | `org.knime.jsnippets` |
+| Input form and flow control | `org.knime.js.quickforms`, `com.vernalis.knime.flowcontrol` |
+| Parsing supplied SMILES, handling molecules and rendering structures | `org.knime.chem.base`, `org.rdkit.knime.nodes`, `org.knime.ext.svg` |
+| Tables, text, images, charts and native report output | `org.knime.base.views`, `org.knime.reporting2` |
+| PubChem requests and JSON processing | `org.knime.rest`, `org.knime.json` |
 
-- KNIME Analytics Platform core and Base nodes: `org.knime.features.core.feature.group; org.knime.features.base.feature.group`
-- KNIME Java Snippet / String Manipulation and Rule Engine nodes: `org.knime.features.javasnippet.feature.group`
-- KNIME Views: `org.knime.features.base.views.feature.group`
-- KNIME Reporting: `org.knime.features.reporting2.feature.group`
-- KNIME Quick Forms: `org.knime.features.js.quickforms.feature.group`
-- Vernalis KNIME Nodes (Flow Control): `com.vernalis.knime.feature.feature.group`
+## Document investigation companion 0.2.0
 
-Expressions, JSON and REST headers omit feature IDs. Resolve these through exact bundle names and KNIME missing-extension installation rather than claiming a tested installer manifest.
+The companion uses Table Creator from KNIME Base and a Java Snippet that calls the validator JAR bundled inside its workflow data area. The KNIME runtime executes the imported companion. A JDK is needed to rebuild the JAR from source. [Companion build and usage guide](../tools/ai/investigation/knime-companion/README.md)
+
+The earlier inventory of 490 native node settings and four component settings applies to reporter 4.2.1. [Archived dependency inventory](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/22eacefd47226eb97f51e4732e77825f54644ad1/docs/DEPENDENCIES.md)

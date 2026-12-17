@@ -1,8 +1,16 @@
-# Validation evidence and smoke checks
+# AI workflow validation
 
-## Recorded v4.2.1 checks
+| Tested workflow | Evidence |
+| --- | --- |
+| AI reporter 4.7.0-dev.11 | With offline PubChem and local AI preparation, all three CATMoS Figure 2 pages matched the approved Core comparison in native PDF pixels and both HTML variants. Row 1 is caffeine and rows 2–3 are synthetic range controls. [Input](../examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv) · [Native receipt](../release-notes/ai/dev11-catmos-figure.json) |
+| Investigation companion 0.2.0 | The native KNIME 5.4 caffeine replay selected the Core rank 4/5 finding, prepared a request and validated the hand-authored response. Two reported values had supporting excerpts. Six material, method and temperature fields remained missing. Failure cases and expected hashes are in the receipt. [Replay](../examples/ai-investigation/caffeine/core-export/README.md) · [Native receipt](../release-notes/ai/document-investigation-v0.2.0.json) |
+| Historical AI reporter 4.7.0-dev.10 | The provenance record binds the original artifact and workflow inventory to the recorded caffeine LogP provider test. [Baseline receipt](../release-notes/ai/dev10-baseline.json) |
 
-The packaged [validation summary](../workflow/OPERA_QPRF_Reporter_NoPython/data/VALIDATION_SUMMARY.json) records the evidence used during authoring:
+The companion also underwent an offline attribution check with two distinct sources for the caffeine neighbors. The receipt records the accepted historical LogP and pH-specific logD evidence and the rejected cross-source substitutions. [Attribution receipt](../release-notes/ai/caffeine-logp-logd-offline-20261216.json)
+
+## Historical validation of reporter 4.2.1
+
+The following table reproduces the scope of the original authoring checks for reporter 4.2.1. [Archived validation summary](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/22eacefd47226eb97f51e4732e77825f54644ad1/workflow/OPERA_QPRF_Reporter_NoPython/data/VALIDATION_SUMMARY.json)
 
 | Check group | Recorded scope |
 |---|---|
@@ -16,15 +24,15 @@ The packaged [validation summary](../workflow/OPERA_QPRF_Reporter_NoPython/data/
 
 These categories have different granularities and should not be added into a single claimed count of complete KNIME runs. The extra boundary set, for example, produced 16 report payloads and 496 view-input checks. See the machine-readable summary for the full breakdown.
 
-## What these checks do and do not establish
+### Scope of the 4.2.1 checks
 
 Checks evaluated archive-derived Java/native Expression logic, modeled table and Rule Engine operations, selected actual KNIME expression/settings code and native XML/header loaders. The main suite checked scientific evidence and report inputs. The final small exact-agreement guard was bound separately to the tested archive and exercised directly.
 
 No complete KNIME Analytics Platform GUI/batch run, native CEF/PDF render or controlled wall-clock benchmark of v4.2.1 was performed in the authoring environment. Online reference fixtures were synthetic rather than live HTTP verification. The public repository does not include or claim a fully reproducible KNIME CI harness: the authoring probes used supplied KNIME classes and development dependencies that are not redistributed here.
 
-## Maintainer smoke checks before a public production designation
+### Original 4.2.1 maintainer smoke checks
 
-Run these checks in a clean KNIME 5.4 installation with compatible extensions. Record the platform, KNIME patch level, extension versions, input provenance, options and observed result in release notes or an issue.
+The historical release guide recommended the following checks in a clean KNIME 5.4 installation with compatible extensions. [Original guide and batch example](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/22eacefd47226eb97f51e4732e77825f54644ad1/docs/USAGE.md)
 
 1. Import the release archive as a fresh workflow and confirm there are no missing nodes or load errors.
 2. Run the synthetic fixture offline in combined mode, then separate mode. It demonstrates interface behavior only; do not call its invented values prediction validation.

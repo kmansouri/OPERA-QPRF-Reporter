@@ -1,53 +1,25 @@
-# Architecture and editing map
+# AI workflow architecture and editing map
 
-## Workflow structure
+The AI reporter is an expanded KNIME workflow. The root canvas contains **Input and options**, GUI and batch routing, 18 numbered metanodes and the timing collector. [Editable reporter](../workflow/OPERA_QPRF_AI)
 
-The main canvas retains the preferred input configuration component, GUI/CLI routing, seventeen annotated metanodes and the recursive timing collector. The source remains an ordinary KNIME workflow, with native nodes and the listed community extension. Most report preparation uses shared typed evidence and native multi-output Expression nodes; the native report component retains 31 views.
+| Metanodes | Responsibility |
+| --- | --- |
+| 01–03 | Normalize the original export, identify models and preserve source neighbor records and ranks. |
+| 04–05 | Look up optional PubChem reference information and adapt neighbor references. |
+| 06–09 | Combine identity, structural context, eligible exact-pair diagnostics, descriptors and properties. |
+| 10–14 | Prepare display values, shared interpretation, figures, chemical rationale and per-neighbor relevance. |
+| 15 | Assemble canonical report sections. Two Java Snippets validate per-chemical AI responses and render accepted reviews in Section 7. |
+| 16–17 | Write native reports, output files and the original source-row audit. |
+| 18 | Cache local structure depictions for supplied SMILES. |
 
-The numbered metanodes separate evidence preparation, interpretation and output while keeping the relevant switch and loop scopes together:
+The two online controls are independent. PubChem lookup uses `internet_mode`. Optional AI interpretation uses `llm_mode`. In `prepare` mode the assessor can inspect the evidence and prompt locally. [AI controls and response checks](../workflow/OPERA_QPRF_AI/data/README.md)
 
-| Group | Responsibility |
-|---|---|
-| 01 | Preserve and normalize original exported fields. |
-| 02 | Detect models, retain query values and attach model/QMRF profiles. |
-| 03 | Map original neighbor fields and ranks. |
-| 04–05 | Optional online query and neighbor lookup. |
-| 06 | Neighbor identity and structural context. |
-| 07 | Exact-pair eligibility and descriptive error diagnostics. |
-| 08 | Exported descriptors, properties and labeled BP/MP prediction context. |
-| 09 | Join shared evidence. |
-| 10–11 | Query values, display preparation and shared interpretation. |
-| 12–14 | Integrated assessment, figures, chemical rationale and neighbor relevance. |
-| 15 | Canonical sections, constraint-aware interpretation and report grouping. |
-| 16 | Native report views, HTML/PDF writing and output index. |
-| 17 | Original source-row audit. |
+## Bundled evidence
 
-## Offline and online execution
+Keep the reporter's entire `data/` tree when importing or editing. The [model assets](../workflow/OPERA_QPRF_AI/data/assets) include the QMRFs, model descriptions, descriptor definitions and neighbor field maps. Bundled readers resolve relative to **Current workflow data area**. Runtime interpretation rules live in the workflow nodes. [Interpretation scope](INTERPRETATION.md) · [AI validation records](VALIDATION.md)
 
-Groups 04 and 05 contain complete online lookup components behind the existing mode gates. An inactive offline input stops the component before its internal execution jobs are dispatched. This encloses 142 original online processing nodes while keeping the original request settings, pacing, identity checks, failure paths and outer merges.
+## Investigation companion
 
-Do not move an HTTP node outside these gates when editing. Online data are reference enrichment, with explicit source and acceptance status. They do not become proof of the executed QSAR-ready structure merely because a registry or name lookup returned a record.
+The two-node companion projects a finding from Core's selected-findings export, prepares an excerpt-backed request or validates a supplied response. The Java CLI and the JAR packaged in the KNIME workflow use the same source. The companion reads Core's ranks, identifiers and comparisons from the selected rows. [Investigation source and contract](../tools/ai/investigation/README.md) · [KNIME companion](../tools/ai/investigation/knime-companion/README.md)
 
-## Performance correction to retain
-
-Version 4.2.0 removed empty variable-binding settings from 211 legacy String Manipulation nodes. In the inspected KNIME 5.4 configuration path, an empty binding block still triggered a model-settings reload, discarding the compiled-expression cache. The node expressions and real variable references remained intact.
-
-Keep that distinction when editing XML: absence of an unnecessary empty binding block is intentional. Do not remove real nonempty parameter bindings. Standard node dialogs remain the normal editing interface. The current revision adds interpretation outputs within existing native Expression nodes and narrow eligibility rules, without adding report views or browser captures.
-
-## Assets and interpretation logic
-
-Keep `workflow/OPERA_QPRF_Reporter_NoPython/data/` under version control. It contains required model profiles, mappings, QMRFs and report seeds. In particular:
-
-- `data/assets/model_metadata.csv`: model-level prose, validation, descriptor rationale and references.
-- `data/assets/model_descriptors.csv` and field maps: descriptor definitions and source-field correspondence.
-- `data/assets/qmrfs/`: the fourteen source QMRFs.
-- `data/INTERPRETATION_COVERAGE.csv`: a documented case inventory, not an executable condition table.
-- `data/VALIDATION_SUMMARY.json`: recorded validation scope and limits.
-
-Runtime decisions also live in the named native nodes. Changing a coverage-inventory row alone does not implement a new rule. Extend handling and its tests first, then update model documentation, coverage and release notes. Keep all bundled readers relative to **Current workflow data area**.
-
-## Report layout and timing
-
-The native views remain directly inside their report component so their layout IDs resolve. The completion barrier waits for all views before capture. Fixed plot axes distinguish bounded indices (0–1) from neighbor-rank counts (0–5). Long prose leads share a paragraph box with their opening text, using supported rich-text elements rather than relying on removed pagination CSS.
-
-Keep the four timing nodes at the root: recursive Timer Info inventories its containing workflow and components/metanodes. Moving it into a nested group would narrow the inventory. Native report rendering and actual performance must still be checked on the destination installation.
+The older editing map records the 4.2.1 node layout, the 211 empty binding blocks removed in 4.2.0 and the performance evidence for that change. [Historical editing map](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/22eacefd47226eb97f51e4732e77825f54644ad1/docs/ARCHITECTURE.md)

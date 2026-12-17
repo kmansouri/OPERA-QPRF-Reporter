@@ -1,81 +1,54 @@
-# OPERA QPRF Reporter
+# OPERA QPRF Reporter · AI development edition
 
-Generate QSAR Prediction Reporting Format (QPRF) reports from existing OPERA prediction CSV files in **KNIME Analytics Platform 5.4**.
+**The AI reporter 4.7.0-dev.11** generates PDF and HTML QSAR Prediction Reporting Format (QPRF) reports from an existing OPERA prediction CSV in KNIME Analytics Platform 5.4. Standard reporting works offline. An assessor can also inspect the evidence locally or request a Groq-assisted draft for Section 7. For the released, key-free Core edition, use [Core 4.7.0](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0). The earlier [Reporter 4.6.0](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.6.0) is available for reproducing historical reports.
 
-## AI development branch
+## Download and import
 
-This checkout contains the **v4.7.0-dev.11** AI workflow. CATMoS Figure 2 uses blue whiskers for reported target and neighbor experimental LD50 ranges. The separate orange bar shows the exported target prediction range. Its default mode produces the standard report. Choose `prepare` to inspect the evidence locally, or explicitly choose `online` for a provider-assisted draft with a masked key prompt. Section 7 labels an accepted draft. Cancelling the key prompt or rejecting a response preserves the standard report.
-
-The [source-document investigation pilot](tools/ai/investigation/README.md) uses an assessor-selected finding and excerpts. The [caffeine replay](examples/ai-investigation/caffeine/README.md) runs offline. Build the current reporter with `python tools/ai/package_reporter.py <new-output.knwf>`. The [CATMoS acceptance record](release-notes/ai/dev11-catmos-figure.json) identifies the tested archive. To reproduce the historical dev.10 archive, run `python tools/ai/dev10_baseline.py reproduce <new-output.knwf>` in a maintainer environment. The expected digest is recorded in the [baseline provenance](release-notes/ai/dev10-baseline.json).
-
-### Reproduce the CATMoS figure check
-
-In KNIME 5.4, select the [three-row CATMoS input](examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv), all three rows, separate reports, offline PubChem and optional AI interpretation **prepare**. Compare Figure 2 in each styled HTML and PDF. Row 1 retains the caffeine target and rank 1 experimental interval of 280–368 mg/kg. Rows 2 and 3 are synthetic controls for axis expansion, one-sided and missing values, exact observations, and intervals at all five neighbor ranks.
-
-## Stable Core release
-
-**Version 4.6.0** combines imported predictions, applicability-domain and confidence fields, exported neighbors, bundled QMRFs and endpoint interpretation in PDF and HTML reports. Complete deterministic reporting works offline. Optional online mode adds source-qualified PubChem identity, property and annotation evidence without an individual API key.
-
-The workflow uses native KNIME and community-extension nodes. Routine reporting needs no separate Python or R environment, custom script nodes or runtime LLM service. It does not rerun the OPERA models.
-
-## Get started
-
-1. Download `OPERA_QPRF_Reporter_KNIME54_v4.6.0.knwf` from this repository's Releases page.
-2. Install KNIME 5.4 and the [required compatible extensions](docs/INSTALLATION.md).
-3. Import the `.knwf` as a new workflow and open **Input and options** on its main canvas.
-4. Select the completed OPERA prediction CSV, report layout and offline/online mode.
-5. Execute the workflow. Reports are written beside the input CSV unless an output folder is supplied.
-
-Defaults are **all chemicals, combined reports and offline mode**. The prediction CSV is the only required data input; QMRFs and reference tables are bundled. Assessor metadata is optional. See [Usage](docs/USAGE.md) for source-row selection, cache settings, outputs and command-line parameters.
-
-## What is included
-
-| Report content | Behavior |
+| KNIME 5.4 package | Use it for |
 | --- | --- |
-| Predictions and experimental entries | Preserves imported endpoint scales, intervals, bounds and missing values; predictions are not recalculated. |
-| Domain and confidence | Keeps global AD, local-domain and confidence fields distinct, with endpoint-specific interpretation. |
-| Neighbor evidence | Separates stored modeled responses from experiments, identifies target/repeated-record matches and reports eligible local diagnostics. |
-| Structures and figures | Draws supplied target/neighbor SMILES locally and presents structure-response figures on the documented endpoint scales. |
-| Model rationale | Supplies versioned historical QMRFs, descriptor definitions and bundled scientific interpretation. |
-| Optional PubChem evidence | Retains source wording, values, units, conditions, identifiers, references and request outcomes, with conservative qualification. |
-| Provenance | Supplies parsed input-row audits, a 53-field observation export and a 13-field request export in Online mode. |
+| [Download the AI reporter 4.7.0-dev.11 (.knwf)](https://raw.githubusercontent.com/kmansouri/OPERA-QPRF-Reporter/refs/heads/qprf/ai/packages/ai/OPERA_QPRF_Reporter_KNIME54_v4.7.0-dev.11.knwf) | Generate a report, prepare the evidence locally or request an optional draft. |
+| [Download the investigation companion 0.2.0 (.knwf)](https://raw.githubusercontent.com/kmansouri/OPERA-QPRF-Reporter/refs/heads/qprf/ai/packages/ai/QPRF_AI_Document_Investigation_Pilot_KNIME54_v0.2.0.knwf) | Examine one selected finding against document excerpts supplied by an assessor. Import this separate workflow into its own workspace. |
 
-New in this release are structured observations, stronger source-origin and publication safeguards, targeted environmental-fate sections and corrections to CSV quoting, source ordering and request-heading metadata flow. EPA API retrieval/configuration has been removed. See [CHANGELOG](CHANGELOG.md).
+Both downloads are importable workflow archives. To verify a download, compute its SHA-256 and compare it with the entry for that filename. In PowerShell, run `Get-FileHash -Algorithm SHA256 -LiteralPath .\OPERA_QPRF_Reporter_KNIME54_v4.7.0-dev.11.knwf` for the reporter. [Checksums for both packages](packages/ai/SHA256SUMS)
 
-## Coverage and validation
+1. Install the compatible node extensions in KNIME Analytics Platform 5.4. [Installation guide](docs/INSTALLATION.md)
+2. Import the reporter `.knwf` as a new workflow. Open **Input and options** on the main canvas and select the completed OPERA CSV. The workflow includes the QMRFs and reference tables.
+3. Select the source rows, report layout and output folder. For the first run, leave PubChem offline and **Optional AI interpretation** set to **off**. Execute the workflow and open the HTML or PDF in the output folder. By default the reporter processes all chemicals, combines each chemical’s endpoints and writes beside the input CSV. [Reporter guide](workflow/OPERA_QPRF_AI/data/README.md)
 
-Bundled QMRF-based content covers **AOH, BCF, BioDeg, BP, HL, KM, KOA, Koc, LogP, MP, ReadyBiodeg, VP, WS and CATMoS**. Automatic selection follows populated, recognized prediction fields in the input; it does not invent missing endpoint results.
+## Optional interpretation
 
-Current native acceptance covers 11 populated models for one chemical: AOH, BCF, BP, BioDeg, CATMoS, KM, Koc, LogP, MP, ReadyBiodeg and VP. The accepted dev.6 evidence includes a 164-page combined report, 93 observations with 53 fields, live positive responses for all three new environmental headings and separate reports for the additional models. The public 4.6.0 package is prepared from that accepted build; package equivalence and native execution are distinct checks. Read the [validation scope](docs/VALIDATION.md) for exact evidence and limits.
+| Optional AI interpretation | What happens when you execute |
+| --- | --- |
+| **off** (default) | KNIME writes the standard report from the imported data and report rules. |
+| **prepare** | KNIME writes the local evidence and prompt for inspection. Use this setting to review what would be sent. |
+| **online** | In KNIME Desktop, the masked **QPRF \| Groq API key** prompt appears when the first selected chemical is ready. Confirming sends the selected evidence to GroqCloud. Cancelling continues standard reporting. |
 
-## Offline and online reporting
+PubChem uses its own **internet mode** setting. In AI **online** mode, the reporter checks returned references and protected values before inserting accepted text in Section 7. Review the draft against the evidence. The `*_QPRF_ai_preflight.csv` output records the outcome, including rejection or cancellation. [Reporter guide](workflow/OPERA_QPRF_AI/data/README.md)
 
-**Offline** uses the input CSV and bundled reference library, with no HTTP, source-cache I/O or runtime LLM call. Local structure drawing uses supplied SMILES.
+## Investigate a finding with supplied documents
 
-**Online** enables eligible PubChem identity/property lookup and PUG-View annotation retrieval. Source records supplement the report; they do not replace OPERA values or establish independent validation. Missing, rejected or failed retrieval leaves the deterministic report available with the recorded outcome. Results depend on chemical/source coverage.
+The companion reads one selected finding, the assessor’s quoted excerpts and their page or table locators. It prepares a request locally, then validates a saved response against the selected records and fields. The caffeine example starts with the Core selected-findings export and follows neighbor ranks 4 and 5. Its supplied response is hand-authored, so all steps can run offline. For the historical LogP and pH-specific logD examples, source research and excerpt selection took place outside KNIME. The assessor reviews the scientific interpretation. [Companion instructions](tools/ai/investigation/knime-companion/README.md) · [Replay the caffeine example](examples/ai-investigation/caffeine/core-export/README.md)
 
-Online cache policies are **reuse**, **refresh** and **bypass**. The default is reuse with a 30-day maximum age. Ordinary reporting does not require EPA credentials, an LLM account or a model-service key.
+## What was tested
 
-Source qualification does not establish compatible experimental conditions, a causal mechanism, independent studies or absence of training overlap. AD/confidence indices are not probabilities of correctness; local neighbor errors are not target-specific validation. An exported range is not automatically a calibrated 95% prediction interval.
+| Version | Native KNIME evidence |
+| --- | --- |
+| AI reporter 4.7.0-dev.11 | Three CATMoS reports ran with PubChem offline and AI set to **prepare**. The observed LD50 ranges and separate target prediction range matched the accepted Core reference in both HTML versions and pixel for pixel on each PDF figure page. [Fixture](examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv) · [Test record](release-notes/ai/dev11-catmos-figure.json) |
+| AI reporter 4.7.0-dev.10 | A live Groq response for caffeine LogP passed validation and appeared in Section 7. A control that swapped the before- and after-exclusion errors was rejected. [Test record](release-notes/ai/dev10-baseline.json) |
+| Investigation companion 0.2.0 | Offline replays tested accepted excerpts, missing fields and rejected substitutions, including historical LogP and a separate pH-specific logD study. [Core finding replay](release-notes/ai/document-investigation-v0.2.0.json) · [Cross-study checks](release-notes/ai/caffeine-logp-logd-offline-20261216.json) |
 
-## Input structures and versions
+## Source and builds
 
-Supply a target `SMILES` column and recognized neighbor SMILES fields for offline depictions. For example, `LogP_SMILES_neighbor_1` and `LogVP_SMILES_neighbor_1` are recognized aliases. InChIKeys and CAS numbers alone do not encode drawable structures. The [field maps](workflow/QPRF/data/assets/neighbor_field_map.csv) define accepted neighbor aliases.
+Edit the reporter in [workflow/OPERA_QPRF_AI](workflow/OPERA_QPRF_AI). Keep the complete workflow directory, including `data/`. From the repository root, build an importable copy with Python 3.9 or later into a fresh output location.
 
-An input-supplied structure is not automatically the QSAR-ready graph executed by OPERA. Reporter/content versions, historical QMRF versions, user-supplied execution declarations and version labels inferred from filenames remain separate provenance fields.
+```sh
+python tools/ai/package_reporter.py build/OPERA_QPRF_Reporter_KNIME54_v4.7.0-dev.11.knwf
+```
 
-## Source, integration and future work
+Compare the resulting SHA-256 with the [package checksums](packages/ai/SHA256SUMS). The [maintainer build guide](tools/ai/README.md) gives the commands and expected hashes for dev.11, the companion and historical dev.10. The [edition notes](RELEASE_NOTES.md) identify the tested builds and input cases.
 
-The editable workflow is under [`workflow/QPRF`](workflow/QPRF); release assets include the importable `.knwf`, matching source ZIP and `SHA256SUMS`. Keep the complete workflow data area when importing or editing it.
+## Citation and attribution
 
-The reporter exposes a documented [KNIME batch invocation contract](docs/OPERA_INTEGRATION.md). A built-in OPERA GUI/CLI adapter and deployed reporting service are future integration work. Current native acceptance does not certify unattended CLI/headless execution or every operating system.
+Cite Kamel Mansouri, the reporter edition and exact version used, alongside the OPERA model and its documentation. The reporter version identifies the reporting software. Record the OPERA prediction version separately when known. [Citation metadata](CITATION.cff) · [OPERA](https://github.com/NIEHS/OPERA) · [OPERA model publication](https://doi.org/10.1186/s13321-018-0263-1) · [QSAR-ready publication](https://doi.org/10.1186/s13321-024-00814-3)
 
-The [full roadmap](docs/ROADMAP.md) retains three modes: offline deterministic, online evidence, and online evidence plus optional runtime LLM synthesis. The LLM transport, response validator, synthesis cache and gateway are planned. Bundled prose authored with LLM assistance is not a live LLM call.
-
-## Attribution and contributions
-
-This update preserves the repository's established license and attribution. Bundled documents, source-provider data and software extensions retain their respective notices and terms; retrieved records keep source/license information where available. This release does not relicense third-party material.
-
-For an issue report, include reporter and KNIME versions, selected settings, the first failing node/error and a small shareable input. Native node settings and bundled tables remain editable in KNIME. Cite the exact reporter version and release URL in methods descriptions, separately from the OPERA model version.
-
-Related work: [OPERA](https://github.com/NIEHS/OPERA), [OPERA model publication](https://doi.org/10.1186/s13321-018-0263-1), and [QSAR-ready publication](https://doi.org/10.1186/s13321-024-00814-3).
+The repository license applies to the project. Bundled documents, provider data and software extensions retain their respective terms and attribution. [License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)

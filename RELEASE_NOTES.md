@@ -1,30 +1,17 @@
-# OPERA QPRF Reporter 4.6.0 - source-qualified PubChem evidence
+# AI edition notes
 
-This release adds structured, source-qualified evidence to the native KNIME 5.4 reporter while preserving complete offline PDF/HTML generation from existing OPERA exports.
+## AI reporter 4.7.0-dev.11
 
-## Changes
+CATMoS Figure 2 draws reported experimental LD50 ranges as blue whiskers for the target and each of its five exported neighbors. An exact observation uses a blue dot. One-sided limits retain their printed qualifier. Missing observations have no mark. The orange bar shows the target prediction range. [Download the tested AI reporter (.knwf)](https://raw.githubusercontent.com/kmansouri/OPERA-QPRF-Reporter/refs/heads/qprf/ai/packages/ai/OPERA_QPRF_Reporter_KNIME54_v4.7.0-dev.11.knwf) · [SHA-256 checksums](packages/ai/SHA256SUMS)
 
-- Preserve observations, raw values/units, conditions, source references and qualification in a **53-field observations CSV**; export request outcomes in a **13-field CSV**.
-- Add targeted PubChem environmental-fate, abiotic-degradation and biodegradation context, with explicit endpoint-comparison limits.
-- Strengthen model-origin, DOI/PMID and shared-publication safeguards without claiming study independence or absence of training overlap.
-- Support reuse/refresh/bypass source caching, maximum age and optional custom cache filename.
-- Correct multiline CSV quoting, source-identifier/order handling and the native `pv_request_heading` formatter failure.
-- Remove EPA API retrieval/setup. Normal reporting needs no EPA or LLM key.
+A KNIME 5.4 run used one original caffeine row and two synthetic controls. The caffeine target and rank 1 neighbor retained the 280–368 mg/kg range. The controls exercised all five neighbor ranks, expanded axes, one-sided limits, exact values and missing observations. The figure matched Core 4.7.0-rc.1 in the raw and styled HTML and across the rendered Figure 2 page of each of the three PDFs. AI ran in **prepare** mode with PubChem offline. [Input fixture](examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv) · [Native test record](release-notes/ai/dev11-catmos-figure.json)
 
-## Validation
+The optional desktop Groq draft follows the dev.10 implementation. Its recorded live test covered caffeine LogP. The accepted Section 7 comparison cited the largest retained-neighbor error of 0.76 before excluding rank 4 and 0.11 afterward. KNIME rejected a control that exchanged the two errors. [Dev.10 provenance and live test](release-notes/ai/dev10-baseline.json)
 
-Accepted build **4.6.0-dev.6** completed the agreed native checks: **11 populated models**, a **164-page combined report**, **93 observations by 53 fields** and live positive results for all three new fate headings. All **65 checked summary fields** match the input. All **97 displayed source citations** resolve to **28 shared keys**. Five additional-model separate reports total 115 pages and pass content/rendering checks.
+## Investigation companion 0.2.0
 
-The public 4.6.0 asset is prepared from that accepted build with public metadata/version/path changes. Package-equivalence checks and `SHA256SUMS` identify the prepared distribution; they do not claim a fresh native execution of the relabeled archive.
+The companion uses its own workflow and version. In the native caffeine replay, it selected the Core LogP question, prepared the excerpt request and validated the hand-authored response locally. The assessor supplied the documents, excerpts and locators. Separate tests of historical LogP and pH-specific logD rejected four cross-study substitutions. [Download the companion (.knwf)](https://raw.githubusercontent.com/kmansouri/OPERA-QPRF-Reporter/refs/heads/qprf/ai/packages/ai/QPRF_AI_Document_Investigation_Pilot_KNIME54_v0.2.0.knwf) · [Replay instructions](examples/ai-investigation/caffeine/core-export/README.md) · [Companion test record](release-notes/ai/document-investigation-v0.2.0.json) · [Cross-study test record](release-notes/ai/caffeine-logp-logd-offline-20261216.json)
 
-The test neighbor structures are deliberately approximate and are not scientific validation examples. Native acceptance does not cover all 14 catalogued families, a clean install, every OS, current CLI/headless execution or an installed OPERA adapter. Minor sparse-page and categorical-table presentation issues remain. Read [the validation scope](docs/VALIDATION.md).
+## Tagged releases
 
-## Assets and next phase
-
-- `OPERA_QPRF_Reporter_KNIME54_v4.6.0.knwf` - importable workflow.
-- `OPERA_QPRF_Reporter_Source_v4.6.0.zip` - matching editable source and supporting material.
-- `SHA256SUMS` - checksums for release assets.
-
-Install the [compatible KNIME 5.4 extensions](docs/INSTALLATION.md), import the workflow and select an OPERA CSV. Defaults remain all chemicals, combined reports and offline mode. Matching output filenames can be overwritten.
-
-Runtime LLM synthesis is **not implemented** in this release. The next phase is the immutable fact/evidence packet and optional bounded LLM interface, with validated output and a complete deterministic fallback. See the [full roadmap](docs/ROADMAP.md).
+Core 4.7.0 is the released key-free edition. Reporter 4.6.0 is the historical release with source-qualified PubChem evidence. Each tag retains its own source, release notes and assets. The AI development packages above are distributed on the `qprf/ai` branch. [Core 4.7.0](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0) · [Reporter 4.6.0](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.6.0)
