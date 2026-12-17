@@ -1,0 +1,86 @@
+{
+  "release": "4.7.0",
+  "workflow": "OPERA_QPRF_Core_KNIME54_v4.7.0.knwf",
+  "workflow_sha256": "20db5b609983461d458dfcf83d5cd7e1200bff8668f2c0890c6dcd8583070338",
+  "runtime": "KNIME Analytics Platform 5.4.0, offline, separate endpoint reports",
+  "chemical": "Caffeine",
+  "casrn": "58-08-2",
+  "source_row": 1,
+  "inputs": {
+    "examples/core-result-interpretation/caffeine_LogP_ReadyBiodeg.csv": "1d5c91a433d0e23f7cc953fe89fe3182a7362db4882d330409c46dc6b3910d73",
+    "examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv": "101f8d26e6bf68c577009b166b9aa152de40bc771002052cece57f8447a8be89",
+    "examples/core-selected-findings/caffeine_CATMoS_input.csv": "5e85794448b605e66a6dd67d26c185b6ce437efbac132c09335154911cbe4f06"
+  },
+  "catmos_input_note": "The native run used the three-row range fixture under the filename input.csv. The standalone caffeine CSV contains the same header and first data row. Only the caffeine row is included here.",
+  "reports": {
+    "LogP": {
+      "input_fixture": "examples/core-result-interpretation/caffeine_LogP_ReadyBiodeg.csv",
+      "pdf_pages": 17,
+      "html": {
+        "file": "LogP.html",
+        "sha256": "08a75a5cf4e9c9194fd8369f0eedab42175d135cc0fae17776e4a24b49daf35a",
+        "native_file": "caffeine_LogP_ReadyBiodeg_QPRF_row_1_LogP_styled.html",
+        "native_sha256": "9dca2ecd254b96ded05cc06f1a423436ef99a9ee31434230164e4e67ae0dec6f"
+      },
+      "pdf": {
+        "file": "LogP.pdf",
+        "sha256": "2ac4c950ff704f70a98268a548ee170546b4e22e0f055b6442e20f489f4df559",
+        "native_file": "caffeine_LogP_ReadyBiodeg_QPRF_row_1_LogP.pdf",
+        "native_sha256": "d092b9131f880b1cc9021e5fcbfe53500af7c0a9a25ed841eba4b9be372641e6"
+      },
+      "raw_row_audit": "caffeine_LogP_ReadyBiodeg_OPERA_raw_row_1.html",
+      "structure_response_figure_page": 10
+    },
+    "ReadyBiodeg": {
+      "input_fixture": "examples/core-result-interpretation/caffeine_LogP_ReadyBiodeg.csv",
+      "pdf_pages": 17,
+      "html": {
+        "file": "ReadyBiodeg.html",
+        "sha256": "957db3145539149357fc0fb7948f007f80cb0e632a09ea1487a9c0144e0c3f14",
+        "native_file": "caffeine_LogP_ReadyBiodeg_QPRF_row_1_ReadyBiodeg_styled.html",
+        "native_sha256": "d023c1100686a37a769a4dcd455ec66aa571b1bc79bd8877bd54efec22cd7db9"
+      },
+      "pdf": {
+        "file": "ReadyBiodeg.pdf",
+        "sha256": "1cf1edab76186bca238f2e0ddcddf4eaf038c3b6b0b8c03fe6ed66657300b596",
+        "native_file": "caffeine_LogP_ReadyBiodeg_QPRF_row_1_ReadyBiodeg.pdf",
+        "native_sha256": "b9cc3901492f6fbb6be42b2d7d95c19bab76aedd1ed8edd8db3ea07b7576c463"
+      },
+      "raw_row_audit": "caffeine_LogP_ReadyBiodeg_OPERA_raw_row_1.html",
+      "structure_response_figure_page": 10
+    },
+    "CATMoS": {
+      "input_fixture": "examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv",
+      "pdf_pages": 20,
+      "html": {
+        "file": "CATMoS.html",
+        "sha256": "fc0504c7a702e95ec982c8265f400543b422791e91ea80c8c468a685d2bfd97b",
+        "native_file": "input_QPRF_row_1_CATMoS_styled.html",
+        "native_sha256": "94a91b2973662412749f875999c11d854c2df64197911df15e094293aa913d05"
+      },
+      "pdf": {
+        "file": "CATMoS.pdf",
+        "sha256": "540e8b8c5e11444bd6f029f70fbedf6751839dc6213e4c9dba33d9bef9e74dd5",
+        "native_file": "input_QPRF_row_1_CATMoS.pdf",
+        "native_sha256": "ae8fa00fdefe8d6e0b07d4aa195211026f3ad4b068863f60369c6d00be72b890"
+      },
+      "raw_row_audit": "input_OPERA_raw_row_1.html",
+      "structure_response_figure_page": 11
+    }
+  },
+  "raw_row_audits": {
+    "caffeine_LogP_ReadyBiodeg_OPERA_raw_row_1.html": {
+      "sha256": "4a070e686f69ad3f49b33f9f86d174967529ce5a5d6123f01aa56fa69021dd4f",
+      "identical_to_native": true
+    },
+    "input_OPERA_raw_row_1.html": {
+      "sha256": "7054ef4a595531ea1c89b28b359aa632500b1da309f5918c60eb76475c69aa2a",
+      "identical_to_native": true
+    }
+  },
+  "public_copy_edits": {
+    "html": "Each styled report differs from the native HTML only by removal of the local directory prefix from the input CSV path. Both linked raw-row HTML audits are byte-identical to their native outputs.",
+    "pdf": "The page 2 Prediction file field retains the input CSV basename. PDF document information was removed. All six public HTTPS link annotations in each report were preserved.",
+    "verification": "At 144 dpi every page of each public PDF matched its native rendering pixel-for-pixel outside the edited path cell. All HTML section links and both linked raw-row audits were checked."
+  }
+}

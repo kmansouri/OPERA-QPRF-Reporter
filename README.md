@@ -2,7 +2,17 @@
 
 **Core 4.7.0 turns a completed OPERA prediction CSV into HTML and PDF reports in KNIME Analytics Platform 5.4.** Use it to document a chemical’s predicted property, environmental fate or toxicity in QSAR Prediction Reporting Format (QPRF). Each report brings the OPERA prediction together with available experimental measurements, applicability-domain and confidence indicators, ranked neighbors and the bundled QSAR Model Reporting Format (QMRF) documents.
 
-The CSV is the only required input. Core runs offline without an API key or LLM. By default it writes one combined report per chemical. You can also select separate reports per endpoint or enable optional PubChem lookups. [Download the Core 4.7.0 workflow](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/download/v4.7.0/OPERA_QPRF_Core_KNIME54_v4.7.0.knwf) · [Run the caffeine example](#run-the-caffeine-example-in-knime) · [Release notes](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0)
+The CSV is the only required input. Core runs offline without an API key or LLM. By default it writes one combined report per chemical. You can also select separate reports per endpoint or enable optional PubChem lookups. [Download the Core 4.7.0 workflow](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/download/v4.7.0/OPERA_QPRF_Core_KNIME54_v4.7.0.knwf) · [View the caffeine reports](#view-the-caffeine-reports) · [Run the caffeine example](#run-the-caffeine-example-in-knime) · [Release notes](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0)
+
+## View the caffeine reports
+
+Open a complete report in your browser before running KNIME. Core 4.7.0 generated these examples offline for caffeine (CAS 58-08-2). Start on page 1 for the interpretation, then use Figure 2 to compare the target with its ranked neighbors.
+
+| Endpoint | What to look for | HTML | PDF |
+| --- | --- | --- | --- |
+| LogP · octanol/water partitioning | The predicted and measured LogP both equal −0.07. Rank 4 accounts for 79.17% of the total absolute error among the four retained neighbors. | [Open LogP HTML](https://kmansouri.github.io/OPERA-QPRF-Reporter/v4.7.0/caffeine/LogP.html) | [View LogP PDF](examples/reports/v4.7.0/caffeine/LogP.pdf) |
+| ReadyBiodeg · ready biodegradability | Caffeine is predicted as class 0 (not readily biodegradable). At ranks 1 and 5, the neighbors’ measured classes differ from their stored predictions. | [Open ReadyBiodeg HTML](https://kmansouri.github.io/OPERA-QPRF-Reporter/v4.7.0/caffeine/ReadyBiodeg.html) | [View ReadyBiodeg PDF](examples/reports/v4.7.0/caffeine/ReadyBiodeg.pdf) |
+| CATMoS · acute oral toxicity | Figure 2 shows the experimental LD50 range of 280–368 mg/kg in blue for both caffeine and neighbor 1. The orange bar shows caffeine’s prediction range of 150–480 mg/kg. | [Open CATMoS HTML](https://kmansouri.github.io/OPERA-QPRF-Reporter/v4.7.0/caffeine/CATMoS.html) | [View CATMoS PDF](examples/reports/v4.7.0/caffeine/CATMoS.pdf) |
 
 ## What changed since 4.6.0?
 

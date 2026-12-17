@@ -27,3 +27,6 @@ examples/ai-investigation/**/*.tsv text eol=lf
 
 # Preserve native selected-finding fixture bytes on Windows and Unix.
 examples/core-selected-findings/*.tsv -text diff
+
+# Keep the published report HTML and raw-row audit checksums stable on checkout.
+examples/reports/v4.7.0/caffeine/*.html text eol=lf
