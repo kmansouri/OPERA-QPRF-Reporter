@@ -1,23 +1,30 @@
 # OPERA QPRF Reporter
 
-Generate QSAR Prediction Reporting Format (QPRF) reports from existing OPERA prediction CSV files in **KNIME Analytics Platform 5.4**.
+**Core 4.7.0 turns a completed OPERA prediction CSV into HTML and PDF reports in KNIME Analytics Platform 5.4.** Use it to document a chemical’s predicted property, environmental fate or toxicity in QSAR Prediction Reporting Format (QPRF). Each report brings the OPERA prediction together with available experimental measurements, applicability-domain and confidence indicators, ranked neighbors and the bundled QSAR Model Reporting Format (QMRF) documents.
 
-## Core 4.7.0
+The CSV is the only required input. Core runs offline without an API key or LLM. By default it writes one combined report per chemical. You can also select separate reports per endpoint or enable optional PubChem lookups. [Download the Core 4.7.0 workflow](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/download/v4.7.0/OPERA_QPRF_Core_KNIME54_v4.7.0.knwf) · [Run the caffeine example](#run-the-caffeine-example-in-knime) · [Release notes](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0)
 
-Core generates key-free HTML and PDF reports for 14 QMRF-backed OPERA endpoint families. The opening interpretation connects the reported result to its domain, confidence and ranked neighbor evidence. Section 7 selects source-record questions for the assessor and exports their supporting records in a TSV. In CATMoS Figure 2, blue whiskers show reported experimental LD50 intervals for the target and neighbors. The orange target bar shows OPERA's exported prediction range. [Release notes](RELEASE_NOTES.md) · [Caffeine figure example](docs/USAGE.md#review-the-caffeine-catmos-figure)
+## What changed since 4.6.0?
 
-## Get started
+4.6.0 already covered the same 14 endpoint families, drew supplied structures, summarized neighbor evidence and offered optional PubChem records with source references. Core 4.7.0 adds three ways to examine those predictions.
 
-1. Download `OPERA_QPRF_Core_KNIME54_v4.7.0.knwf`, `OPERA_QPRF_Core_source_v4.7.0.zip` and `SHA256SUMS` from the [Core 4.7.0 release](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0).
-2. Verify the archive hashes and install the [KNIME 5.4 extensions](docs/INSTALLATION.md).
-3. Import the `.knwf` as a new workflow. Open **Input and options** and select a completed OPERA prediction CSV.
-4. Execute the workflow. The defaults include all input chemicals in combined reports and use offline mode. Choose **separate** for a PDF and HTML report per populated endpoint. Reports are written beside the input CSV unless you specify an output folder.
+- **Read the result on page 1.** Each separate report opens with an endpoint-specific interpretation of the target result, available measurements, domain, confidence and relevant neighbors. Combined reports collect these interpretations at the front.
+- **See which records need follow-up.** Section 7 can identify a neighbor that dominates the local error, show what happens when it is left out, or flag a class disagreement. The report asks a question tied to the source records. The new `<input-stem>_QPRF_selected_findings.tsv` exports the question, endpoint, input row, supporting ranks and available identifiers.
+- **Distinguish measured and predicted LD50 ranges.** CATMoS Figure 2 uses blue whiskers for reported experimental ranges on the target and neighbors, blue dots for exact measurements, and a separate orange bar for the target prediction range.
 
-The CSV is the only required input. Core bundles the QMRFs and reference tables. See [Usage](docs/USAGE.md) for row selection, optional assessor metadata, cache settings and batch parameters.
+## Run the caffeine example in KNIME
 
-## Optional AI development workflow
+This one-row CSV already contains OPERA predictions for caffeine (CAS 58-08-2). It covers **LogP** (octanol/water partitioning) and **ReadyBiodeg** (ready biodegradability).
 
-The AI reporter **4.7.0-dev.11** is maintained on the `qprf/ai` development branch. It offers local prompt preparation and optional provider-assisted draft text. The Core release runs independently of that workflow. [AI branch](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/ai) · [Dev.11 test record](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/d1ba1f6033771a8b782e229a857226cb6a86a785/release-notes/ai/dev11-catmos-figure.json)
+1. Install the required extensions in KNIME Analytics Platform 5.4. [Installation and extension list](docs/INSTALLATION.md)
+2. Download the `.knwf` archive. In KNIME’s space explorer, open the **…** menu in your local space, choose **Import workflow**, and select the archive. Open the imported workflow. [Core 4.7.0 workflow](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/download/v4.7.0/OPERA_QPRF_Core_KNIME54_v4.7.0.knwf)
+3. Save the example CSV in an empty, writable folder. On the GitHub file page, choose **Download raw file** and keep the original filename. [Caffeine example CSV](examples/core-result-interpretation/caffeine_LogP_ReadyBiodeg.csv)
+4. On the workflow canvas, configure **Input and options**. Tick **Change** next to each setting you override. Set **OPERA prediction CSV (required)** to the saved CSV and **PDF layout per chemical** to `separate`. Leave **Optional internet lookup** at `offline` and **Source chemicals** at `all`. Apply the settings and execute the whole workflow.
+5. Open `caffeine_LogP_ReadyBiodeg_QPRF_row_1_LogP_styled.html` or the matching `.pdf` beside the CSV. The same folder contains the ReadyBiodeg report and `caffeine_LogP_ReadyBiodeg_QPRF_selected_findings.tsv`.
+
+**Check your result.** Caffeine’s predicted and experimental LogP are both **−0.07**. Neighbor 1 repeats the target identifier. Of the four other neighbors, rank 4 accounts for **79.17%** of their total absolute error. Leaving it out lowers the largest neighbor error from **0.76 to 0.11**. Section 7 flags ranks 4 and 5 for comparison of the original measurements. In the ReadyBiodeg report, the target is predicted as class 0 (not readily biodegradable), and the observed and stored classes disagree at ranks 1 and 5.
+
+**To see the CATMoS whiskers**, repeat the same steps with the one-row CATMoS CSV. In Figure 2, caffeine and neighbor 1 each have a blue experimental range of **280–368 mg/kg**. The orange target prediction range spans **150–480 mg/kg**. [Caffeine CATMoS CSV](examples/core-selected-findings/caffeine_CATMoS_input.csv) · [Figure walkthrough](docs/USAGE.md#review-the-caffeine-catmos-figure)
 
 ## What is included
 
@@ -35,7 +42,7 @@ The AI reporter **4.7.0-dev.11** is maintained on the `qprf/ai` development bran
 
 Bundled QMRF-based content covers **AOH, BCF, BioDeg, BP, HL, KM, KOA, Koc, LogP, MP, ReadyBiodeg, VP, WS and CATMoS**. Automatic selection follows populated, recognized prediction fields in the input; it does not invent missing endpoint results.
 
-The [stable archive acceptance record](release-notes/core/4.7.0.json) identifies the tested workflow by SHA-256. The [validation guide](docs/VALIDATION.md) links the separate release-candidate and development test records.
+The published Core 4.7.0 workflow passed an offline KNIME 5.4 run covering all 14 families and three additional CATMoS cases. The 17 HTML/PDF report pairs passed their checks. [Stable acceptance record](release-notes/core/4.7.0.json) · [Validation guide](docs/VALIDATION.md)
 
 ## Offline and online reporting
 
@@ -55,11 +62,13 @@ An input-supplied structure is not automatically the QSAR-ready graph executed b
 
 ## Source, integration and future work
 
-The source ZIP contains the [editable Core workflow](workflow/OPERA_QPRF_Core), bundled data, example inputs, and [instructions for rebuilding the import archive](tools/core_review/README.md#package-the-core-workflow). Keep the complete workflow data area when importing or editing it.
+The Core source ZIP contains the editable workflow, bundled data, example inputs and build tools. Keep the complete workflow data area when importing or editing it. [Download source](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/download/v4.7.0/OPERA_QPRF_Core_source_v4.7.0.zip) · [SHA-256 checksums](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/download/v4.7.0/SHA256SUMS) · [Build instructions](tools/core_review/README.md#package-the-core-workflow)
 
 The [usage guide](docs/USAGE.md) gives the KNIME batch arguments for Core. A built-in OPERA GUI/CLI adapter and deployed reporting service are future integration work. The Core acceptance record identifies the operating system, KNIME version and execution mode used for testing.
 
-The Core workflow runs without an LLM. The repository also maintains the optional AI edition described above.
+## Optional AI development workflow
+
+The AI reporter **4.7.0-dev.11** is maintained on the `qprf/ai` development branch. It offers local prompt preparation and optional provider-assisted draft text. The Core release runs independently of that workflow. [AI branch](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/ai) · [Dev.11 test record](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/d1ba1f6033771a8b782e229a857226cb6a86a785/release-notes/ai/dev11-catmos-figure.json)
 
 ## Attribution and contributions
 
