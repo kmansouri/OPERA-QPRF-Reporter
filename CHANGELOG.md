@@ -36,11 +36,13 @@ Core exports the section 7 questions and their source records to a UTF-8 TSV alo
 
 The first key-free Core development build branches from v4.6.0. Section 7 calculates retained-neighbor error summaries for eligible continuous endpoints and selects record-specific follow-up questions. The supplied OPERA predictions and scientific reference library retain their original provenance.
 
-## v4.3.16 - Current cumulative release
+## v4.6.0
 
-This is the intended next regular release after public v4.2.1. Intermediate 4.3.x builds were development versions, not implied public releases or upgrade requirements. The actual publication date is assigned by GitHub when published.
+The Reporter added source-qualified PubChem observations, request records and configurable caching alongside offline HTML and PDF generation. This was the last stable release before Core 4.7.0. [Reporter 4.6.0 release and assets](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.6.0)
 
-See the [complete release notes](workflow/OPERA_QPRF_Core/data/RELEASE_NOTES_v4.3.16.md) for current behavior, final wording corrections, recorded native runs and limitations.
+## v4.3.16
+
+This cumulative release followed v4.2.1. See the [4.3.16 release notes](release-notes/RELEASE_NOTES_v4.3.16.md) for the features, wording corrections, recorded native runs and limitations of that version.
 
 Highlights since v4.2.1: offline supplied-SMILES target/neighbor structure-response figures; model-specific AD/confidence, descriptor and mechanism interpretation; retained-pair diagnostics; clearer provenance and combined reporting; gated PubChem context; accessible annotated workflow organization; staged native diagnostics and improved report-capture stability.
 
@@ -48,6 +50,4 @@ The final patch fixes the combined descriptor introduction and counts, model/ran
 
 ## Selected development milestones
 
-The [development history](docs/DEVELOPMENT_HISTORY.md) retains three main points: **v4.2.1** as the public baseline, **v4.3.8** as an unpublished reporting milestone and **v4.3.16** as the cumulative current release. Relevant later engineering work is summarized without inventing commits, old tags, release dates or prior public releases.
-
-Retain genuine existing repository commits and any earlier public release notes when applying this update.
+The [early development history](docs/DEVELOPMENT_HISTORY.md) describes the 3.x and 4.2.x snapshots. The [4.3.16 release notes](release-notes/RELEASE_NOTES_v4.3.16.md) describe later work, including structure-response figures and report-capture changes.

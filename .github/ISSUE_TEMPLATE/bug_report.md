@@ -6,7 +6,7 @@ labels: bug
 ---
 
 ## Version and environment
-Workflow version, KNIME version, OS and relevant extension versions:
+Which reporter did you use (Core, AI development or an earlier release)? Give the release tag or development commit, KNIME version, operating system and relevant extension versions.
 
 ## Reproduction
 GUI or batch, offline or online, combined or separate, selected input rows:

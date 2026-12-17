@@ -1,4 +1,18 @@
-# Publication packaging
+# Citing and reproducing a report
+
+## Core 4.7.0
+
+Cite **Kamel Mansouri, OPERA QPRF Core, version 4.7.0** and the tagged release. The release includes an importable KNIME workflow, a matching source ZIP and `SHA256SUMS`. The published workflow SHA-256 is `20db5b609983461d458dfcf83d5cd7e1200bff8668f2c0890c6dcd8583070338`. [Versioned citation metadata](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/v4.7.0/CITATION.cff) · [Core 4.7.0 release and assets](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0)
+
+In the methods or supplement, record the KNIME version, input OPERA CSV and source row, endpoint and run settings, including offline or online mode. Identify the OPERA executable and model version separately when known. The Core version identifies the software that prepared the report. [Core validation record](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/v4.7.0/release-notes/core/4.7.0.json)
+
+## Earlier releases and AI development
+
+For work performed with **Reporter 4.6.0**, use that release's workflow, source and checksums. The tagged root `VERSION` and `CITATION.cff` still display 4.3.16. Cite the 4.6.0 release directly. Its workflow manifest identifies the package as 4.6.0, and its tag preserves the earlier directory name, `workflow/OPERA_QPRF_Reporter`. [Reporter 4.6.0 release](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.6.0) · [Tagged 4.6.0 source](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/v4.6.0/workflow/OPERA_QPRF_Reporter)
+
+For work performed with the **AI development reporter**, identify the development version, exact commit and workflow checksum. If the run called a model, also record the provider and model identifier. A branch URL can move as work progresses. Link to the specific commit for reproducibility. [AI development branch](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/ai)
+
+## Historical snapshot packaging (3.0.0, 3.6.1 and 4.2.1)
 
 These source snapshots are prepared from archived workflows; original archives remain unchanged. Non-runtime reference slides are omitted where present, and authoring-machine paths in historical build metadata become portable provenance labels. All node settings and model assets are byte-identical to their original snapshot. Functional versions are unchanged.
 

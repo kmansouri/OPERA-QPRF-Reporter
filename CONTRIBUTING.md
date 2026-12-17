@@ -10,7 +10,9 @@ Say whether the issue affects the GUI, command line, offline mode, online mode, 
 
 ## Edit the workflow
 
-1. Work on a branch and import a copy into KNIME 5.4 with the documented extensions.
+Develop and test Core on `qprf/core`. Target contributor pull requests there. Tested milestones can stay on that branch until Core is ready for release and promotion to `main`. Changes to the experimental AI reporter or its companion belong on `qprf/ai`. When a feature developed there can run deterministically without a model or API key, port that specific change to Core and verify it against Core inputs and expected outputs. [Core development](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/core) · [AI development](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/ai)
+
+1. Import a copy of the workflow for the edition you are editing into KNIME 5.4 with the documented extensions.
 2. Make changes in the annotated section responsible for the behavior. Keep the root input component accessible.
 3. Check the imported prediction values, units, interval handling and neighbor evidence against the source cells. Confirm output placement and report grouping.
 4. Inspect both PDF and HTML output. Keep matching scientific content and structure-response figures in Section 4.
@@ -29,3 +31,5 @@ QMRF and model catalogue updates should identify the exact endpoint and source v
 ## Release changes
 
 Use a new version for a modified distributable. Document the native examples tested and retain a checksum for the `.knwf`. Avoid committing machine-specific execution logs, temporary output or local credentials. The released `.knwf` and the editable source must describe the same workflow.
+
+For a manuscript, cite the release tag and record the SHA-256 of the workflow used. For an AI development run, record the development version and exact commit. [Version and citation guidance](docs/PUBLICATION_NOTES.md)

@@ -12,6 +12,12 @@ These reports were generated offline with the released workflow in KNIME 5.4. Ea
 
 To reproduce CATMoS on its own, use the [one-row caffeine CSV](core-selected-findings/caffeine_CATMoS_input.csv). It contains the same fields and values as row 1 of the three-row range fixture. The public copies keep the CSV basenames and omit the local validation directories. [Report filenames and SHA-256 checksums](reports/v4.7.0/caffeine/PROVENANCE.json) · [Run the example in KNIME](../README.md#run-the-caffeine-example-in-knime)
 
+## Inputs for reproducing the Core checks
+
+- [Result-interpretation fixtures](core-result-interpretation/) contain OPERA input rows for checking report covers and figures. The [Core checks guide](../tools/core_review/README.md) identifies the synthetic controls.
+- [Selected-findings fixtures](core-selected-findings/) pair example inputs with expected TSV records for the source questions in Section 7.
+- [Published reports](reports/v4.7.0/caffeine/) contain the complete caffeine examples and their checksums. The [report gallery](https://kmansouri.github.io/OPERA-QPRF-Reporter/) serves the HTML and PDF copies from the `gh-pages` branch.
+
 ## Historical 4.3.16 examples
 
 The archived collection contains five **v4.3.16 offline separate-model PDFs** for one input record, 58-08-2. These are supplied native KNIME outputs from the repeat run: BP, CATMoS, LogP, MP and VP, totaling **94 pages**. They illustrate the available evidence and do not establish native execution of every covered endpoint or mode.

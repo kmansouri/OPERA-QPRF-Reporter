@@ -1,7 +1,0 @@
-{
-  "version": "4.7.0-dev.10",
-  "provider": "GroqCloud",
-  "model": "openai/gpt-oss-120b",
-  "parent_archive_sha256": "bb89a07da3bf286fda076afd88709f1e4410bb2d6e1c508c6675b05561cee4df",
-  "scope": "Phase-bound maximum-error comparison for Section 7. The separate workspace live validation records the result for the tested archive."
-}

@@ -1,5 +1,7 @@
 # Development history and snapshot provenance
 
+This history describes the early workflow snapshots through 4.2.1. Paths and validation status below belong to those snapshots. For the released Core workflow and its predecessor, see [Core 4.7.0](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0) and [Reporter 4.6.0](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.6.0).
+
 ## How to read this history
 
 This repository begins with selected snapshots of an existing workflow project. The version labels predate its initial Git publication. Creating one commit per retained snapshot provides an inspectable progression, but it does not reconstruct the original development commits, their authorship or their dates.
@@ -14,7 +16,7 @@ The recommended initial sequence is:
 | 3.6.1 | Shared native HTML/PDF presentation, GUI/CLI operation, tables and figures | Historical middle; later mechanism, coverage and performance improvements absent |
 | 4.2.1 | Constraint interpretation, validity guards, coverage inventory and presentation refinements | Current publication snapshot; final maintainer smoke/visual checks pending |
 
-Keep the expanded workflow at the same repository path in every snapshot commit:
+The early snapshots used this source path:
 
 ```text
 workflow/OPERA_QPRF_Reporter_NoPython/

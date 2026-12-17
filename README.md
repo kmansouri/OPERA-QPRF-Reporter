@@ -4,6 +4,19 @@
 
 The CSV is the only required input. Core runs offline without an API key or LLM. By default it writes one combined report per chemical. You can also select separate reports per endpoint or enable optional PubChem lookups. [Download the Core 4.7.0 workflow](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/download/v4.7.0/OPERA_QPRF_Core_KNIME54_v4.7.0.knwf) · [View the caffeine reports](#view-the-caffeine-reports) · [Run the caffeine example](#run-the-caffeine-example-in-knime) · [Release notes](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0)
 
+## Which version should I use?
+
+| Where to go | What you will find |
+| --- | --- |
+| [`main`](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/main) | The published Core workflow, user guide and example reports. The current release is [Core 4.7.0](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0). |
+| [`qprf/core`](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/core) | Development of the key-free Core reporter. Its editable KNIME project is `workflow/OPERA_QPRF_Core/`, the same path used on `main`. |
+| [`qprf/ai`](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/ai) | Development of the optional AI reporter, `4.7.0-dev.11`. Its editable project is `workflow/OPERA_QPRF_AI/`. This branch also provides the document-investigation companion and test records. |
+| [Version 4.6.0](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.6.0) | The pre-split reporter. The release retains the original KNIME archive, source ZIP and checksums. Its [tagged source](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/v4.6.0/workflow/OPERA_QPRF_Reporter) uses the historical project name. |
+
+The `gh-pages` branch serves the [public example reports](https://kmansouri.github.io/OPERA-QPRF-Reporter/).
+
+For a manuscript, cite the release you ran and record the KNIME and OPERA versions separately. If you used an AI development build, record its full commit SHA and workflow checksum. [Core citation metadata](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/v4.7.0/CITATION.cff) · [Workflow directory guide](workflow/README.md)
+
 ## View the caffeine reports
 
 Open a complete report in your browser before running KNIME. Core 4.7.0 generated these examples offline for caffeine (CAS 58-08-2). Start on page 1 for the interpretation, then use Figure 2 to compare the target with its ranked neighbors.
@@ -78,7 +91,7 @@ The [usage guide](docs/USAGE.md) gives the KNIME batch arguments for Core. A bui
 
 ## Optional AI development workflow
 
-The AI reporter **4.7.0-dev.11** is maintained on the `qprf/ai` development branch. It offers local prompt preparation and optional provider-assisted draft text. The Core release runs independently of that workflow. [AI branch](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/ai) · [Dev.11 test record](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/d1ba1f6033771a8b782e229a857226cb6a86a785/release-notes/ai/dev11-catmos-figure.json)
+The AI reporter **4.7.0-dev.11** is maintained on the `qprf/ai` development branch. It offers local prompt preparation and optional provider-assisted draft text. The Core release runs independently of that workflow. [AI branch](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/ai) · [Dev.11 workflow, companion and checksums](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/ai/packages/ai) · [Dev.11 test record](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/d1ba1f6033771a8b782e229a857226cb6a86a785/release-notes/ai/dev11-catmos-figure.json)
 
 ## Attribution and contributions
 

@@ -1,6 +1,0 @@
-{
-  "version": "4.7.0-dev.10",
-  "report_renderer_and_report_layout_changed": true,
-  "new_graph_UI_nodes": "Source-row join and endpoint-specific accepted review in section 7.",
-  "inherited_native_report_acceptance": "4.6.0 only; not acceptance of this development build"
-}

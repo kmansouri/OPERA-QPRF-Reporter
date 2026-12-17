@@ -1,8 +1,0 @@
-group,heading,urlencoded_heading,endpoints_regex
-experimental_properties,Experimental Properties,Experimental%20Properties,AOH|BCF|BioDeg|BP|HL|KM|KOA|Koc|LogP|MP|ReadyBiodeg|VP|WS|CATMoS
-environmental_summary,Environmental Fate / Exposure Summary,Environmental%20Fate%20%2F%20Exposure%20Summary,AOH|BCF|BioDeg|KM|KOA|Koc|ReadyBiodeg
-mechanism_of_action,Mechanism of Action,Mechanism%20of%20Action,CATMoS
-metabolism_metabolites,Metabolism/Metabolites,Metabolism%2FMetabolites,CATMoS
-environmental_fate,Environmental Fate,Environmental%20Fate,AOH|BCF|BioDeg|KM|KOA|Koc|ReadyBiodeg
-environmental_biodegradation,Environmental Biodegradation,Environmental%20Biodegradation,BioDeg|ReadyBiodeg
-environmental_abiotic_degradation,Environmental Abiotic Degradation,Environmental%20Abiotic%20Degradation,AOH|BioDeg|ReadyBiodeg

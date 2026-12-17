@@ -8,7 +8,7 @@ The fourteen profiles cover AOH, BCF, BioDeg, BP, HL, KM, KOA, Koc, LogP, MP, Re
 
 ## Case inventory
 
-The [coverage CSV](../workflow/OPERA_QPRF_Reporter_NoPython/data/INTERPRETATION_COVERAGE.csv) and accompanying JSON/README contain 73 entries: 58 covered cases/profiles, six fixes in 4.2.1, eight documented limits and one deferred-scope entry. These are inventory entries, not a claim of 73 independent end-to-end tests or coverage of every possible chemical mechanism.
+The historical [coverage CSV](../workflow/OPERA_QPRF_Core/data/INTERPRETATION_COVERAGE.csv) inventories 73 entries across 58 covered cases or profiles, six fixes in 4.2.1, eight documented limits and one deferred case. For the endpoints and report checks exercised in Core 4.7.0, see the [stable validation record](../release-notes/core/4.7.0.json).
 
 | Status | Meaning |
 |---|---|

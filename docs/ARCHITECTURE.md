@@ -36,7 +36,7 @@ Keep that distinction when editing XML: absence of an unnecessary empty binding 
 
 ## Assets and interpretation logic
 
-Keep `workflow/OPERA_QPRF_Reporter_NoPython/data/` under version control. It contains required model profiles, mappings, QMRFs and report seeds. In particular:
+Keep the [Core workflow data directory](../workflow/OPERA_QPRF_Core/data/) under version control. Relative to the workflow root, the following files supply model profiles, field mappings and interpretation records.
 
 - `data/assets/model_metadata.csv`: model-level prose, validation, descriptor rationale and references.
 - `data/assets/model_descriptors.csv` and field maps: descriptor definitions and source-field correspondence.
