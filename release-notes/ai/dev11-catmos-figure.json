@@ -1,0 +1,136 @@
+{
+  "edition": "AI",
+  "version": "4.7.0-dev.11",
+  "status": "passed",
+  "archive": "OPERA_QPRF_Reporter_KNIME54_v4.7.0-dev.11.knwf",
+  "archive_sha256": "9cd0f52a647ef6d6e3adf43e7adfab9a2b773ade04f06ff0c6b245c5dd09b8b6",
+  "workflow_path": "workflow/OPERA_QPRF_Reporter",
+  "parent_version": "4.7.0-dev.10",
+  "integrity": {
+    "previous_workflow_sha256": "c665d85792b6dcf0aab14a1dca75a10e226de3cb7c69a04052f3678ab1622bd3",
+    "workflow_sha256": "9cd0f52a647ef6d6e3adf43e7adfab9a2b773ade04f06ff0c6b245c5dd09b8b6",
+    "workflow_members": 1114,
+    "verified_manifest_file_hashes": 1113,
+    "changed_members": [
+      "data/README.md",
+      "data/VALIDATION_SUMMARY.json",
+      "data/build_manifest.json",
+      "data/layout_manifest.json",
+      "n10012/n337/settings.xml",
+      "n10015/n6002/settings.xml",
+      "n10015/n6003/settings.xml",
+      "workflow-metadata.xml",
+      "workflow.knime"
+    ],
+    "upstream_core_renderer_sha256": "6234c01062e97277b6094a51aa6084344715e04bcc653614e0b640fa0bb33b7f",
+    "ai_renderer_sha256": "6a469ad6418c52c534775f889b85b42085efba6b68b152e3b66970bb4d6468e3"
+  },
+  "core_reference": {
+    "version": "4.7.0-rc.1",
+    "archive_sha256": "4d4c95883a4adab430e686b566359c8312ccbe8a99000e582048c60dc1cf251c"
+  },
+  "fixture": "examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv",
+  "fixture_sha256": "101f8d26e6bf68c577009b166b9aa152de40bc771002052cece57f8447a8be89",
+  "platform": "KNIME Analytics Platform 5.4.0, separate application copy with private workspace, configuration, p2 and temporary directory",
+  "native_exit": 0,
+  "original_install_inventory_unchanged": true,
+  "llm_mode": "prepare",
+  "internet_mode": "offline",
+  "preflight_response_status_by_row": [
+    "not_requested",
+    "not_requested",
+    "not_requested"
+  ],
+  "original_caffeine_row": 1,
+  "synthetic_control_rows": [
+    2,
+    3
+  ],
+  "archive_reproduced_from_source": true,
+  "cases": [
+    {
+      "source_row": 1,
+      "pdf_figure_page": 11,
+      "experimental_intervals": {
+        "CATMoS_LD50_exp": [
+          280,
+          368
+        ],
+        "LD50_Exp_neighbor_1": [
+          280,
+          368
+        ]
+      },
+      "html_sha256": "21cd101ebad5ad18212707343ea067ad6eb403f8d26db027dd61331626b724d6",
+      "raw_html_sha256": "d0c5fc110a9f787d7419c2718bf97c8134183412978275d916395caf7cceb96c",
+      "pdf_sha256": "a737a010e3840bacae7366bf8d7f2acdc49a033fa4a64561f1508578ff8fc7be",
+      "rendered_page_sha256": "b58fbdb279e05bbf138d23c08f610c5f208255e5e0b06dc1225350a9f0f12a62",
+      "observed_color": "#123F63",
+      "prediction_color": "#D87922",
+      "checks": "Both HTML SVGs and native PDF pixels checked for cap/shaft presence, shared scale and lane; exact, missing and one-sided values distinguished.",
+      "raw_and_styled_chart_elements_identical_to_core": true,
+      "entire_pdf_figure_page_pixel_identical_to_core": true,
+      "figure_subtree_sha256": "f2a3805417fc41931396fe9cd5648a8d8d15435ba92b3edaf2b826b7aa623c26"
+    },
+    {
+      "source_row": 2,
+      "pdf_figure_page": 11,
+      "experimental_intervals": {
+        "CATMoS_LD50_exp": [
+          18,
+          38
+        ],
+        "LD50_Exp_neighbor_1": [
+          800,
+          1300
+        ]
+      },
+      "html_sha256": "a0e5078de914e63efb3a8f43e16e866d1f2509518ab65793886fa41569f7ffa0",
+      "raw_html_sha256": "f6732c7a67c5660b5ef795088e3e5245e73cf6794683518bfccd2325681de34f",
+      "pdf_sha256": "53075d925fe2f08072213def49711405db1002b27a3def09f955695e9eb9d066",
+      "rendered_page_sha256": "24613f7526b59128d9b18a474e818e8b689fdfaec693c5e215e1d5e91477a785",
+      "observed_color": "#123F63",
+      "prediction_color": "#D87922",
+      "checks": "Both HTML SVGs and native PDF pixels checked for cap/shaft presence, shared scale and lane; exact, missing and one-sided values distinguished.",
+      "raw_and_styled_chart_elements_identical_to_core": true,
+      "entire_pdf_figure_page_pixel_identical_to_core": true,
+      "figure_subtree_sha256": "56990631496736e8ab12e6a73e6a1172ba311a29c0c7d729628fa16d108a168e"
+    },
+    {
+      "source_row": 3,
+      "pdf_figure_page": 11,
+      "experimental_intervals": {
+        "LD50_Exp_neighbor_1": [
+          120,
+          149
+        ],
+        "LD50_Exp_neighbor_2": [
+          151,
+          190
+        ],
+        "LD50_Exp_neighbor_3": [
+          210,
+          233
+        ],
+        "LD50_Exp_neighbor_4": [
+          320,
+          333
+        ],
+        "LD50_Exp_neighbor_5": [
+          920,
+          1000
+        ]
+      },
+      "html_sha256": "73f5afb8f1085f671d478b4b9802a6900cb4bc806835f6aec5c6e2cc74da93ab",
+      "raw_html_sha256": "f6bb0d1dbadfd29ecd73ecd8eeb9bc6ebf019809d12c2274286981881ed33283",
+      "pdf_sha256": "be1c2e7d6c73b1f0af1b01597c63e0322a2656ca4554e6a290f8a4e503683af3",
+      "rendered_page_sha256": "6fa50d25b38a69b4cda0b700f52c708d2f517279d0e47a8aa2b41803b6e62b17",
+      "observed_color": "#123F63",
+      "prediction_color": "#D87922",
+      "checks": "Both HTML SVGs and native PDF pixels checked for cap/shaft presence, shared scale and lane; exact, missing and one-sided values distinguished.",
+      "raw_and_styled_chart_elements_identical_to_core": true,
+      "entire_pdf_figure_page_pixel_identical_to_core": true,
+      "figure_subtree_sha256": "242cfb1a57f849a934b97f873853f35dee8af2ea0004f0f134c5e78a1d799a5d"
+    }
+  ]
+}

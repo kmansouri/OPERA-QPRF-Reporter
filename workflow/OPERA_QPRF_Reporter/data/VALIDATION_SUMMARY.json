@@ -1,7 +1,7 @@
 {
-  "version": "4.7.0-dev.10",
+  "version": "4.7.0-dev.11",
   "provider": "GroqCloud",
   "model": "openai/gpt-oss-120b",
-  "parent_archive_sha256": "bb89a07da3bf286fda076afd88709f1e4410bb2d6e1c508c6675b05561cee4df",
-  "scope": "Phase-bound maximum-error comparison for Section 7. The separate workspace live validation records the result for the tested archive."
+  "parent_archive_sha256": "c665d85792b6dcf0aab14a1dca75a10e226de3cb7c69a04052f3678ab1622bd3",
+  "scope": "Offline CATMoS Figure 2 comparison against Core 4.7.0-rc.1, with AI prepare mode. See release-notes/ai/dev11-catmos-figure.json in the source repository for validation of the packaged archive."
 }

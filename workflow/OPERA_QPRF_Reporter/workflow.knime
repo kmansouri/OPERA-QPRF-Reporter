@@ -1203,7 +1203,7 @@
         </config>
     </config>
     <entry key="name" type="xstring" value="OPERA_QPRF_Reporter_v4.6.0" />
-    <entry key="customDescription" type="xstring" value="OPERA QPRF Reporter 4.7.0-dev.10. KNIME computes local neighbor diagnostics; accepted Groq assessor reviews appear in the report." />
+    <entry key="customDescription" type="xstring" value="OPERA QPRF Reporter 4.7.0-dev.11. KNIME computes local neighbor diagnostics; accepted Groq assessor reviews appear in the report." />
     <config key="connections">
         <config key="connection_0">
             <entry key="sourceID" type="xint" value="1" />

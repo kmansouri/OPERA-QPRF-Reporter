@@ -1,6 +1,6 @@
 {
-  "version": "4.7.0-dev.10",
+  "version": "4.7.0-dev.11",
   "report_renderer_and_report_layout_changed": true,
-  "new_graph_UI_nodes": "Source-row join and endpoint-specific accepted review in section 7.",
+  "new_graph_UI_nodes": "No graph nodes added. Figure 2 plots bounded experimental CATMoS LD50 intervals on the shared response axis.",
   "inherited_native_report_acceptance": "4.6.0 only; not acceptance of this development build"
 }

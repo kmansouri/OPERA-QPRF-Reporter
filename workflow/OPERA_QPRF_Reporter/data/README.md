@@ -1,4 +1,4 @@
-# OPERA QPRF Reporter 4.7.0-dev.10
+# OPERA QPRF Reporter 4.7.0-dev.11
 
 Import the workflow in KNIME Analytics Platform 5.4. In **Input and options**, select the OPERA prediction CSV and the report options. Leave the root variable `llm_mode` blank to use the form selection.
 
@@ -13,3 +13,5 @@ Validation checks the response structure, references and protected values. Revie
 For supported continuous endpoints, KNIME computes descriptive comparisons from retained, eligible observed/stored neighbor pairs. They include mean absolute error, the largest individual contribution, a sensitivity calculation and, when available, a uniquely identified reversal in observed and stored ordering. The original neighbor set and OPERA prediction remain authoritative. A request-specific short ID maps back to each canonical fact before validation. Prose is a draft for scientific review.
 
 For a uniquely identified largest neighbor error with a retained comparison after exclusion, the review binds the before-exclusion maximum, excluded neighbor rank and after-exclusion maximum to distinct calculated facts. Section 7 uses KNIME's comparison sentence. An incompatible comparison is rejected.
+
+CATMoS Figure 2 draws a blue whisker between the two reported experimental LD50 bounds for the target or any of the five neighbors. Exact observations use a blue dot. One-sided limits keep their printed qualifier and missing values have no mark. The target prediction range uses a separate orange bar.

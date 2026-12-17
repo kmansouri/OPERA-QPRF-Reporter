@@ -4,9 +4,13 @@ Generate QSAR Prediction Reporting Format (QPRF) reports from existing OPERA pre
 
 ## AI development branch
 
-This checkout contains the tested **v4.7.0-dev.10** AI workflow. Its default mode produces the standard report. Choose `prepare` to inspect the evidence locally, or explicitly choose `online` for a provider-assisted draft with a masked key prompt. Section 7 labels an accepted draft. Cancelling the key prompt or rejecting a response preserves the standard report.
+This checkout contains the **v4.7.0-dev.11** AI workflow. CATMoS Figure 2 uses blue whiskers for reported target and neighbor experimental LD50 ranges. The separate orange bar shows the exported target prediction range. Its default mode produces the standard report. Choose `prepare` to inspect the evidence locally, or explicitly choose `online` for a provider-assisted draft with a masked key prompt. Section 7 labels an accepted draft. Cancelling the key prompt or rejecting a response preserves the standard report.
 
-The [source-document investigation pilot](tools/ai/investigation/README.md) uses an assessor-selected finding and excerpts. The [caffeine replay](examples/ai-investigation/caffeine/README.md) runs offline. To reproduce the dev.10 archive from this checkout, run `python tools/ai/dev10_baseline.py reproduce <new-output.knwf>` in a maintainer environment. The expected digest is recorded in the [baseline provenance](release-notes/ai/dev10-baseline.json).
+The [source-document investigation pilot](tools/ai/investigation/README.md) uses an assessor-selected finding and excerpts. The [caffeine replay](examples/ai-investigation/caffeine/README.md) runs offline. Build the current reporter with `python tools/ai/package_reporter.py <new-output.knwf>`. The [CATMoS acceptance record](release-notes/ai/dev11-catmos-figure.json) identifies the tested archive. To reproduce the historical dev.10 archive, run `python tools/ai/dev10_baseline.py reproduce <new-output.knwf>` in a maintainer environment. The expected digest is recorded in the [baseline provenance](release-notes/ai/dev10-baseline.json).
+
+### Reproduce the CATMoS figure check
+
+In KNIME 5.4, select the [three-row CATMoS input](examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv), all three rows, separate reports, offline PubChem and optional AI interpretation **prepare**. Compare Figure 2 in each styled HTML and PDF. Row 1 retains the caffeine target and rank 1 experimental interval of 280–368 mg/kg. Rows 2 and 3 are synthetic controls for axis expansion, one-sided and missing values, exact observations, and intervals at all five neighbor ranks.
 
 ## Stable Core release
 
