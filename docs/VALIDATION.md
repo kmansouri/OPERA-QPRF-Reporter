@@ -2,7 +2,7 @@
 
 ## Core 4.7.0
 
-Use the [stable archive acceptance record](../release-notes/core/4.7.0.json) to identify the tested workflow by its SHA-256 digest, check the native KNIME 5.4 results and compare source rows to their generated reports.
+The stable 4.7.0 archive passed two offline KNIME 5.4 batches in a separate application copy. They produced 17 HTML/PDF report pairs covering the 14 endpoint families and three CATMoS figure cases. The stable Figure 2 graphics matched RC.1 in all 17 styled HTML reports. The three complete CATMoS figure pages matched the reviewed PDF pages pixel for pixel. Both runs reproduced the selected-findings TSVs, and the installed KNIME inventory matched before and after. The [stable archive acceptance record](../release-notes/core/4.7.0.json) identifies the final archive, test inputs and output digests.
 
 ## Core development and release-candidate checks
 

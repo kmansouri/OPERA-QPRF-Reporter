@@ -1,0 +1,635 @@
+{
+  "schema": "qprf.core.stable.acceptance.1",
+  "edition": "Core",
+  "version": "4.7.0",
+  "status": "passed",
+  "archive": "OPERA_QPRF_Core_KNIME54_v4.7.0.knwf",
+  "archive_sha256": "20db5b609983461d458dfcf83d5cd7e1200bff8668f2c0890c6dcd8583070338",
+  "html_pdf_pairs": 17,
+  "archive_promotion": {
+    "stable_archive_sha256": "20db5b609983461d458dfcf83d5cd7e1200bff8668f2c0890c6dcd8583070338",
+    "rc_archive_sha256": "4d4c95883a4adab430e686b566359c8312ccbe8a99000e582048c60dc1cf251c",
+    "rc_source_snapshot": "41850b0c40fd1183ff9852ed7c53e9d5ad249bdb",
+    "archive_members": 1069,
+    "manifest_hashes_checked": 1068,
+    "modified_members": [
+      "data/build_manifest.json",
+      "data/README.md",
+      "n10015/n6002/settings.xml",
+      "n10015/n6003/settings.xml",
+      "workflow-metadata.xml",
+      "workflow.knime"
+    ],
+    "unchanged_members": 1063,
+    "comparison": "Five members differ only in displayed version strings. The sixth member is the refreshed build manifest and provenance. All remaining members are byte-for-byte identical.",
+    "graph_count": 34,
+    "native_node_count": 768,
+    "connections": 988
+  },
+  "fixture_selection": {
+    "separate": {
+      "source": "Local OPERA export, five rows",
+      "selected_source_rows": [
+        1
+      ]
+    },
+    "catmos": {
+      "source": "examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv",
+      "selected_source_rows": [
+        1,
+        2,
+        3
+      ],
+      "synthetic_controls": [
+        2,
+        3
+      ]
+    }
+  },
+  "selected_findings_sha256": {
+    "separate": "572c19ba19b21b1a58bfa0f0859b1d6bde9624a1eb83df7ee91017dd11bb8456",
+    "catmos": "b70f9d5fe874ae9cf5e8e100dfe3cd9c1e19da94d600b44d0162e223c28d2ee1"
+  },
+  "native_acceptance": {
+    "schema": "qprf.core.stable.native.1",
+    "workflow_sha256": "20db5b609983461d458dfcf83d5cd7e1200bff8668f2c0890c6dcd8583070338",
+    "runtime": "KNIME Analytics Platform 5.4.0 on Windows; offline. Used the independent physical application copy from RC verification, with new workspaces, configuration, p2 and scratch directories for each stable batch.",
+    "original_install_before_after": [
+      "bce73b6ca5e6875f07e9e4f0c114a6022cf86dbf3e92e661306a089a681c6da7",
+      88553
+    ],
+    "original_install_unchanged": true,
+    "html_pdf_pairs": 17,
+    "catmos_native_exit": 0,
+    "all14_native_exit": 0,
+    "fixture_sha256": {
+      "catmos": "101f8d26e6bf68c577009b166b9aa152de40bc771002052cece57f8447a8be89",
+      "separate": "b743ea4c30bce74fcdd9d710b835ba851eeb25dfe790ab88eb88f1832792d97e"
+    },
+    "catmos_figures": [
+      {
+        "source_row": 1,
+        "pdf_figure_page": 11,
+        "experimental_intervals": {
+          "CATMoS_LD50_exp": [
+            280,
+            368
+          ],
+          "LD50_Exp_neighbor_1": [
+            280,
+            368
+          ]
+        },
+        "html_sha256": "94a91b2973662412749f875999c11d854c2df64197911df15e094293aa913d05",
+        "raw_html_sha256": "8d2a275343e137216c21c93ce5f395f58c06a568f39f6ed5f55706e56b7332d8",
+        "pdf_sha256": "ae8fa00fdefe8d6e0b07d4aa195211026f3ad4b068863f60369c6d00be72b890",
+        "rendered_page_sha256": "b58fbdb279e05bbf138d23c08f610c5f208255e5e0b06dc1225350a9f0f12a62",
+        "observed_color": "#123F63",
+        "prediction_color": "#D87922",
+        "checks": "Both HTML SVGs and native PDF pixels checked for cap/shaft presence, shared scale and lane; exact, missing and one-sided values distinguished.",
+        "core7_selected_findings_identical": true,
+        "rendered_figure_page_pixel_identical_to_rc1": true
+      },
+      {
+        "source_row": 2,
+        "pdf_figure_page": 11,
+        "experimental_intervals": {
+          "CATMoS_LD50_exp": [
+            18,
+            38
+          ],
+          "LD50_Exp_neighbor_1": [
+            800,
+            1300
+          ]
+        },
+        "html_sha256": "0f91390796909e1d49ff215bb61cc7d892f17ae3a5c73a6ca2d86557fa613372",
+        "raw_html_sha256": "ede82889d95817ce09d84830a43367cf559722acbef63b9de330d77839380d5d",
+        "pdf_sha256": "965fdcc5e9e790317eecb0e2bd9dabd1bc3c7cfdd1535296e496d92a5faed34c",
+        "rendered_page_sha256": "24613f7526b59128d9b18a474e818e8b689fdfaec693c5e215e1d5e91477a785",
+        "observed_color": "#123F63",
+        "prediction_color": "#D87922",
+        "checks": "Both HTML SVGs and native PDF pixels checked for cap/shaft presence, shared scale and lane; exact, missing and one-sided values distinguished.",
+        "rendered_figure_page_pixel_identical_to_rc1": true
+      },
+      {
+        "source_row": 3,
+        "pdf_figure_page": 11,
+        "experimental_intervals": {
+          "LD50_Exp_neighbor_1": [
+            120,
+            149
+          ],
+          "LD50_Exp_neighbor_2": [
+            151,
+            190
+          ],
+          "LD50_Exp_neighbor_3": [
+            210,
+            233
+          ],
+          "LD50_Exp_neighbor_4": [
+            320,
+            333
+          ],
+          "LD50_Exp_neighbor_5": [
+            920,
+            1000
+          ]
+        },
+        "html_sha256": "5c03a378b734fd9e43dedecad0b7f622ff5d4ad24672f94cf8f33d4ff8e71a9c",
+        "raw_html_sha256": "0117d839e2150ef826a0e8b888388f9011bfe53be53e055ae01e699677386230",
+        "pdf_sha256": "4ecdbd3ad3859cf1699570f9f4e23e5a7c21b6ba0607c461f5b8f71f643df8a4",
+        "rendered_page_sha256": "6fa50d25b38a69b4cda0b700f52c708d2f517279d0e47a8aa2b41803b6e62b17",
+        "observed_color": "#123F63",
+        "prediction_color": "#D87922",
+        "checks": "Both HTML SVGs and native PDF pixels checked for cap/shaft presence, shared scale and lane; exact, missing and one-sided values distinguished.",
+        "rendered_figure_page_pixel_identical_to_rc1": true
+      }
+    ],
+    "endpoint_regression": {
+      "native_exit": 0,
+      "seconds": 237,
+      "fixture_sha256": "b743ea4c30bce74fcdd9d710b835ba851eeb25dfe790ab88eb88f1832792d97e",
+      "html_pdf_pairs": 14,
+      "reports": [
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "AOH": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                3,
+                5
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "BCF": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                1,
+                4
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "BioDeg": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                2,
+                3,
+                4
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "BP": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                1
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 21,
+          "endpoints": {
+            "CATMoS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [],
+              "valid_calls_checked": 4,
+              "missing_or_invalid_calls_checked": 0,
+              "prediction_range_checked": true,
+              "observation_relations_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "HL": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                2,
+                4
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "KM": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                1,
+                4
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 17,
+          "endpoints": {
+            "KOA": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                3,
+                4
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "Koc": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                3,
+                4
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "LogP": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                1,
+                5
+              ],
+              "existing_cover_checked": true
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "MP": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                3,
+                5
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "ReadyBiodeg": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                1
+              ],
+              "existing_cover_checked": true
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 19,
+          "endpoints": {
+            "VP": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                1,
+                2
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        },
+        {
+          "row": 1,
+          "pdf_pages": 18,
+          "endpoints": {
+            "WS": {
+              "cover_pdf_pages": [
+                1
+              ],
+              "complete_paragraphs_on_cover": true,
+              "ranks_linked": [
+                2,
+                3
+              ],
+              "response_scale_and_context": true,
+              "numeric_prediction": true,
+              "experimental_form": "unavailable",
+              "valid_prediction_range": true,
+              "exact_measurement_vs_range_checked": false
+            }
+          }
+        }
+      ],
+      "core7_identical_evidence_figures": {
+        "input_QPRF_row_1_AOH_styled.html": "e8efc78890a3d2edd650d293fc67bbc4fbf3600d8cb9cef225c41796998da210",
+        "input_QPRF_row_1_BCF_styled.html": "1be08773691d437c00a6df52a38573d50fcb64b6664567639718adb2a8fd9511",
+        "input_QPRF_row_1_BioDeg_styled.html": "97289e6140a11df769e3aeb342703682ad1e74d7a70c22513e1f8bbb73f0b03a",
+        "input_QPRF_row_1_BP_styled.html": "2e3d4a067e1871d1bc413b826bf3fba0bd63eccf94cd96599f0606fac4f65043",
+        "input_QPRF_row_1_CATMoS_styled.html": "0fc29da29ed12d6161929bbd0a0f03b96554c4409c949603b6398f58e2f28625",
+        "input_QPRF_row_1_HL_styled.html": "bfdd71d1a4d998d0db0cfef97e4cf263895b44d3fb73066a659f6720d7711a4a",
+        "input_QPRF_row_1_KM_styled.html": "fde55dbcb0768ce47a11cf1e9a76fff5c64a30fa051444eb46b5df8429e33f68",
+        "input_QPRF_row_1_KOA_styled.html": "2232015181e45a32b136ce8cd36bdfd0854cfefb9218d06b5b2cae7832f6f0db",
+        "input_QPRF_row_1_Koc_styled.html": "c2a08608fd073c5131489356b27e8ec526f7ad2e9bfbaa00372ad5af4b646aa3",
+        "input_QPRF_row_1_LogP_styled.html": "e79efb1d22eb64dd953011ea1c2e50378f3479202411cf01d428a0754da7af25",
+        "input_QPRF_row_1_MP_styled.html": "257995ad4fea70d33c4c18c03a5bb628dc6bfa8c70dda62732594dbe336bad3b",
+        "input_QPRF_row_1_ReadyBiodeg_styled.html": "4e9131cee3f20c9636dc098c9025ac3cc24b24f7d06435f55aa9ad1e7d55ac54",
+        "input_QPRF_row_1_VP_styled.html": "90fcf35120340ab2762970635f3910b66b066bbc668445a84f062b1b5d960374",
+        "input_QPRF_row_1_WS_styled.html": "c964df39b9a0481892761501bf90da7c838631549f6039e52a912b1402e9ce47"
+      }
+    },
+    "version": "4.7.0",
+    "status": "passed",
+    "reviewed_candidate": "4.7.0-rc.1",
+    "reviewed_workflow_sha256": "4d4c95883a4adab430e686b566359c8312ccbe8a99000e582048c60dc1cf251c",
+    "stable_build_label_checked_html_and_pdf": true,
+    "html_figure2_identical_to_rc1": 17,
+    "selected_findings_identical_to_rc1": [
+      "catmos",
+      "separate"
+    ],
+    "output_digests": [
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_AOH",
+        "styled_html_sha256": "286264f3279819c3829a0249b60628f4f2ce28241b776cbde0f6ad99ed73a15b",
+        "report_html_sha256": "b77e47f034a947c57135dd77d348bf9dccb64510e7dac7af6d90fa5b5b651b2c",
+        "pdf_sha256": "117702bc519e9888663873d5a18663bcde82beab627f4a9382821d2b972fbf72",
+        "figure2_svg_sha256": "e8efc78890a3d2edd650d293fc67bbc4fbf3600d8cb9cef225c41796998da210"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_BCF",
+        "styled_html_sha256": "5464352f02a188a8eecc08f8f73c1dd8b6122cbfaf125a5f9827fa600f3d902f",
+        "report_html_sha256": "84b3fff05b8ed68b5f662e6266b429f9298ab367b817232bd5f52fdba01660ff",
+        "pdf_sha256": "bff28e2b7df540e404a5ef936744430cea27fba5428d5798d5e12ac68d547be4",
+        "figure2_svg_sha256": "1be08773691d437c00a6df52a38573d50fcb64b6664567639718adb2a8fd9511"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_BioDeg",
+        "styled_html_sha256": "cc28b855b233ab7702d5c6bca8ff4bf3a4531ac2f75d633f5dd8e3aa137b2226",
+        "report_html_sha256": "76b0ae4a87c4297ba41f5fa10239c8545a3c0d2c6e68034b2c16540cb143c4e4",
+        "pdf_sha256": "16f2815b795f49f036db63de34cea527a1cd6d2833c90c8b399d81657b97d249",
+        "figure2_svg_sha256": "97289e6140a11df769e3aeb342703682ad1e74d7a70c22513e1f8bbb73f0b03a"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_BP",
+        "styled_html_sha256": "0881820af1a1c8037daeb30a0ae2f93c0ebba8d6a99d0f9a911f9cf96f668a18",
+        "report_html_sha256": "3ad87af918164fa4f5e2686008ed9588bed9a6e9b472e3bec316052c107ef5c8",
+        "pdf_sha256": "3b82c775cf299aeecf5059617f3a84d17cf22d1bcce73dbb96156a5644b6aa6d",
+        "figure2_svg_sha256": "2e3d4a067e1871d1bc413b826bf3fba0bd63eccf94cd96599f0606fac4f65043"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_CATMoS",
+        "styled_html_sha256": "1cc0d8e60c058bcab1e4ded3fc20c8985aaa34ff219cb2b4e657fcab78293894",
+        "report_html_sha256": "06988ce504f400e96314fcadebc48aed8195aa0205afba048604dc0bfe18ff13",
+        "pdf_sha256": "4c24cfada6aa962b64fef6bd6ed2647b9fd6f308ff2fab6e141070005bd9083f",
+        "figure2_svg_sha256": "0fc29da29ed12d6161929bbd0a0f03b96554c4409c949603b6398f58e2f28625"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_HL",
+        "styled_html_sha256": "5f0e01ae62101e2b1c49dcc9501cab4ad6db030a9564ed5d6ba5d04e1dbd113b",
+        "report_html_sha256": "56605b34165103c0ea5349fa06fbd5f1e48b93432c14e1cb07b3debeea27274b",
+        "pdf_sha256": "e335b063a38d6bbf0e3fc60f4d759440cc44e60ffeb9ee606722c63a26b7864c",
+        "figure2_svg_sha256": "bfdd71d1a4d998d0db0cfef97e4cf263895b44d3fb73066a659f6720d7711a4a"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_KM",
+        "styled_html_sha256": "8f4c858d9fc95d938206d5b7dee625c7f64e51b3f56d91902767828f8e1bf04f",
+        "report_html_sha256": "52d552e5fff02a526bf78e4ac366e1086bd1111c08840cada1b51a05d2ef17c4",
+        "pdf_sha256": "58842c6c6efc958d5e313eee8ff01fa6dc0eafc8c9291f2f014ef9d5f536cd60",
+        "figure2_svg_sha256": "fde55dbcb0768ce47a11cf1e9a76fff5c64a30fa051444eb46b5df8429e33f68"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_KOA",
+        "styled_html_sha256": "9c90e98fe463177303ebb28a98b8cb7fc6abd214aa0f7de0f9c343eea0e985f1",
+        "report_html_sha256": "28343097c048d99e8d61ba21e765250e733a7c61f2346bee52255ff5f0e09047",
+        "pdf_sha256": "4e543de91962d023805329ae87afd1a4ff3a4419d09638b5fd4209d958c8573c",
+        "figure2_svg_sha256": "2232015181e45a32b136ce8cd36bdfd0854cfefb9218d06b5b2cae7832f6f0db"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_Koc",
+        "styled_html_sha256": "3dee5a59d6c2f3be43bb35691bc6bb02852ce5d780cd71bb97b0c8851f95dbea",
+        "report_html_sha256": "cf219744700f1f02b150e5d56afc75cbc334b708fae14fdfc107765977c8b7fc",
+        "pdf_sha256": "6b5bb28434df123ddb6a1fe169b05fddc22fe9e802c345e77e190cf7fdfc2e1d",
+        "figure2_svg_sha256": "c2a08608fd073c5131489356b27e8ec526f7ad2e9bfbaa00372ad5af4b646aa3"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_LogP",
+        "styled_html_sha256": "bcdb745c7fcf09a05412c46cacf5308f2caa329f781dc981b2c52a65656262cc",
+        "report_html_sha256": "792c6c3df62a5f3736792bc5bfb0aa42560c813ab38008f7f7a46e048b5ee4b8",
+        "pdf_sha256": "ece08a985bc37a235df86ce6e4cf02fdcc07f0395059749a15a2d6736d9c5474",
+        "figure2_svg_sha256": "e79efb1d22eb64dd953011ea1c2e50378f3479202411cf01d428a0754da7af25"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_MP",
+        "styled_html_sha256": "558d93a1710edf66abe1d4f30b8cc226e2e3dc1dd7d907efd7723d6cc0f3072f",
+        "report_html_sha256": "5d98dae5428deafb265738ba2bb97697c32f4e6f688d37ae7e56cfc86097f028",
+        "pdf_sha256": "e627f3a4a02c844245c4cdfd511fe283ee009259290053a9a7422bde96c2c938",
+        "figure2_svg_sha256": "257995ad4fea70d33c4c18c03a5bb628dc6bfa8c70dda62732594dbe336bad3b"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_ReadyBiodeg",
+        "styled_html_sha256": "10ed15f2510a29e870b9a0466cfc1703f3c90a199d48fe4bf9335fea4829af9d",
+        "report_html_sha256": "79e6f92f8be3ebca787e5bb0ef0d54a8f4087c71085c447ae5402697c0970b5c",
+        "pdf_sha256": "a15dc5d9c08df8a9225858b8ee59cb46f6efbc0e4c3a038f9cdcf093d8d075ff",
+        "figure2_svg_sha256": "4e9131cee3f20c9636dc098c9025ac3cc24b24f7d06435f55aa9ad1e7d55ac54"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_VP",
+        "styled_html_sha256": "4168c0755316e121e4442848a55e59aa0ab0433d0b1ae698c454ef0fa914d2c5",
+        "report_html_sha256": "ba91925579f554226fe8108c3e368689fdf1ad33be7ac1f86006f589a039c161",
+        "pdf_sha256": "fa39f9b7d153f18699390568173c4533d0d08e2aa9f88aa545f404fddb10ce45",
+        "figure2_svg_sha256": "90fcf35120340ab2762970635f3910b66b066bbc668445a84f062b1b5d960374"
+      },
+      {
+        "case": "separate",
+        "report": "input_QPRF_row_1_WS",
+        "styled_html_sha256": "f3cb14e583611154174730df190f19cd4dabb29ed17c0934ad0da4b9f861a712",
+        "report_html_sha256": "cbe14edc944e11a8261433bdac2156f6eed7fffbba34d790c8ce308092dea384",
+        "pdf_sha256": "8bbbc24b8b0efbb89b0228172936d004ee058e1b839cd4f7390ab898454bd5ce",
+        "figure2_svg_sha256": "c964df39b9a0481892761501bf90da7c838631549f6039e52a912b1402e9ce47"
+      },
+      {
+        "case": "catmos",
+        "report": "input_QPRF_row_1_CATMoS",
+        "styled_html_sha256": "94a91b2973662412749f875999c11d854c2df64197911df15e094293aa913d05",
+        "report_html_sha256": "8d2a275343e137216c21c93ce5f395f58c06a568f39f6ed5f55706e56b7332d8",
+        "pdf_sha256": "ae8fa00fdefe8d6e0b07d4aa195211026f3ad4b068863f60369c6d00be72b890",
+        "figure2_svg_sha256": "5744cc5442cf9e830b2f752d5edf49d638299c16a263f96064e079539610831f"
+      },
+      {
+        "case": "catmos",
+        "report": "input_QPRF_row_2_CATMoS",
+        "styled_html_sha256": "0f91390796909e1d49ff215bb61cc7d892f17ae3a5c73a6ca2d86557fa613372",
+        "report_html_sha256": "ede82889d95817ce09d84830a43367cf559722acbef63b9de330d77839380d5d",
+        "pdf_sha256": "965fdcc5e9e790317eecb0e2bd9dabd1bc3c7cfdd1535296e496d92a5faed34c",
+        "figure2_svg_sha256": "0d8d5759740d8b6be43f82b4e0500996fc2926c5e770d20ca514ecbb1ddbf1df"
+      },
+      {
+        "case": "catmos",
+        "report": "input_QPRF_row_3_CATMoS",
+        "styled_html_sha256": "5c03a378b734fd9e43dedecad0b7f622ff5d4ad24672f94cf8f33d4ff8e71a9c",
+        "report_html_sha256": "0117d839e2150ef826a0e8b888388f9011bfe53be53e055ae01e699677386230",
+        "pdf_sha256": "4ecdbd3ad3859cf1699570f9f4e23e5a7c21b6ba0607c461f5b8f71f643df8a4",
+        "figure2_svg_sha256": "2b3eb9e8f3ff5e2a2f7d763d43c2f656570f61ce89a0391a473146e028af7dac"
+      }
+    ],
+    "native_log_review": {
+      "separate": {
+        "error_or_fatal_entries": 0,
+        "console_warning_count": 222,
+        "warning_messages": {
+          "The node configuration changed and the table spec will be recalculated during execution.": 21,
+          "No such variable \"report_path\" of type STRING": 5,
+          "No destination location provided! Please enter a valid location.": 95,
+          "No aggregation column defined": 27,
+          "Node created an empty data table.": 28,
+          "Empty input table found": 3,
+          "Node created empty data tables on all out-ports.": 1,
+          "Output path may not be blank: \"\"": 42
+        },
+        "warnings_absent_from_accepted_rc_batch": []
+      },
+      "catmos": {
+        "error_or_fatal_entries": 0,
+        "console_warning_count": 196,
+        "warning_messages": {
+          "The node configuration changed and the table spec will be recalculated during execution.": 21,
+          "No such variable \"report_path\" of type STRING": 4,
+          "No destination location provided! Please enter a valid location.": 103,
+          "No aggregation column defined": 41,
+          "Node created an empty data table.": 15,
+          "Empty input table found": 3,
+          "Output path may not be blank: \"\"": 9
+        },
+        "warnings_absent_from_accepted_rc_batch": []
+      }
+    }
+  }
+}
