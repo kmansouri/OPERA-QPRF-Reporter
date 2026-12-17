@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.7.0 (Core)
+
+Core adds endpoint-specific opening interpretations across 14 QMRF-backed families, deterministic Section 7 questions and a machine-readable selected-findings export. CATMoS Figure 2 shows blue whiskers for bounded experimental LD50 observations at the target and all five neighbor ranks. The source ZIP contains the editable workflow, build tools, test fixtures and validation receipts. [Release notes](RELEASE_NOTES.md)
+
 ## v4.7.0-rc.1 (Core release candidate)
 
 CATMoS Figure 2 plots the reported experimental rat oral LD50 interval as a capped blue line for the target and each neighbor with two usable bounds. The target line is offset from the orange exported prediction range. A single measurement keeps its blue point. Qualified and missing values retain their source treatment in the report. Section 7 uses exact observations for point-error diagnostics.

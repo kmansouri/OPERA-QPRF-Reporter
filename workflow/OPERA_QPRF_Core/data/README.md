@@ -1,4 +1,4 @@
-# OPERA QPRF Core 4.7.0-rc.1
+# OPERA QPRF Core 4.7.0
 
 Import the complete workflow into KNIME Analytics Platform 5.4. Configure
 **Input and options**, choose an OPERA prediction CSV and execute. Blank output

@@ -1,6 +1,6 @@
 # Verified dependencies
 
-For Core 4.7.0-rc.1, install the providers in the [installation guide](INSTALLATION.md#platform-and-extensions). The release candidate uses the Java Snippet extension for Section 7, KNIME Base Chemistry Types & Nodes and the RDKit nodes for depicting supplied structures, and KNIME SVG support. The bundled `data/build_manifest.json` records the candidate graph counts and file digests.
+For Core 4.7.0, install the providers in the [installation guide](INSTALLATION.md#platform-and-extensions). Core uses the Java Snippet extension for Section 7, KNIME Base Chemistry Types & Nodes and the RDKit nodes for depicting supplied structures, and KNIME SVG support. The bundled `data/build_manifest.json` records the workflow graph counts and file digests.
 
 ## Historical workflow inventory
 

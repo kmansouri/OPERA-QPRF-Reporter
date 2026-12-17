@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the exact OPERA QPRF Core version used, together with OPERA and the relevant model documentation."
 type: software
 title: "OPERA QPRF Core"
-version: "4.7.0-rc.1"
+version: "4.7.0"
 authors:
   - family-names: Mansouri
     given-names: Kamel
@@ -14,7 +14,5 @@ keywords:
   - KNIME
   - cheminformatics
   - predictive toxicology
-# Confirm the contributor list before publication.
 repository-code: https://github.com/kmansouri/OPERA-QPRF-Reporter
-# Add the release date after publication.
-# No software DOI has been assigned in this kit.
+url: https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0

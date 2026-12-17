@@ -2,37 +2,22 @@
 
 Generate QSAR Prediction Reporting Format (QPRF) reports from existing OPERA prediction CSV files in **KNIME Analytics Platform 5.4**.
 
-## Review Core 4.7.0-rc.1
+## Core 4.7.0
 
-Use the candidate files supplied for review. Verify both archives against `SHA256SUMS`, then import `OPERA_QPRF_Core_KNIME54_v4.7.0-rc.1.knwf` into KNIME 5.4. Choose **Input and options**, supply an OPERA CSV, select **offline** and choose **separate** to produce a PDF and HTML for each populated endpoint. The source ZIP includes the editable Core workflow and the caffeine CATMoS example. [Installation](docs/INSTALLATION.md) · [Caffeine example and expected figure](docs/USAGE.md#review-the-caffeine-catmos-figure)
+Core generates key-free HTML and PDF reports for 14 QMRF-backed OPERA endpoint families. The opening interpretation connects the reported result to its domain, confidence and ranked neighbor evidence. Section 7 selects source-record questions for the assessor and exports their supporting records in a TSV. In CATMoS Figure 2, blue whiskers show reported experimental LD50 intervals for the target and neighbors. The orange target bar shows OPERA's exported prediction range. [Release notes](RELEASE_NOTES.md) · [Caffeine figure example](docs/USAGE.md#review-the-caffeine-catmos-figure)
 
-The opening interpretation covers all 14 Core families. Figure 2 shows a blue whisker for a reported target or neighbor experimental LD50 interval and a separate orange bar for the target prediction range. Section 7 and its selected-findings TSV identify source records for follow-up. [Version history](CHANGELOG.md) · [Validation scope](docs/VALIDATION.md)
+## Get started
 
-## Development workflows
+1. Download `OPERA_QPRF_Core_KNIME54_v4.7.0.knwf`, `OPERA_QPRF_Core_source_v4.7.0.zip` and `SHA256SUMS` from the [Core 4.7.0 release](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0).
+2. Verify the archive hashes and install the [KNIME 5.4 extensions](docs/INSTALLATION.md).
+3. Import the `.knwf` as a new workflow. Open **Input and options** and select a completed OPERA prediction CSV.
+4. Execute the workflow. The defaults include all input chemicals in combined reports and use offline mode. Choose **separate** for a PDF and HTML report per populated endpoint. Reports are written beside the input CSV unless you specify an output folder.
 
-Use the [Core workflow](workflow/OPERA_QPRF_Core) for key-free reporting. Its [build instructions](tools/core_review/README.md) reproduce the Core development package. The repository maintains the AI edition as a separate editable workflow.
+The CSV is the only required input. Core bundles the QMRFs and reference tables. See [Usage](docs/USAGE.md) for row selection, optional assessor metadata, cache settings and batch parameters.
 
-### Optional AI workflow
+## Optional AI development workflow
 
-The [AI workflow source](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/main/workflow/OPERA_QPRF_Reporter) contains the tested **v4.7.0-dev.10** edition. Its default mode produces the standard report. Choose `prepare` to inspect the evidence locally, or explicitly choose `online` for a provider-assisted draft with a masked key prompt. Section 7 labels an accepted draft. Cancelling the key prompt or rejecting a response preserves the standard report.
-
-The [source-document investigation pilot](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/main/tools/ai/investigation/README.md) uses an assessor-selected finding and excerpts. The [caffeine replay](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/main/examples/ai-investigation/caffeine/README.md) runs offline. To reproduce the dev.10 archive from this checkout, run `python tools/ai/dev10_baseline.py reproduce <new-output.knwf>` in a maintainer environment. The expected digest is recorded in the [baseline provenance](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/main/release-notes/ai/dev10-baseline.json).
-
-## Stable Core release
-
-**Version 4.6.0** combines imported predictions, applicability-domain and confidence fields, exported neighbors, bundled QMRFs and endpoint interpretation in PDF and HTML reports. Complete deterministic reporting works offline. Optional online mode adds source-qualified PubChem identity, property and annotation evidence without an individual API key.
-
-The workflow uses native KNIME and community-extension nodes. Routine reporting needs no separate Python or R environment, custom script nodes or runtime LLM service. It does not rerun the OPERA models.
-
-## Get started with stable 4.6.0
-
-1. Download `OPERA_QPRF_Reporter_KNIME54_v4.6.0.knwf` from this repository's Releases page.
-2. Install KNIME 5.4 and the [required compatible extensions](docs/INSTALLATION.md).
-3. Import the `.knwf` as a new workflow and open **Input and options** on its main canvas.
-4. Select the completed OPERA prediction CSV, report layout and offline/online mode.
-5. Execute the workflow. Reports are written beside the input CSV unless an output folder is supplied.
-
-Defaults are **all chemicals, combined reports and offline mode**. The prediction CSV is the only required data input; QMRFs and reference tables are bundled. Assessor metadata is optional. See [Usage](docs/USAGE.md) for source-row selection, cache settings, outputs and command-line parameters.
+The AI reporter **4.7.0-dev.11** is maintained on the `qprf/ai` development branch. It offers local prompt preparation and optional provider-assisted draft text. The Core release runs independently of that workflow. [AI branch](https://github.com/kmansouri/OPERA-QPRF-Reporter/tree/qprf/ai) · [Dev.11 test record](https://github.com/kmansouri/OPERA-QPRF-Reporter/blob/d1ba1f6033771a8b782e229a857226cb6a86a785/release-notes/ai/dev11-catmos-figure.json)
 
 ## What is included
 
@@ -46,13 +31,11 @@ Defaults are **all chemicals, combined reports and offline mode**. The predictio
 | Optional PubChem evidence | Retains source wording, values, units, conditions, identifiers, references and request outcomes, with conservative qualification. |
 | Provenance | Supplies parsed input-row audits, a 53-field observation export and a 13-field request export in Online mode. |
 
-New in this release are structured observations, stronger source-origin and publication safeguards, targeted environmental-fate sections and corrections to CSV quoting, source ordering and request-heading metadata flow. EPA API retrieval/configuration has been removed. See [CHANGELOG](CHANGELOG.md).
-
 ## Coverage and validation
 
 Bundled QMRF-based content covers **AOH, BCF, BioDeg, BP, HL, KM, KOA, Koc, LogP, MP, ReadyBiodeg, VP, WS and CATMoS**. Automatic selection follows populated, recognized prediction fields in the input; it does not invent missing endpoint results.
 
-The 4.6.0 baseline acceptance covers 11 populated models for one chemical: AOH, BCF, BP, BioDeg, CATMoS, KM, Koc, LogP, MP, ReadyBiodeg and VP. The accepted dev.6 evidence includes a 164-page combined report, 93 observations with 53 fields, live positive responses for all three new environmental headings and separate reports for the additional models. The public 4.6.0 package is prepared from that accepted build; package equivalence and native execution are distinct checks. Read the [validation scope](docs/VALIDATION.md) for exact evidence and limits.
+The [stable archive acceptance record](release-notes/core/4.7.0.json) identifies the tested workflow by SHA-256. The [validation guide](docs/VALIDATION.md) links the separate release-candidate and development test records.
 
 ## Offline and online reporting
 
@@ -72,7 +55,7 @@ An input-supplied structure is not automatically the QSAR-ready graph executed b
 
 ## Source, integration and future work
 
-The editable Core workflow lives under [workflow/OPERA_QPRF_Core](workflow/OPERA_QPRF_Core). Release assets include the importable `.knwf`, matching source ZIP and `SHA256SUMS`. Keep the complete workflow data area when importing or editing it.
+The source ZIP contains the [editable Core workflow](workflow/OPERA_QPRF_Core), bundled data, example inputs, and [instructions for rebuilding the import archive](tools/core_review/README.md#package-the-core-workflow). Keep the complete workflow data area when importing or editing it.
 
 The [usage guide](docs/USAGE.md) gives the KNIME batch arguments for Core. A built-in OPERA GUI/CLI adapter and deployed reporting service are future integration work. The Core acceptance record identifies the operating system, KNIME version and execution mode used for testing.
 

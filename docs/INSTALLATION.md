@@ -23,17 +23,17 @@ The following dependencies are evidenced by node bundles in the workflow. Bundle
 
 All required node providers must be installed to import the complete workflow, including providers used only by the online branches. Offline mode prevents those branches' execution; it does not remove their node dependencies. Core uses a bundled Java Snippet for the Section 7 calculations and questions.
 
-## Verify the Core review package
+## Verify the Core release assets
 
-Place the workflow archive, source ZIP and `SHA256SUMS` in one directory. From that directory, use `sha256sum -c SHA256SUMS` if available. On Windows, run the following in PowerShell and compare both hashes, case-insensitively, with the corresponding entries in `SHA256SUMS`.
+Save the workflow, matching Core source ZIP and `SHA256SUMS` from the [Core 4.7.0 release](https://github.com/kmansouri/OPERA-QPRF-Reporter/releases/tag/v4.7.0) in one directory. From that directory, use `sha256sum -c SHA256SUMS` if available. On Windows, run the following in PowerShell and compare both hashes, case-insensitively, with the corresponding entries in `SHA256SUMS`.
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath 'OPERA_QPRF_Core_KNIME54_v4.7.0-rc.1.knwf','OPERA_QPRF_Core_source_v4.7.0-rc.1.zip'
+Get-FileHash -Algorithm SHA256 -LiteralPath 'OPERA_QPRF_Core_KNIME54_v4.7.0.knwf','OPERA_QPRF_Core_source_v4.7.0.zip'
 ```
 
 ## Import the release archive
 
-1. Select the verified `.knwf` from the local candidate bundle. For a published version, use the corresponding GitHub release archive.
+1. Select the verified `OPERA_QPRF_Core_KNIME54_v4.7.0.knwf` archive.
 2. In KNIME, use the workflow import command and choose the archive file.
 3. Import as a fresh workflow with a distinct name. Do not reuse a previous partial import that skipped missing nodes.
 4. If KNIME offers to install missing extensions, install the compatible providers and import again if needed.

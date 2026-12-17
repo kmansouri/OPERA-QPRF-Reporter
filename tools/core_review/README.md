@@ -43,11 +43,11 @@ From the unpacked Core source ZIP, open a shell in the directory containing `VER
 
 ```powershell
 python tools/core_review/questions.py --check
-python tools/core_review/package_core.py ../OPERA_QPRF_Core_KNIME54_v4.7.0-rc.1.knwf
+python tools/core_review/package_core.py ../OPERA_QPRF_Core_KNIME54_v4.7.0.knwf
 ```
 
-The packager refreshes the graph counts and SHA-256 file list in the bundled manifest and writes the importable archive. Compare the resulting archive's SHA-256 with the workflow entry in the review kit's `SHA256SUMS`. Python is needed for packaging only.
+The packager refreshes the graph counts and SHA-256 file list in the bundled manifest and writes the importable archive. Compare the resulting archive's SHA-256 with the workflow entry in the release's `SHA256SUMS`. Python is needed for packaging only.
 
-For a native acceptance run, launch a separate KNIME 5.4 application copy with its own workspace, configuration and p2 area. Import the candidate, choose offline mode and run the [caffeine CATMoS example](../../docs/USAGE.md#review-the-caffeine-catmos-figure). Inspect both the HTML and a rendered native PDF. Check the two capped blue experimental ranges, the distinct orange target prediction range, the stored points and the printed units.
+For a native acceptance run, launch a separate KNIME 5.4 application copy with its own workspace, configuration and p2 area. Import the packaged workflow, choose offline mode and run the [caffeine CATMoS example](../../docs/USAGE.md#review-the-caffeine-catmos-figure). Inspect both the HTML and a rendered native PDF. Check the two capped blue experimental ranges, the distinct orange target prediction range, the stored points and the printed units.
 
-For the RC.1 whisker controls, run all three rows of the [CATMoS observed-range fixture](../../examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv) in separate layout. Row 1 retains the exported caffeine measurements. Rows 2 and 3 use synthetic observations. In row 2 the 18–38 and 800–1300 mg/kg bounds expand the shared scale, while a one-sided limit and a missing observation stay off the axis. Row 3 supplies distinct intervals at all five neighbor ranks, including a bracketed pair and an en dash.
+For the CATMoS whisker controls, run all three rows of the [CATMoS observed-range fixture](../../examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv) in separate layout. Row 1 retains the exported caffeine measurements. Rows 2 and 3 use synthetic observations. In row 2 the 18–38 and 800–1300 mg/kg bounds expand the shared scale, while a one-sided limit and a missing observation stay off the axis. Row 3 supplies distinct intervals at all five neighbor ranks, including a bracketed pair and an en dash.

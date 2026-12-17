@@ -29,7 +29,7 @@ The whisker endpoints come directly from the experimental entry. They describe w
 Use an absolute path to KNIME, the workflow and the input CSV. This is the same KNIME batch interface used by the manual workflow's root variables:
 
 ```bat
-"C:\KNIME\knime.exe" -nosplash -application org.knime.product.KNIME_BATCH_APPLICATION -workflowFile="C:\workflows\OPERA_QPRF_Core_KNIME54_v4.7.0-rc.1.knwf" -reset -nosave -workflow.variable=opera_csv,"C:\data\example_OPERA2.9Pred.csv",String -workflow.variable=internet_mode,offline,String -workflow.variable=report_layout,combined,String
+"C:\KNIME\knime.exe" -nosplash -application org.knime.product.KNIME_BATCH_APPLICATION -workflowFile="C:\workflows\OPERA_QPRF_Core_KNIME54_v4.7.0.knwf" -reset -nosave -workflow.variable=opera_csv,"C:\data\example_OPERA2.9Pred.csv",String -workflow.variable=internet_mode,offline,String -workflow.variable=report_layout,combined,String
 ```
 
 For an imported or cloned expanded workflow, replace `-workflowFile=...` with:

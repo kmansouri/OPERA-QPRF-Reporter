@@ -1,12 +1,16 @@
 # Validation evidence and smoke checks
 
-## Core 4.7.0 review
+## Core 4.7.0
+
+Use the [stable archive acceptance record](../release-notes/core/4.7.0.json) to identify the tested workflow by its SHA-256 digest, check the native KNIME 5.4 results and compare source rows to their generated reports.
+
+## Core development and release-candidate checks
 
 The [Core.7 matrix](../release-notes/core/4.7.0-core.7-endpoint-matrix.json) recorded 25 HTML/PDF pairs across six offline KNIME 5.4 batches. The 14 families were AOH, BCF, BioDeg, BP, CATMoS, HL, KM, KOA, Koc, LogP, MP, ReadyBiodeg, VP and WS. Those checks exercised page 1 interpretations, ranked structures and missing or qualified evidence. The [Core.7 acceptance record](../release-notes/core/4.7.0-core.7.json) identifies the exact baseline archive.
 
 The RC.1 archive passed two offline KNIME 5.4 batches in a separate application copy. Both exited with code 0. Three CATMoS rows produced three pairs of HTML/PDF reports, and a separate run produced 14 endpoint reports for the first row of a five-row export. All 14 separate PDFs displayed the full interpretation on page 1. The installed KNIME tree had the same inventory digest across 88,553 entries before and after testing.
 
-The [native acceptance receipt](../release-notes/core/4.7.0-rc.1.json) records fixture and output hashes, Figure 2 cap positions, and each endpoint's cover checks. In both HTML forms and the rendered PDF, the caffeine figure showed blue 280–368 mg/kg intervals for the target and rank 1, with the separate orange 150–480 mg/kg target range. Two controlled rows tested intervals extending beyond the original axis, all five neighbor positions, exact values, a one-sided limit and missing observations. The caffeine Section 7 findings matched Core.7. [Reproduce the caffeine figure](USAGE.md#review-the-caffeine-catmos-figure) using the [three-row fixture](../examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv).
+The [RC.1 native acceptance receipt](../release-notes/core/4.7.0-rc.1.json) records fixture and output hashes, Figure 2 cap positions, and each endpoint's cover checks. In both HTML forms and the rendered PDF, the caffeine figure showed blue 280–368 mg/kg intervals for the target and rank 1, with the separate orange 150–480 mg/kg target range. Two controlled rows tested intervals extending beyond the original axis, all five neighbor positions, exact values, a one-sided limit and missing observations. The caffeine Section 7 findings matched Core.7. [Reproduce the caffeine figure](USAGE.md#review-the-caffeine-catmos-figure) using the [three-row fixture](../examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv).
 
 ## Recorded v4.2.1 checks
 
