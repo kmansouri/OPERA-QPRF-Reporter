@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the specific OPERA QPRF Reporter release used, together with OPERA and relevant model documentation."
+message: "Please cite the exact OPERA QPRF Core version used, together with OPERA and the relevant model documentation."
 type: software
-title: "OPERA QPRF Reporter"
-version: 4.3.16
+title: "OPERA QPRF Core"
+version: "4.7.0-rc.1"
 authors:
   - family-names: Mansouri
     given-names: Kamel
@@ -15,5 +15,6 @@ keywords:
   - cheminformatics
   - predictive toxicology
 # Confirm the contributor list before publication.
-# Add this repository's public URL and the actual release date after publication.
+repository-code: https://github.com/kmansouri/OPERA-QPRF-Reporter
+# Add the release date after publication.
 # No software DOI has been assigned in this kit.

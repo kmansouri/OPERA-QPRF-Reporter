@@ -39,4 +39,15 @@ Each separate endpoint report places its interpretation on the first page. In a 
 
 ## Package the Core workflow
 
-From the Core checkout, run `python tools/core_review/package_core.py <path-to-new.knwf>`. The command refreshes the graph counts and SHA-256 file list in the bundled manifest and creates a reproducible KNIME archive. Run the resulting package in a separate KNIME 5.4 workspace to validate the report. Python is used here only to prepare a distribution.
+From the unpacked Core source ZIP, open a shell in the directory containing `VERSION` and run the following with a new output path.
+
+```powershell
+python tools/core_review/questions.py --check
+python tools/core_review/package_core.py ../OPERA_QPRF_Core_KNIME54_v4.7.0-rc.1.knwf
+```
+
+The packager refreshes the graph counts and SHA-256 file list in the bundled manifest and writes the importable archive. Compare the resulting archive's SHA-256 with the workflow entry in the review kit's `SHA256SUMS`. Python is needed for packaging only.
+
+For a native acceptance run, launch a separate KNIME 5.4 application copy with its own workspace, configuration and p2 area. Import the candidate, choose offline mode and run the [caffeine CATMoS example](../../docs/USAGE.md#review-the-caffeine-catmos-figure). Inspect both the HTML and a rendered native PDF. Check the two capped blue experimental ranges, the distinct orange target prediction range, the stored points and the printed units.
+
+For the RC.1 whisker controls, run all three rows of the [CATMoS observed-range fixture](../../examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv) in separate layout. Row 1 retains the exported caffeine measurements. Rows 2 and 3 use synthetic observations. In row 2 the 18–38 and 800–1300 mg/kg bounds expand the shared scale, while a one-sided limit and a missing observation stay off the axis. Row 3 supplies distinct intervals at all five neighbor ranks, including a bracketed pair and an en dash.

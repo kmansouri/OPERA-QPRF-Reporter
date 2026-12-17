@@ -9,26 +9,37 @@ The following dependencies are evidenced by node bundles in the workflow. Bundle
 | Function | KNIME extension/provider | Evidenced bundle |
 |---|---|---|
 | Tables, grouping, joining, files, loops | KNIME core/base | `org.knime.core`, `org.knime.base` |
-| String Manipulation and Rule Engine | KNIME Java Snippet extension | `org.knime.jsnippets` |
+| String Manipulation, Rule Engine and Core Section 7 calculations | KNIME Java Snippet extension | `org.knime.jsnippets` |
 | Multi-output native Expression | KNIME Expressions | `org.knime.base.expressions` |
 | Text, Table and Bar Chart views | KNIME Views | `org.knime.base.views` |
 | Report template and PDF writer | KNIME Reporting | `org.knime.reporting2` |
 | JSON response parsing | KNIME JSON Processing | `org.knime.json` |
 | HTTP requests | KNIME REST Client | `org.knime.rest` |
 | Existing configuration controls | KNIME Quick Forms | `org.knime.js.quickforms` |
+| Molecule Type Cast | KNIME Base Chemistry Types & Nodes | `org.knime.chem.base` |
+| RDKit From Molecule | RDKit Nodes for KNIME | `org.rdkit.knime.nodes` |
+| String to SVG and Renderer to Image | KNIME SVG Support | `org.knime.ext.svg` |
 | Flow-control helpers | Vernalis community extension | `com.vernalis.knime.flowcontrol` |
 
-All required node providers must be installed to import the complete workflow, including providers used only by the online branches. Offline mode prevents those branches' execution; it does not remove their node dependencies. The Java Snippet extension provides String Manipulation infrastructure, but the workflow contains no JavaSnippet script node.
+All required node providers must be installed to import the complete workflow, including providers used only by the online branches. Offline mode prevents those branches' execution; it does not remove their node dependencies. Core uses a bundled Java Snippet for the Section 7 calculations and questions.
+
+## Verify the Core review package
+
+Place the workflow archive, source ZIP and `SHA256SUMS` in one directory. From that directory, use `sha256sum -c SHA256SUMS` if available. On Windows, run the following in PowerShell and compare both hashes, case-insensitively, with the corresponding entries in `SHA256SUMS`.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath 'OPERA_QPRF_Core_KNIME54_v4.7.0-rc.1.knwf','OPERA_QPRF_Core_source_v4.7.0-rc.1.zip'
+```
 
 ## Import the release archive
 
-1. Download the versioned `.knwf` asset from the GitHub release and optionally verify its supplied SHA-256.
+1. Select the verified `.knwf` from the local candidate bundle. For a published version, use the corresponding GitHub release archive.
 2. In KNIME, use the workflow import command and choose the archive file.
 3. Import as a fresh workflow with a distinct name. Do not reuse a previous partial import that skipped missing nodes.
 4. If KNIME offers to install missing extensions, install the compatible providers and import again if needed.
 5. Open the workflow. The input component should be visible at the beginning of the main canvas, followed by annotated metanodes.
 
-Alternatively, import the expanded source folder at `workflow/OPERA_QPRF_Reporter_NoPython/` as an existing workflow directory. Do not import the repository root itself as a KNIME workflow. Maintain the workflow's `data/` directory and its relative layout.
+Alternatively, import the expanded source folder at `workflow/OPERA_QPRF_Core/` as an existing workflow directory. Do not import the repository root itself as a KNIME workflow. Maintain the workflow's `data/` directory and its relative layout.
 
 ## First execution
 

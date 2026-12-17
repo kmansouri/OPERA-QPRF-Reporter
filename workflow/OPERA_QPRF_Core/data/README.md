@@ -1,4 +1,4 @@
-# OPERA QPRF Core 4.7.0-core.7
+# OPERA QPRF Core 4.7.0-rc.1
 
 Import the complete workflow into KNIME Analytics Platform 5.4. Configure
 **Input and options**, choose an OPERA prediction CSV and execute. Blank output
@@ -14,6 +14,8 @@ Section 7 adds a key-free review of the retained experimental and stored respons
 For ReadyBiodeg, the reporter compares each retained neighbor's observed class with its stored prediction. A class of 0 means not readily biodegradable and a class of 1 means readily biodegradable. When the two classes differ, section 7 names the affected records and asks the assessor to check the original study, test method and pass criterion. The question and its source records are also exported.
 
 For CATMoS, section 7 checks a reported target oral LD50 observation against the predicted very toxic (VT), nontoxic (NT), EPA or GHS class when the source supplies both. If the observation extends outside the predicted class, the question names the class and asks which original study supports the observation. Class limits are specific to the CATMoS model and are given in [Mansouri et al., Table 2](https://doi.org/10.1289/EHP8495).
+
+In CATMoS Figure 2, a blue dot shows a single experimental rat oral LD50. Blue horizontal whiskers mark the reported lower and upper experimental LD50 (mg/kg) for the target or a neighbor. On the target row the orange bar shows OPERA's exported prediction range. A hollow orange dot shows the target prediction or a neighbor's stored prediction. An observed range contributes no midpoint to the exact-value error calculations. One-sided observations retain their qualifiers in the text and missing observations have no experimental mark.
 
 Each report run writes `<input-stem>_QPRF_selected_findings.tsv` alongside the reports. Read it as a UTF-8 tab-separated table. Each record used by a section 7 question has its own row. The [column definitions](SELECTED_FINDINGS_SCHEMA_v1.json) describe each field. Use `finding_id` to select a question and `record_order` to read its records in comparison order. The header is present when the selected rows contain no findings.
 

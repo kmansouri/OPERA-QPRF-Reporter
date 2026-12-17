@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.7.0-rc.1 (Core release candidate)
+
+CATMoS Figure 2 plots the reported experimental rat oral LD50 interval as a capped blue line for the target and each neighbor with two usable bounds. The target line is offset from the orange exported prediction range. A single measurement keeps its blue point. Qualified and missing values retain their source treatment in the report. Section 7 uses exact observations for point-error diagnostics.
+
 ## v4.7.0-core.7
 
 All 14 Core endpoints have an opening interpretation. CATMoS uses its rat oral LD50 and its separate VT, NT, EPA and GHS calls. The other quantitative reports use each endpoint's documented response scale, domain evidence and retained neighbor records.
@@ -32,7 +36,7 @@ The first key-free Core development build branches from v4.6.0. Section 7 calcul
 
 This is the intended next regular release after public v4.2.1. Intermediate 4.3.x builds were development versions, not implied public releases or upgrade requirements. The actual publication date is assigned by GitHub when published.
 
-See the [complete release notes](docs/RELEASE_NOTES_v4.3.16.md) for current behavior, final wording corrections, recorded native runs and limitations.
+See the [complete release notes](workflow/OPERA_QPRF_Core/data/RELEASE_NOTES_v4.3.16.md) for current behavior, final wording corrections, recorded native runs and limitations.
 
 Highlights since v4.2.1: offline supplied-SMILES target/neighbor structure-response figures; model-specific AD/confidence, descriptor and mechanism interpretation; retained-pair diagnostics; clearer provenance and combined reporting; gated PubChem context; accessible annotated workflow organization; staged native diagnostics and improved report-capture stability.
 

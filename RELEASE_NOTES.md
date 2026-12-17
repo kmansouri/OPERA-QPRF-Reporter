@@ -1,4 +1,18 @@
-# OPERA QPRF Reporter 4.6.0 - source-qualified PubChem evidence
+# OPERA QPRF Core 4.7.0-rc.1
+
+This candidate is available for local review. It builds on the Core.7 opening interpretations for 14 QMRF-backed endpoint families. Each separate report relates the target result to the available domain, confidence and neighbor evidence on page 1. Section 7 provides data-driven source-record questions and exports them in a TSV.
+
+CATMoS Figure 2 distinguishes experimental LD50 ranges (blue whiskers) from the target prediction range (orange). In the supplied caffeine example, both the target and rank 1 carry the same reported experimental interval of 280–368 mg/kg and the same CAS number. Rank 1's stored prediction is 244.13 mg/kg. The target prediction is 269 mg/kg with an exported range of 150–480 mg/kg.
+
+| File | Review use |
+| --- | --- |
+| `OPERA_QPRF_Core_KNIME54_v4.7.0-rc.1.knwf` | Import into KNIME 5.4 and run offline. |
+| `OPERA_QPRF_Core_source_v4.7.0-rc.1.zip` | Inspect the editable workflow, build tools and example inputs. |
+| `SHA256SUMS` | Verify the two archive digests. |
+
+Follow the [installation instructions](docs/INSTALLATION.md) and the [caffeine figure check](docs/USAGE.md#review-the-caffeine-catmos-figure). The [validation guide](docs/VALIDATION.md) distinguishes the Core.7 baseline from candidate-specific evidence.
+
+## Historical release 4.6.0 – source-qualified PubChem evidence
 
 This release adds structured, source-qualified evidence to the native KNIME 5.4 reporter while preserving complete offline PDF/HTML generation from existing OPERA exports.
 
@@ -27,4 +41,4 @@ The test neighbor structures are deliberately approximate and are not scientific
 
 Install the [compatible KNIME 5.4 extensions](docs/INSTALLATION.md), import the workflow and select an OPERA CSV. Defaults remain all chemicals, combined reports and offline mode. Matching output filenames can be overwritten.
 
-Runtime LLM synthesis is **not implemented** in this release. The next phase is the immutable fact/evidence packet and optional bounded LLM interface, with validated output and a complete deterministic fallback. See the [full roadmap](docs/ROADMAP.md).
+Runtime LLM synthesis is **not implemented** in this release. The next phase is the immutable fact/evidence packet and optional bounded LLM interface, with validated output and a complete deterministic fallback.

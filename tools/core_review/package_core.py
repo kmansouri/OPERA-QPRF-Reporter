@@ -65,10 +65,10 @@ def main():
     if output.suffix.lower() != ".knwf" or output.is_relative_to(WORKFLOW):
         parser.error("Choose a .knwf destination outside the workflow directory.")
     sync_cover_sources()
-    files = {
-        p.relative_to(WORKFLOW).as_posix(): p
-        for p in sorted(WORKFLOW.rglob("*")) if p.is_file()
-    }
+    # Preserve the native Windows archive order on case-sensitive filesystems too.
+    paths = (path.relative_to(WORKFLOW) for path in WORKFLOW.rglob("*") if path.is_file())
+    ordered = sorted(paths, key=lambda path: tuple(part.lower() for part in path.parts))
+    files = {path.as_posix(): WORKFLOW / path for path in ordered}
     if any(p.name in {".knimeLock", ".savedWithData", ".artifacts"} for p in WORKFLOW.rglob("*")):
         parser.error("Package a reset workflow from the source checkout.")
     version = (ROOT / "VERSION").read_text().strip()

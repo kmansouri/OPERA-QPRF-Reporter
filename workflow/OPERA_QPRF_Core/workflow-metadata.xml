@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <ns0:workflow-metadata xmlns:ns0="http://www.knime.org/core/node/workflow/metadata/v1.0" content-type="text/plain">
     <ns0:last-modified>2026-11-05T16:19:47.107+00:00</ns0:last-modified>
-    <ns0:description>QPRF Core 4.7.0-core.7 creates HTML and PDF reports from OPERA prediction CSVs. Section 7 summarizes retained-neighbor errors and selects follow-up questions from the supplied data.</ns0:description>
+    <ns0:description>QPRF Core 4.7.0-rc.1 creates HTML and PDF reports from OPERA prediction CSVs. Section 7 summarizes retained-neighbor errors and selects follow-up questions from the supplied data.</ns0:description>
 </ns0:workflow-metadata>

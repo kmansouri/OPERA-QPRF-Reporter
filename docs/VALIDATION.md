@@ -1,8 +1,14 @@
 # Validation evidence and smoke checks
 
+## Core 4.7.0 review
+
+The [Core.7 matrix](../release-notes/core/4.7.0-core.7-endpoint-matrix.json) recorded 25 HTML/PDF pairs across six offline KNIME 5.4 batches. The 14 families were AOH, BCF, BioDeg, BP, CATMoS, HL, KM, KOA, Koc, LogP, MP, ReadyBiodeg, VP and WS. Those checks exercised page 1 interpretations, ranked structures and missing or qualified evidence. The [Core.7 acceptance record](../release-notes/core/4.7.0-core.7.json) identifies the exact baseline archive.
+
+For RC.1, inspect the [candidate's native-run receipt](../release-notes/core/4.7.0-rc.1.json) and [check the CATMoS figure](USAGE.md#review-the-caffeine-catmos-figure) in both the HTML and PDF. Match the blue caps against the two reported LD50 bounds, the orange target bar against the exported prediction range, and single blue points against exact experimental values. A successful render confirms how the reporter presents the supplied values. Assessors still need the underlying study to establish experimental conditions, identity and provenance.
+
 ## Recorded v4.2.1 checks
 
-The packaged [validation summary](../workflow/OPERA_QPRF_Reporter_NoPython/data/VALIDATION_SUMMARY.json) records the evidence used during authoring:
+The packaged [validation summary](../workflow/OPERA_QPRF_Core/data/VALIDATION_SUMMARY.json) records the evidence used during authoring:
 
 | Check group | Recorded scope |
 |---|---|
