@@ -1,0 +1,764 @@
+{
+  "schema": "qprf.core.rc.acceptance.1",
+  "edition": "Core",
+  "version": "4.7.0-rc.1",
+  "status": "passed",
+  "workflow_source_commit": "2acadc0e131c3969af9cc124c30478e841c342f6",
+  "archive": "OPERA_QPRF_Core_KNIME54_v4.7.0-rc.1.knwf",
+  "archive_sha256": "4d4c95883a4adab430e686b566359c8312ccbe8a99000e582048c60dc1cf251c",
+  "archive_integrity": {
+    "tested_archive_sha256": "4d4c95883a4adab430e686b566359c8312ccbe8a99000e582048c60dc1cf251c",
+    "workflow_members": 1069,
+    "checksummed_members_excluding_self": 1068,
+    "scientific_asset_files_matching_core7": 42,
+    "changed_members_since_core7": [
+      "data/build_manifest.json",
+      "data/README.md",
+      "n10012/n337/settings.xml",
+      "n10015/n6002/settings.xml",
+      "n10015/n6003/settings.xml",
+      "workflow-metadata.xml",
+      "workflow.knime"
+    ],
+    "graphs": 34,
+    "native_nodes": 768,
+    "connections": 988
+  },
+  "platform": "KNIME Analytics Platform 5.4.0 on Windows",
+  "internet_mode": "offline",
+  "html_pdf_pairs": 17,
+  "isolation": {
+    "application": "Separate physical copy of the KNIME 5.4 installation. The executable digest matched the installed executable. Separate file identity was checked for the launcher, INI, configuration file and p2 profile state.",
+    "per_batch_private_areas": [
+      "workspace",
+      "configuration",
+      "p2",
+      "temp"
+    ],
+    "installed_tree_inventory": {
+      "path_size_mtime_ns_sha256_before": "bce73b6ca5e6875f07e9e4f0c114a6022cf86dbf3e92e661306a089a681c6da7",
+      "path_size_mtime_ns_sha256_after": "bce73b6ca5e6875f07e9e4f0c114a6022cf86dbf3e92e661306a089a681c6da7",
+      "entries_before": 88553,
+      "entries_after": 88553,
+      "changed_entries": 0,
+      "method": "SHA-256 of every entry path, size and mtime_ns; includes plugins, p2 and configuration"
+    }
+  },
+  "batches": {
+    "catmos": {
+      "case": "caffeine and two controlled CATMoS variants",
+      "selected_source_rows": [
+        1,
+        2,
+        3
+      ],
+      "fixture": "examples/core-result-interpretation/caffeine_CATMoS_observed_ranges.csv",
+      "input_sha256": "101f8d26e6bf68c577009b166b9aa152de40bc771002052cece57f8447a8be89",
+      "input_file_rows": 3,
+      "selected_row_count": 3,
+      "native_exit_code": 0,
+      "workflow_unchanged": true,
+      "layout": "separate",
+      "selected_findings_tsv_sha256": "b70f9d5fe874ae9cf5e8e100dfe3cd9c1e19da94d600b44d0162e223c28d2ee1",
+      "raw_source_audits_sha256": {
+        "input_OPERA_raw_row_1.html": "7054ef4a595531ea1c89b28b359aa632500b1da309f5918c60eb76475c69aa2a",
+        "input_OPERA_raw_row_2.html": "4cb683d1698229a9ed89de6a18fd4d38a60190eaadb8b024017128df2fc41511",
+        "input_OPERA_raw_row_3.html": "c4597b135e8ef809b6354b40e6a2d8186f64294a46a12d477d67a085d944cf7b"
+      }
+    },
+    "separate": {
+      "case": "local OPERA export, 14 requested families",
+      "selected_source_rows": [
+        1
+      ],
+      "input_sha256": "b743ea4c30bce74fcdd9d710b835ba851eeb25dfe790ab88eb88f1832792d97e",
+      "input_file_rows": 5,
+      "selected_row_count": 1,
+      "native_exit_code": 0,
+      "workflow_unchanged": true,
+      "layout": "separate",
+      "selected_findings_tsv_sha256": "572c19ba19b21b1a58bfa0f0859b1d6bde9624a1eb83df7ee91017dd11bb8456",
+      "raw_source_audits_sha256": {
+        "input_OPERA_raw_row_1.html": "9dcf233301f062033e853ee3c17b24f41f75ee5b1c6fc3ebe4b9c55c4bdb7c55"
+      }
+    }
+  },
+  "caffeine": {
+    "source_row": 1,
+    "pdf_figure_page": 11,
+    "experimental_intervals": {
+      "CATMoS_LD50_exp": [
+        280,
+        368
+      ],
+      "LD50_Exp_neighbor_1": [
+        280,
+        368
+      ]
+    },
+    "html_sha256": "fb5f1424bd38675c5795a324f022a9cafa59094b2621be2b4535529f9a1b678a",
+    "raw_html_sha256": "e03b001418934bf70f3df4bc8f95f76d33bd21e74be70343030890f0ce03987b",
+    "pdf_sha256": "23a742ad535b4b669afd317576a80ccf1c5728c2551b2330b11df7f15be6d398",
+    "rendered_page_sha256": "b58fbdb279e05bbf138d23c08f610c5f208255e5e0b06dc1225350a9f0f12a62",
+    "observed_color": "#123F63",
+    "prediction_color": "#D87922",
+    "checks": "Both HTML SVGs and native PDF pixels checked for cap/shaft presence, shared scale and lane; exact, missing and one-sided values distinguished.",
+    "core7_selected_findings_identical": true,
+    "source_values_mg_per_kg": {
+      "CATMoS_LD50_exp": "280-368",
+      "CATMoS_LD50_pred": "269",
+      "CATMoS_LD50_predRange": "[150:480]",
+      "LD50_Exp_neighbor_1": "280-368",
+      "LD50_Exp_neighbor_2": "NA",
+      "LD50_Exp_neighbor_3": "NA",
+      "LD50_Exp_neighbor_4": "NA",
+      "LD50_Exp_neighbor_5": "253",
+      "LD50_pred_neighbor_1": "244.13",
+      "LD50_pred_neighbor_2": "654.71",
+      "LD50_pred_neighbor_3": "542.01",
+      "LD50_pred_neighbor_4": "643.37",
+      "LD50_pred_neighbor_5": "618.52"
+    },
+    "target_prediction_range_svg_xyxy": [
+      454.138,
+      322.0,
+      651.417,
+      322.0
+    ],
+    "observed_whiskers_svg": {
+      "CATMoS_LD50_exp": {
+        "shaft_xyxy": [
+          531.854,
+          305.0,
+          584.462,
+          305.0
+        ],
+        "lower_cap_xyxy": [
+          531.854,
+          298.0,
+          531.854,
+          312.0
+        ],
+        "upper_cap_xyxy": [
+          584.462,
+          298.0,
+          584.462,
+          312.0
+        ]
+      },
+      "LD50_Exp_neighbor_1": {
+        "shaft_xyxy": [
+          531.854,
+          462.0,
+          584.462,
+          462.0
+        ],
+        "lower_cap_xyxy": [
+          531.854,
+          455.0,
+          531.854,
+          469.0
+        ],
+        "upper_cap_xyxy": [
+          584.462,
+          455.0,
+          584.462,
+          469.0
+        ]
+      }
+    },
+    "exact_observation_ranks": [
+      5
+    ]
+  },
+  "catmos_synthetic_controls": [
+    {
+      "source_row": 2,
+      "pdf_figure_page": 11,
+      "experimental_intervals": {
+        "CATMoS_LD50_exp": [
+          18,
+          38
+        ],
+        "LD50_Exp_neighbor_1": [
+          800,
+          1300
+        ]
+      },
+      "html_sha256": "aa572d0cf22ba8baff76de224ea1c21f377371ca1e1bbe86aa52bad507889f4a",
+      "raw_html_sha256": "1987e32162031d6a5681b7a80b2f5e0350aab073198514b566ee0e90c6441c83",
+      "pdf_sha256": "aef2162b68f241c71fca5ed48722022fb9dcefc4e0bb8f668b783d7c5043c50f",
+      "rendered_page_sha256": "24613f7526b59128d9b18a474e818e8b689fdfaec693c5e215e1d5e91477a785",
+      "observed_color": "#123F63",
+      "prediction_color": "#D87922",
+      "checks": "Both HTML SVGs and native PDF pixels checked for cap/shaft presence, shared scale and lane; exact, missing and one-sided values distinguished.",
+      "source_values_mg_per_kg": {
+        "CATMoS_LD50_exp": "18-38",
+        "CATMoS_LD50_pred": "269",
+        "CATMoS_LD50_predRange": "[150:480]",
+        "LD50_Exp_neighbor_1": "800-1300",
+        "LD50_Exp_neighbor_2": ">600",
+        "LD50_Exp_neighbor_3": "NA",
+        "LD50_Exp_neighbor_4": "325",
+        "LD50_Exp_neighbor_5": "253",
+        "LD50_pred_neighbor_1": "244.13",
+        "LD50_pred_neighbor_2": "654.71",
+        "LD50_pred_neighbor_3": "542.01",
+        "LD50_pred_neighbor_4": "643.37",
+        "LD50_pred_neighbor_5": "618.52"
+      },
+      "target_prediction_range_svg_xyxy": [
+        467.432,
+        322.0,
+        549.781,
+        322.0
+      ],
+      "observed_whiskers_svg": {
+        "CATMoS_LD50_exp": {
+          "shaft_xyxy": [
+            434.492,
+            305.0,
+            439.483,
+            305.0
+          ],
+          "lower_cap_xyxy": [
+            434.492,
+            298.0,
+            434.492,
+            312.0
+          ],
+          "upper_cap_xyxy": [
+            439.483,
+            298.0,
+            439.483,
+            312.0
+          ]
+        },
+        "LD50_Exp_neighbor_1": {
+          "shaft_xyxy": [
+            629.635,
+            462.0,
+            754.407,
+            462.0
+          ],
+          "lower_cap_xyxy": [
+            629.635,
+            455.0,
+            629.635,
+            469.0
+          ],
+          "upper_cap_xyxy": [
+            754.407,
+            455.0,
+            754.407,
+            469.0
+          ]
+        }
+      },
+      "exact_observation_ranks": [
+        4,
+        5
+      ]
+    },
+    {
+      "source_row": 3,
+      "pdf_figure_page": 11,
+      "experimental_intervals": {
+        "LD50_Exp_neighbor_1": [
+          120,
+          149
+        ],
+        "LD50_Exp_neighbor_2": [
+          151,
+          190
+        ],
+        "LD50_Exp_neighbor_3": [
+          210,
+          233
+        ],
+        "LD50_Exp_neighbor_4": [
+          320,
+          333
+        ],
+        "LD50_Exp_neighbor_5": [
+          920,
+          1000
+        ]
+      },
+      "html_sha256": "63ace8a20723eecec4242b41f6389b32d12a1bd1a81ea62d21c1b7a570bf7fd3",
+      "raw_html_sha256": "c86dd7d72fd011b09e86396b6841b671d786b7c6c7bab7b11176b51a16ebb2a7",
+      "pdf_sha256": "690564ee7d0d26ef29be327c1f58df6c7b38e44f635b9d028568bd05c788e7ef",
+      "rendered_page_sha256": "6fa50d25b38a69b4cda0b700f52c708d2f517279d0e47a8aa2b41803b6e62b17",
+      "observed_color": "#123F63",
+      "prediction_color": "#D87922",
+      "checks": "Both HTML SVGs and native PDF pixels checked for cap/shaft presence, shared scale and lane; exact, missing and one-sided values distinguished.",
+      "source_values_mg_per_kg": {
+        "CATMoS_LD50_exp": "NA",
+        "CATMoS_LD50_pred": "269",
+        "CATMoS_LD50_predRange": "[150:480]",
+        "LD50_Exp_neighbor_1": "120-149",
+        "LD50_Exp_neighbor_2": "[151:190]",
+        "LD50_Exp_neighbor_3": "210–233",
+        "LD50_Exp_neighbor_4": "320-333",
+        "LD50_Exp_neighbor_5": "920-1000",
+        "LD50_pred_neighbor_1": "244.13",
+        "LD50_pred_neighbor_2": "654.71",
+        "LD50_pred_neighbor_3": "542.01",
+        "LD50_pred_neighbor_4": "643.37",
+        "LD50_pred_neighbor_5": "618.52"
+      },
+      "target_prediction_range_svg_xyxy": [
+        464.424,
+        322.0,
+        577.571,
+        322.0
+      ],
+      "observed_whiskers_svg": {
+        "LD50_Exp_neighbor_1": {
+          "shaft_xyxy": [
+            454.138,
+            462.0,
+            464.081,
+            462.0
+          ],
+          "lower_cap_xyxy": [
+            454.138,
+            455.0,
+            454.138,
+            469.0
+          ],
+          "upper_cap_xyxy": [
+            464.081,
+            455.0,
+            464.081,
+            469.0
+          ]
+        },
+        "LD50_Exp_neighbor_2": {
+          "shaft_xyxy": [
+            464.767,
+            602.0,
+            478.139,
+            602.0
+          ],
+          "lower_cap_xyxy": [
+            464.767,
+            595.0,
+            464.767,
+            609.0
+          ],
+          "upper_cap_xyxy": [
+            478.139,
+            595.0,
+            478.139,
+            609.0
+          ]
+        },
+        "LD50_Exp_neighbor_3": {
+          "shaft_xyxy": [
+            484.996,
+            742.0,
+            492.882,
+            742.0
+          ],
+          "lower_cap_xyxy": [
+            484.996,
+            735.0,
+            484.996,
+            749.0
+          ],
+          "upper_cap_xyxy": [
+            492.882,
+            735.0,
+            492.882,
+            749.0
+          ]
+        },
+        "LD50_Exp_neighbor_4": {
+          "shaft_xyxy": [
+            522.712,
+            882.0,
+            527.169,
+            882.0
+          ],
+          "lower_cap_xyxy": [
+            522.712,
+            875.0,
+            522.712,
+            889.0
+          ],
+          "upper_cap_xyxy": [
+            527.169,
+            875.0,
+            527.169,
+            889.0
+          ]
+        },
+        "LD50_Exp_neighbor_5": {
+          "shaft_xyxy": [
+            728.433,
+            1022.0,
+            755.862,
+            1022.0
+          ],
+          "lower_cap_xyxy": [
+            728.433,
+            1015.0,
+            728.433,
+            1029.0
+          ],
+          "upper_cap_xyxy": [
+            755.862,
+            1015.0,
+            755.862,
+            1029.0
+          ]
+        }
+      },
+      "exact_observation_ranks": []
+    }
+  ],
+  "all14_endpoints": {
+    "AOH": {
+      "native_exit_code": 0,
+      "pdf_pages": 19,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          3,
+          5
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_AOH.html": "1fab00b5519d51bf0811cdecef7a68b95523b1c7df6717bb35f88fea029d85bf",
+        "input_QPRF_row_1_AOH.pdf": "3de4368306364283f30ea0e53f6e9eec63d8c94bf87d40cb68c9999ee31a4202",
+        "input_QPRF_row_1_AOH_styled.html": "26c0481b5ec657ac5522cc84fa47acc4711e8e245dc7aeebe1883541d70004ea"
+      }
+    },
+    "BCF": {
+      "native_exit_code": 0,
+      "pdf_pages": 18,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          1,
+          4
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_BCF.html": "5b06ee14ba63167ab78cf1a5995fd4351ed55c13c8d0b3323a7eef1b7916942e",
+        "input_QPRF_row_1_BCF.pdf": "b9f6b35a80fb747a294ec1150db95b439d9d540b4d11b3b713ed260531b1fe62",
+        "input_QPRF_row_1_BCF_styled.html": "da1cb486306d662d9aa0dbca9f6e9454c2751a4e94864a4c35a1009ffe86c17d"
+      }
+    },
+    "BioDeg": {
+      "native_exit_code": 0,
+      "pdf_pages": 18,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          2,
+          3,
+          4
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_BioDeg.html": "be78775c2d48e9ca77e16837334997c464382b96780fd2fd3cc6e22b1734ec45",
+        "input_QPRF_row_1_BioDeg.pdf": "80daf8c3557290c8cadc758619074e05b5b62e3feafe097632e84030ae6c33b9",
+        "input_QPRF_row_1_BioDeg_styled.html": "30e3e148314e0925ba4e046a45c2a52a5ec144c8038255d05e04f8794ddcc1ea"
+      }
+    },
+    "BP": {
+      "native_exit_code": 0,
+      "pdf_pages": 19,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          1
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_BP.html": "70610d279a2f7124a12e7516af255c087c4ec721d0974d803db417c4aa0ffb7d",
+        "input_QPRF_row_1_BP.pdf": "df3d7a4a836ce8bf7ad2230e150cd8fcea08b72fb8c0952e087040e55642f812",
+        "input_QPRF_row_1_BP_styled.html": "5b415659eb7239b16d6d95774e7b567962714e846b61cc5ad8d93d1d466c9059"
+      }
+    },
+    "CATMoS": {
+      "native_exit_code": 0,
+      "pdf_pages": 21,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [],
+        "valid_calls_checked": 4,
+        "missing_or_invalid_calls_checked": 0,
+        "prediction_range_checked": true,
+        "observation_relations_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_CATMoS.html": "bb5680dd8bd12041f878c32b5816a748b9aafb1e3eba40634ba8d08f2f846d31",
+        "input_QPRF_row_1_CATMoS.pdf": "8021e11f15f47dd0282a0529d1064cb08c3e6c36a55edd852a108cf6d32e714b",
+        "input_QPRF_row_1_CATMoS_styled.html": "abdc5b9a4ac79c8b8bf0de94e40ff63e3a0e0825d41ac5714684960c39a8f550"
+      }
+    },
+    "HL": {
+      "native_exit_code": 0,
+      "pdf_pages": 18,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          2,
+          4
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_HL.html": "f55d33a16d9b4a44238a483efdf18f525dd2ef1bbcf3c885267846341d36a731",
+        "input_QPRF_row_1_HL.pdf": "cfe98df34c04d0bff3784946ab8ab7b2c47a16a6747ae24c42416a75c25774f5",
+        "input_QPRF_row_1_HL_styled.html": "0578ce560077f845997a46faa064c23a5b48cd69e50b0e1da03e1d54ca1ea068"
+      }
+    },
+    "KM": {
+      "native_exit_code": 0,
+      "pdf_pages": 18,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          1,
+          4
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_KM.html": "eed6424531d71a862b0cdc3b5016b4cdc142ef86d09c2d3bd67137ff811d945e",
+        "input_QPRF_row_1_KM.pdf": "00125fdeab718d8c58087be6f91ebb88d915d22eec5373226528ec158f4c33ab",
+        "input_QPRF_row_1_KM_styled.html": "a77c9c2ca5019439e826852e06d39f6162b023bcfe8b9d974a9fef0b99a20b03"
+      }
+    },
+    "KOA": {
+      "native_exit_code": 0,
+      "pdf_pages": 17,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          3,
+          4
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_KOA.html": "583b10cbe10ef25246a5b54999398123b3d0e41076245ee6e849f84b37b2797f",
+        "input_QPRF_row_1_KOA.pdf": "b203df391ca288212bb960d49f77483305645c2daabccf4ac2c126eaf879fdb2",
+        "input_QPRF_row_1_KOA_styled.html": "361f4a7c509b5829825736cea628163c9f57b1b97c535411acab37b1fec96cb2"
+      }
+    },
+    "Koc": {
+      "native_exit_code": 0,
+      "pdf_pages": 19,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          3,
+          4
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_Koc.html": "0361f4cd57f552cdf185fc4d53998faddf102b08185c6ac60eb513a8818f9976",
+        "input_QPRF_row_1_Koc.pdf": "2379f7c76619a1937cacdaa98c4a0f54e8250addd543c66e9e7f531cd35f5173",
+        "input_QPRF_row_1_Koc_styled.html": "ca4ad013dd4edc6b4dfbc116d6d5a9e561a0295098bda1b84c00254f1f9d283d"
+      }
+    },
+    "LogP": {
+      "native_exit_code": 0,
+      "pdf_pages": 19,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          1,
+          5
+        ],
+        "existing_cover_checked": true
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_LogP.html": "b6d17ac0e145fbdc902d1248cd61548398881ac1fb7279844a8528007c9962f9",
+        "input_QPRF_row_1_LogP.pdf": "9722a958af37c06d5ea3862fd55ccc0c9611c8eae7fe8e75e029c31aa7186921",
+        "input_QPRF_row_1_LogP_styled.html": "d9629262e2cc5c8503cf8141ee9ad9116750b9ba9e85080dae2294834b046390"
+      }
+    },
+    "MP": {
+      "native_exit_code": 0,
+      "pdf_pages": 19,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          3,
+          5
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_MP.html": "98389cfb44a7e3b9144da1a71d3600f49530ae51f26e93d4fc696f86aa12d2e8",
+        "input_QPRF_row_1_MP.pdf": "89a6791ba012835dc57d68d91b27b3657769d173c63b969ce6f20ca1c5ccb35e",
+        "input_QPRF_row_1_MP_styled.html": "a773c62e28ed045fb03de49103bb3df15b93590ac4ea5f09d656bf44ec800c7b"
+      }
+    },
+    "ReadyBiodeg": {
+      "native_exit_code": 0,
+      "pdf_pages": 18,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          1
+        ],
+        "existing_cover_checked": true
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_ReadyBiodeg.html": "fa20dea0aa65f2a8587fb1d67a1d29962671afa39ed46c80cae786739e8dd1d7",
+        "input_QPRF_row_1_ReadyBiodeg.pdf": "f9c8c518dbf543ea9d76d85480b26bf671b6b9f10115c8c534f5a325dced3f49",
+        "input_QPRF_row_1_ReadyBiodeg_styled.html": "3cf96090a9f71881612c816c311cf2fff214533bf668a9f0da54fa0be6f32b56"
+      }
+    },
+    "VP": {
+      "native_exit_code": 0,
+      "pdf_pages": 19,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          1,
+          2
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_VP.html": "0f8c024dede4c37472c9f5f5a03345333740dd50dc8bdfaa7628f96aa1997991",
+        "input_QPRF_row_1_VP.pdf": "e8dba0f6400251bc53a79ea65703a3b78058b4c0c3801108faab2272ca98c0a3",
+        "input_QPRF_row_1_VP_styled.html": "8b10bbafcba45cba479f5f689145fb69584dca35746ea9612facbce7d4048e73"
+      }
+    },
+    "WS": {
+      "native_exit_code": 0,
+      "pdf_pages": 18,
+      "checks": {
+        "cover_pdf_pages": [
+          1
+        ],
+        "complete_paragraphs_on_cover": true,
+        "ranks_linked": [
+          2,
+          3
+        ],
+        "response_scale_and_context": true,
+        "numeric_prediction": true,
+        "experimental_form": "unavailable",
+        "valid_prediction_range": true,
+        "exact_measurement_vs_range_checked": false
+      },
+      "output_sha256": {
+        "input_QPRF_row_1_WS.html": "f8ac0794d3d2c32b80266ae14e2379fb8fe1fb16dabc0b63dd9825ea7b078052",
+        "input_QPRF_row_1_WS.pdf": "bb4d533134a0dacf0c72d915698e392c6b9e2e3163a090f4f81e031225b353b3",
+        "input_QPRF_row_1_WS_styled.html": "19ab34dad9e0a79ee3630354e7973d872b88f040bd6735bb9da1355bceef3803"
+      }
+    }
+  },
+  "all14_additional_checks": {
+    "core7_identical_evidence_figures": {
+      "input_QPRF_row_1_AOH_styled.html": "e8efc78890a3d2edd650d293fc67bbc4fbf3600d8cb9cef225c41796998da210",
+      "input_QPRF_row_1_BCF_styled.html": "1be08773691d437c00a6df52a38573d50fcb64b6664567639718adb2a8fd9511",
+      "input_QPRF_row_1_BioDeg_styled.html": "97289e6140a11df769e3aeb342703682ad1e74d7a70c22513e1f8bbb73f0b03a",
+      "input_QPRF_row_1_BP_styled.html": "2e3d4a067e1871d1bc413b826bf3fba0bd63eccf94cd96599f0606fac4f65043",
+      "input_QPRF_row_1_CATMoS_styled.html": "0fc29da29ed12d6161929bbd0a0f03b96554c4409c949603b6398f58e2f28625",
+      "input_QPRF_row_1_HL_styled.html": "bfdd71d1a4d998d0db0cfef97e4cf263895b44d3fb73066a659f6720d7711a4a",
+      "input_QPRF_row_1_KM_styled.html": "fde55dbcb0768ce47a11cf1e9a76fff5c64a30fa051444eb46b5df8429e33f68",
+      "input_QPRF_row_1_KOA_styled.html": "2232015181e45a32b136ce8cd36bdfd0854cfefb9218d06b5b2cae7832f6f0db",
+      "input_QPRF_row_1_Koc_styled.html": "c2a08608fd073c5131489356b27e8ec526f7ad2e9bfbaa00372ad5af4b646aa3",
+      "input_QPRF_row_1_LogP_styled.html": "e79efb1d22eb64dd953011ea1c2e50378f3479202411cf01d428a0754da7af25",
+      "input_QPRF_row_1_MP_styled.html": "257995ad4fea70d33c4c18c03a5bb628dc6bfa8c70dda62732594dbe336bad3b",
+      "input_QPRF_row_1_ReadyBiodeg_styled.html": "4e9131cee3f20c9636dc098c9025ac3cc24b24f7d06435f55aa9ad1e7d55ac54",
+      "input_QPRF_row_1_VP_styled.html": "90fcf35120340ab2762970635f3910b66b066bbc668445a84f062b1b5d960374",
+      "input_QPRF_row_1_WS_styled.html": "c964df39b9a0481892761501bf90da7c838631549f6039e52a912b1402e9ce47"
+    }
+  }
+}
